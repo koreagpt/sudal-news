@@ -55,8 +55,15 @@ def compose(day: str) -> EmailMessage:
             toon_line += f" (이유: {' / '.join(status['problems'][:2])})"
 
     message["Subject"] = f"{site['emoji']} {site['name']} {_korean_date(day, long=False)} 게시글 준비 완료 (당번 {site['reporter']['name']})"
+    # 단톡방 한마디 (2026-12-02~): 게시글과 함께 따로 올릴 운영자 한 문장. 없던 날(예전 호·기본 모드)은 칸을 빼고 보낸다
+    chat = news.get("chat_line") or {}
+    chat_text = f"\n오늘의 단톡방 한마디 (게시글과 함께 올려 보세요)\n{chat['line']}\n  └ 관련 기사: {chat['about']}\n" if chat.get("line") else ""
+    chat_html = (f"""  <p style="margin:0 0 6px;font-size:14px;font-weight:700;">오늘의 단톡방 한마디</p>
+  <div style="background:#fff7d6;border:2px solid #2a2420;border-radius:12px;padding:14px;font-size:16px;line-height:1.6;">{escape(chat['line'])}</div>
+  <p style="margin:6px 0 22px;font-size:12.5px;color:#8a7d71;">관련 기사: {escape(chat['about'])} · 게시글을 올린 뒤 이어서 한 줄 더 남기면 대화가 살아나요.</p>
+""" if chat.get("line") else "")
     message.set_content(
-        f"{toon_line}\n\n아래 글을 그대로 복사해서 오픈채팅방에 붙여 넣으세요.\n"
+        f"{toon_line}\n{chat_text}\n아래 글을 그대로 복사해서 오픈채팅방에 붙여 넣으세요.\n"
         f"----------------------------------------\n{text}\n----------------------------------------\n\n"
         f"카톡으로 공유하기(공유하기 / 복사하고 카톡 열기 중 선택): {send_url}\n"
     )
@@ -70,7 +77,7 @@ def compose(day: str) -> EmailMessage:
   <p style="margin:12px 0 14px;font-size:14px;">{escape(toon_line)}</p>
   <a href="{send_url}" style="display:block;text-align:center;background:#fee500;color:#191600;text-decoration:none;font-weight:700;font-size:17px;padding:16px;border:2px solid #2a2420;border-radius:12px;">카카오톡으로 공유하기</a>
   <p style="margin:8px 0 22px;font-size:12.5px;color:#8a7d71;text-align:center;">누르면 열리는 화면에서 '카카오톡으로 공유하기'(채팅방 바로 고르기) 또는 '복사하고 카톡 열기'(빈 줄 없이 붙여 넣기)를 고르세요.</p>
-  <p style="margin:0 0 6px;font-size:14px;font-weight:700;">오픈채팅방에 붙여 넣을 글</p>
+{chat_html}  <p style="margin:0 0 6px;font-size:14px;font-weight:700;">오픈채팅방에 붙여 넣을 글</p>
   <div style="white-space:pre-wrap;background:#fff;border:2px solid #2a2420;border-radius:12px;padding:14px;font-size:14px;line-height:1.6;">{escape(text)}</div>
   <p style="margin:10px 0 0;font-size:12.5px;color:#8a7d71;">공유 버튼이 안 되면 위 글을 길게 눌러 복사해서 붙여 넣어도 돼요.</p>
 </div>

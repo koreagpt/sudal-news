@@ -34,6 +34,7 @@ SYSTEM_PROMPT = """너는 '한국GPT협회 {PAPER}'의 편집자다. {PAPER}는 
 - category: 주어진 목록 중 하나.
 - 마지막으로, 고른 기사 중 직장인의 일상 장면으로 4컷 웹툰을 만들기 가장 좋은 기사 하나를 webtoon에 지정하고, {NAME_IGA} 주인공인 4컷 아이디어를 한 문장으로 쓴다.
 - 제목과 요약은 기사 내용을 지키되, 신문 보도자료 말투가 아니라 동료에게 소식을 전하듯 쉬운 말로 쓴다.
+- chat_line: 고른 기사 중 오픈채팅방 사람들이 가장 반가워하거나 이야기를 나누고 싶어 할 소식 하나를 골라, 운영자가 게시글과 함께 단톡방에 툭 던지는 한마디를 쓴다. 당번 캐릭터가 아니라 사람 운영자의 말투로, 자연스러운 존댓말 한 문장, 35자 이내. 가볍게 반가워하거나("드디어 AI 안경이 나왔네요!") 가볍게 물어보는("회의록 요약, 다들 어떻게 하세요?") 식으로 쓴다. 이모지는 0~1개. 기사에 없는 사실, 과장, 협회·강의 홍보는 넣지 않는다.
 
 """ + NATURAL_KOREAN
 
@@ -64,8 +65,17 @@ def _schema(count: int) -> dict:
                 "required": ["candidate_id", "idea"],
                 "additionalProperties": False,
             },
+            "chat_line": {
+                "type": "object",
+                "properties": {
+                    "candidate_id": {"type": "integer"},
+                    "line": {"type": "string"},
+                },
+                "required": ["candidate_id", "line"],
+                "additionalProperties": False,
+            },
         },
-        "required": ["items", "webtoon"],
+        "required": ["items", "webtoon", "chat_line"],
         "additionalProperties": False,
     }
 
@@ -130,7 +140,15 @@ def curate_with_gpt(candidates: list[dict], count: int, model: str, effort: str 
     pick = data.get("webtoon") or {}
     if 0 <= pick.get("candidate_id", -1) < len(candidates):
         webtoon = {"idea": pick["idea"].strip(), **_source_entry(candidates[pick["candidate_id"]])}
-    return {"mode": "gpt", "model": model, "items": items, "webtoon_suggestion": webtoon}
+
+    # 단톡방 한마디 (2026-12-02 사용자 요청): 운영자가 게시글과 함께 올릴 한 문장. 아침 메일에 넣는다
+    chat = None
+    line = (data.get("chat_line") or {}).get("line", "").strip()
+    index = (data.get("chat_line") or {}).get("candidate_id", -1)
+    if line and 0 <= index < len(candidates):
+        about = next((item["title"] for item in items if item["link"] == candidates[index]["link"]), candidates[index]["title"])
+        chat = {"line": line, "about": about, "link": candidates[index]["link"]}
+    return {"mode": "gpt", "model": model, "items": items, "webtoon_suggestion": webtoon, "chat_line": chat}
 
 
 # ---- 기본 모드 (API 없이 키워드 점수) ----
