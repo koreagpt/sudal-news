@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T18:11:50.120380+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "챗GPT에서 미리캔버스 디자인·편집까지",
+      "summary": "미리캔버스가 AI 연동을 확대해 챗GPT에서 디자인하고 편집하는 기능을 선보였습니다.",
+      "comment": "안내문 만들 때 어디까지 되는지 봐야겠네.",
+      "category": "서비스·제품",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWkdGUzI0RElVN1ZSYWQxaTZyd2Z0Q1ppNmZ6X0RZT2hiTmE5MjczQnRtdTloSWNVczcwRjNzY2U3OUZvTS1XYWlya1N2WC1ZLXNxd2syMExleDVsWUZ3cHgwNU0?oc=5",
+      "source": "디지털데일리",
+      "original_title": "\"챗GPT서 디자인하고 편집까지\"…미리캔버스, AI 연동 확대",
+      "lang": "ko",
+      "published": "2026-12-03T10:12:23+00:00"
+    },
+    {
+      "title": "구글, 0.5초 안에 답하는 음성 AI 공개",
+      "summary": "구글이 첫 음성 응답에 0.5초도 걸리지 않는 ‘제미나이4 라이브’를 공개했습니다. 주변 상황을 파악해 사용자 요청 없이 먼저 말을 건네는 기능도 담았습니다.",
+      "comment": "말 걸고 답 기다리는 시간이 줄겠네.",
+      "category": "서비스·제품",
+      "link": "https://www.etnews.com/20261203000512",
+      "source": "전자신문",
+      "original_title": "구글, 응답속도 0.5초 미만 음성 AI '제미나이4 라이브' 공개",
+      "lang": "ko",
+      "published": "2026-12-03T13:23:29+00:00"
+    },
+    {
+      "title": "인스타그램, AI 제작 표시 없으면 추천 제한",
+      "summary": "메타가 인스타그램 추천 정책을 바꿉니다. 실제 사진처럼 보이는 AI 이미지에 제작 사실을 표시하지 않으면, 팔로워가 아닌 이용자에게 추천되는 것을 제한합니다.",
+      "comment": "회사 계정에 AI 사진 올릴 때도 확인하자.",
+      "category": "정책·사회",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158033",
+      "source": "테크M",
+      "original_title": "[글로벌] AI 제작 여부 숨기면 노출 제한...메타, 인스타그램 추천 정책 개편",
+      "lang": "ko",
+      "published": "2026-12-03T06:05:50+00:00"
+    },
+    {
+      "title": "영어 발음, 틀린 이유와 고치는 법까지 안내",
+      "summary": "위버스브레인이 한국인의 영어 발음 특성에 맞춰 발음평가 AI를 개선하고 ‘맥스AI’에 적용했습니다. 틀린 발음의 이유를 분석하고 교정 방법을 실시간으로 안내합니다.",
+      "comment": "틀렸다는 말보다 고치는 법이 필요했지.",
+      "category": "교육",
+      "link": "https://zdnet.co.kr/view/?no=20261203190507",
+      "source": "지디넷코리아",
+      "original_title": "한국인 영어 발음 오류 잡는다…위버스브레인, 자체 음성 AI 기술 고도화",
+      "lang": "ko",
+      "published": "2026-12-03T10:05:07+00:00"
+    },
+    {
+      "title": "AI가 정맥 찾고 로봇이 채혈하는 기술 개발",
+      "summary": "AI가 정맥을 찾고 로봇이 바늘을 찌르는 채혈 자동화 기술이 개발됐습니다.",
+      "comment": "병원에서 쓰게 될지 지켜봐야겠네.",
+      "category": "연구·기술",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13NGZZSEhOQVJMY1Fyc0xudmwteThvWnRGZHJrNmpjWm9PLUo2eWRkbktlMmFWMVA4UVdxbWJEa2gwVkdSeThCVjVnSlpUVEdwOFlCNVlXN25kVHNJUFE?oc=5",
+      "source": "YTN",
+      "original_title": "AI가 정맥 찾고 로봇이 콕 찌른다...채혈 자동화 기술 개발",
+      "lang": "ko",
+      "published": "2026-12-03T17:28:00+00:00"
+    },
+    {
+      "title": "미 보안당국, AI 발전에 암호체계 점검 촉구",
+      "summary": "미국 보안당국이 AI 발전에 맞춰 기존 암호 기술의 안전성을 재검토해야 한다는 공동성명을 냈습니다. 당장 광범위한 암호체계 붕괴가 발생할 상황은 아니라고 밝혔습니다.",
+      "comment": "당장 무너진다는 얘기는 아니니 구분해 두자.",
+      "category": "정책·사회",
+      "link": "https://byline.network/2026/12/3-484/",
+      "source": "바이라인네트워크",
+      "original_title": "미 보안당국 “AI 발전, 암호체계 위협…PQC 전환 서둘러야”",
+      "lang": "ko",
+      "published": "2026-12-03T06:40:03+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "달몽 사원이 안내문 제작을 부탁받고 한숨 쉬는 1컷, 챗GPT의 미리캔버스 연동 소식을 읽는 2컷, 디자인과 편집을 해 보는 3컷, 완성한 안내문을 동료에게 보여 주며 '문구 틀린 데 없나 같이 봐 줘' 하는 4컷.",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWkdGUzI0RElVN1ZSYWQxaTZyd2Z0Q1ppNmZ6X0RZT2hiTmE5MjczQnRtdTloSWNVczcwRjNzY2U3OUZvTS1XYWlya1N2WC1ZLXNxd2syMExleDVsWUZ3cHgwNU0?oc=5",
+    "source": "디지털데일리",
+    "original_title": "\"챗GPT서 디자인하고 편집까지\"…미리캔버스, AI 연동 확대",
+    "lang": "ko",
+    "published": "2026-12-03T10:12:23+00:00"
+  },
+  "chat_line": {
+    "line": "챗GPT에서 디자인 편집까지, 써보신 분 계세요?",
+    "about": "챗GPT에서 미리캔버스 디자인·편집까지",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWkdGUzI0RElVN1ZSYWQxaTZyd2Z0Q1ppNmZ6X0RZT2hiTmE5MjczQnRtdTloSWNVczcwRjNzY2U3OUZvTS1XYWlya1N2WC1ZLXNxd2syMExleDVsWUZ3cHgwNU0?oc=5"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 49,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 99,
+      "kept": 23,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 4,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 11,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 2,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 12,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 41,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 10,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 12,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 2,
+    "topic": "\"챗GPT서 디자인하고 편집까지\"…미리캔버스, AI 연동 확대",
+    "source": "디지털데일리",
+    "problems": [],
+    "made_at": "2026-12-04T03:11+09:00",
+    "title": "챗GPT로 안내문 고치기",
+    "script": {
+      "title": "챗GPT로 안내문 고치기",
+      "subtitle": "만들고 글자 크기도 바꿔요",
+      "panels": [
+        {
+          "beat": "달몽은 안내문 제작을 맡았지만 어디서 시작할지 막막하다.",
+          "shot": "롱샷",
+          "location": "desk",
+          "density": "establishing",
+          "characters": [
+            "달몽"
+          ],
+          "acting": "달몽은 반쯤 감긴 눈으로 안내문 제작 요청서를 내려다본다. 한 손으로 요청서를 쥐고 다른 손으로 사원증을 만지작거리며 어깨를 축 늘어뜨린다.",
+          "scene": "왼쪽 큰 창 옆 책상에 모니터와 닫힌 노트북이 있고, 오른쪽 끝에는 넓은 잎 화분이 놓여 있다. 왼쪽 펜꽂이와 서류 더미, 남색 머그컵까지 낮은 대비의 크림·나무색으로 그린다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "안내문, 어디서부터 만들지…"
+            }
+          ]
+        },
+        {
+          "beat": "안내문 만드는 도구를 챗GPT 안에서 써서 제작과 편집을 할 수 있다는 소식을 읽는다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "달몽"
+          ],
+          "acting": "달몽은 자신을 향한 모니터의 뉴스 기사를 읽으며 마우스를 잡는다. 몸을 조금 앞으로 기울이되 눈꺼풀은 여전히 나른하게 내려와 있다.",
+          "scene": "책상 옆에서 달몽의 얼굴이 보이게 잡고 모니터는 뒷면을 보여 준다. 배경은 책상 가장자리와 머그컵만 남긴다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "미리캔버스는 안내문 도구네."
+            },
+            {
+              "speaker": "달몽",
+              "text": "챗GPT에서 만들고 고친대."
+            }
+          ]
+        },
+        {
+          "beat": "안내문을 만들어 본 달몽이 작은 제목을 발견하고 크기를 고친다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "달몽"
+          ],
+          "acting": "달몽은 화면 속 안내문의 작은 제목을 보고 잠깐 눈을 동그랗게 뜬다. 의자를 당겨 앉아 양손을 키보드에 올리고 제목을 키워 달라는 요청을 입력한다.",
+          "scene": "달몽의 어깨 너머로 얼굴 일부와 달몽 쪽을 향한 화면을 함께 보여 준다. 실제 제품 화면 대신 안내문 초안과 제목 크기가 커지는 전후 모습만 단순한 도형으로 표현한다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "제목이 작네. 좀 키워야지."
+            }
+          ]
+        },
+        {
+          "beat": "달몽은 완성한 안내문을 동료에게 보여 주며 문구를 함께 확인한다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "달몽은 입꼬리를 살짝 올리고 출력한 안내문을 너구리 대리에게 건넨다. 오른쪽 옆자리의 너구리 대리는 몸을 돌려 종이를 받아 들고 날짜 부분을 둥근 손끝으로 짚는다.",
+          "scene": "두 사람의 얼굴과 두 사람이 함께 보는 안내문을 중심으로 잡는다. 안내문은 큼직한 제목과 짧은 본문으로 구성하고 모니터는 그림 밖으로 뺀다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "대리님, 문구 좀 봐 주세요."
+            },
+            {
+              "speaker": "너구리 대리",
+              "text": "좋아. 날짜부터 같이 보자."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "안내문을 만들고 크기도 고쳤다.",
+      "closing_line2": "문구는 대리님과 같이 봤다.",
+      "alt": "안내문 제작을 맡고 막막해하는 달몽. 미리캔버스라는 안내문 도구를 챗GPT에서 써서 만들고 고칠 수 있다는 뉴스를 읽는다. 직접 만든 안내문의 제목이 작아 크기를 키운 뒤, 출력물을 너구리 대리에게 건넨다. 두 사람은 날짜와 문구를 함께 확인한다."
+    },
+    "acting_notes": [
+      "4컷: 안내문의 인쇄면이 독자 쪽을 향해 있어 두 인물이 내용을 함께 검토하기에는 종이 방향이 부자연스럽다.",
+      "4컷: 두 인물이 안내문보다 서로의 얼굴을 바라보고 있다. 날짜를 함께 확인하는 대사에 맞춰 시선을 종이로 내리고, 너구리 대리의 손끝도 확인할 항목에 더 명확히 닿게 하면 좋다."
+    ],
+    "bubble_issues": [],
+    "image": "2026-12-04-031502.jpg",
+    "round": 1
+  },
+  "ad": {
+    "course_id": "planning-workflow",
+    "title": "AI와 함께하는 사업기획 워크플로우",
+    "url": "https://gptkoreaclass.com/courses/planning-workflow",
+    "format": "온라인",
+    "style": "질문",
+    "hook": "기획안, 디자인도 해야 하나요?",
+    "pitch": "자료를 찾고 보고서 초안을 쓴 뒤 디자인까지 해야 할 때, 기획 한 건을 끝까지 해 보는 강의예요.",
+    "comment": "초안 나오면 불러. 같이 보자."
+  }
+}
