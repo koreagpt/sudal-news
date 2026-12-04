@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T20:01:24.477522+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "닷츠, 플러스 전체로 확대…국내 8개 플랫폼 연동",
+      "summary": "오픈AI가 닷츠를 챗GPT 플러스 전체로 확대하고 국내 쇼핑·생활 플랫폼 8곳과 연동한다고 밝혔습니다. 대화로 상품을 비교하고 장바구니에 담되, 결제는 이용자가 각 플랫폼에서 직접 합니다.",
+      "comment": "장바구니는 맡겨도 결제 전 확인은 네 몫이야.",
+      "category": "서비스·제품",
+      "link": "https://www.betanews.net/article/view/beta202612030017",
+      "source": "베타뉴스",
+      "original_title": "챗GPT로 올리브영·무신사 장보기…오픈AI '닷츠' 플러스로 확대",
+      "lang": "ko",
+      "published": "2026-12-03T14:57:00+09:00"
+    },
+    {
+      "title": "MS, 1시간 음성을 6초 안에 글로 바꾸는 AI 공개",
+      "summary": "MS가 음성 인식 모델 'MAI 트랜스크라이브 2.5'를 출시했습니다. 1시간 분량의 음성을 6초 이내에 글로 바꾸며, 지원 언어는 65개로 늘었습니다.",
+      "comment": "받아쓰기가 빨라도 틀린 말은 확인해야지.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+      "source": "AI타임스",
+      "original_title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+      "lang": "ko",
+      "published": "2026-12-04T08:08:13+00:00"
+    },
+    {
+      "title": "구글, 말과 그림으로 게임 만드는 도구 공개",
+      "summary": "구글이 웹에서 쓰는 실험용 게임 제작 도구 '필로우포트'를 공개했습니다. 코딩을 몰라도 글이나 그림으로 게임을 만들고, 화면에 그림을 그려 수정할 곳을 알릴 수 있습니다.",
+      "comment": "만들기는 쉬워져도 재미까지 알아서 되진 않지.",
+      "category": "서비스·제품",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218120",
+      "source": "AI타임스",
+      "original_title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개",
+      "lang": "ko",
+      "published": "2026-12-04T07:58:57+00:00"
+    },
+    {
+      "title": "네이버·쿠팡·무신사, 외부 AI 접근 잇따라 제한",
+      "summary": "네이버·쿠팡·무신사 등에서 개인용 AI 서비스 '피클'의 접근을 제한하는 사례가 잇따르고 있습니다. 피클은 이용자 대신 사이트나 앱에 접속해 예약과 고객센터 문의 등을 처리합니다.",
+      "comment": "대신 예약시켜도 접속부터 막힐 수 있겠네.",
+      "category": "정책·사회",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+      "source": "AI타임스",
+      "original_title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "lang": "ko",
+      "published": "2026-12-04T08:25:37+00:00"
+    },
+    {
+      "title": "AI와 삶의 만족도, 사용량보다 목적과 관련",
+      "summary": "앤트로픽이 클로드 이용자 2,192명을 조사하고 이 중 624명을 추적한 연구를 공개했습니다. 삶의 만족도는 AI를 얼마나 쓰는지보다 어떤 목적으로 쓰는지와 관련이 있었습니다.",
+      "comment": "오래 쓰는 것보다 뭘 맡기는지부터 보자.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218111",
+      "source": "AI타임스",
+      "original_title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\"",
+      "lang": "ko",
+      "published": "2026-12-04T07:10:00+00:00"
+    },
+    {
+      "title": "신한은행, 투자상품 상담에 생성형 AI 활용",
+      "summary": "신한은행이 투자상품을 상담할 때 생성형 AI 시스템을 활용한다고 밝혔습니다.",
+      "comment": "상담에 AI를 써도 투자 결정은 신중하게 해.",
+      "category": "업무활용",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFaFo4MFZQMlR3c1Vva3VqWGhCei1xN29FcGRkeGFOeUFDTW5HRGJGMExNRHR2Q3hlSDluczBMU005SUYwMkRPbWpVZzZzekZRSFBTd3ZybUZFeEXSAWBBVV95cUxQY0VxZGhMcl9RZ1VxZTRCMEw5bGIyaE9WRFhablJqZ1MyNjE3WEpfc1kxQXYwV3AwZk5LakdCVlRqNGpUSWxueTRNUVBSSEhmVV96ZkdnM2hHUS1acG9SSEE?oc=5",
+      "source": "연합뉴스",
+      "original_title": "신한은행 \"투자상품 상담할 때 생성형 AI 시스템 활용\"",
+      "lang": "ko",
+      "published": "2026-12-04T06:17:37+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "주인공이 연말 선물로 줄 책을 고르다 막혀서, 챗GPT 닷츠에게 받을 사람의 취향을 말하고 교보문고 연동으로 선물용 책을 추천받아 가까운 지점 재고까지 확인한 뒤, 결제는 직접 하고 바로드림으로 찾아가는 4컷. 쇼핑 결제 장면보다 '선물 고르기 고민이 풀리는' 순간이 중심.",
+    "link": "https://www.betanews.net/article/view/beta202612030017",
+    "source": "베타뉴스",
+    "original_title": "챗GPT로 올리브영·무신사 장보기…오픈AI '닷츠' 플러스로 확대",
+    "lang": "ko",
+    "published": "2026-12-03T14:57:00+09:00"
+  },
+  "chat_line": {
+    "line": "챗GPT로 상품 비교, 어디까지 맡기고 싶으세요?",
+    "about": "닷츠, 플러스 전체로 확대…국내 8개 플랫폼 연동",
+    "link": "https://www.betanews.net/article/view/beta202612030017"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 41,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 20,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 9,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 9,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 1,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 8,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 26,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 10,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 12,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 2,
+    "topic": "챗GPT로 올리브영·무신사 장보기…오픈AI '닷츠' 플러스로 확대",
+    "source": "베타뉴스",
+    "problems": [],
+    "made_at": "2026-12-05T05:06+09:00",
+    "title": "챗GPT로 선물 고르기",
+    "script": {
+      "title": "챗GPT로 선물 고르기",
+      "subtitle": "아버지 취향부터 말해 봤다",
+      "panels": [
+        {
+          "beat": "냐옹은 아버지에게 선물할 목도리를 고르지 못하고 있다.",
+          "shot": "롱샷",
+          "location": "pantry",
+          "density": "establishing",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "냐옹은 둥근 테이블 앞에서 한쪽 흰 앞발로 휴대전화를 쥐고 다른 팔을 받친 채 화면을 내려다본다. 반쯤 내리깐 눈과 뒤로 기운 귀에 망설임이 묻어나고, 너구리는 컵을 들고 다가오며 냐옹을 본다.",
+          "scene": "벽면 조리대의 커피머신과 컵들, 창 옆 화분이 보이는 따뜻한 탕비실이다. 휴대전화 화면은 냐옹 쪽을 향하고 독자에게는 뒷면이 보인다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "선물할 목도리, 뭘 고르지?"
+            }
+          ]
+        },
+        {
+          "beat": "챗GPT로 옷을 고르는 방법을 접하고 받는 사람의 취향부터 말해 본다.",
+          "shot": "미디엄",
+          "location": "pantry",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "너구리는 컵을 테이블에 내려놓으며 냐옹의 휴대전화를 향해 둥근 앞발을 편다. 냐옹은 너구리를 올려다보며 휴대전화를 조금 들어 올리고, 남은 앞발을 화면 가까이 가져간다.",
+          "scene": "두 인물의 얼굴과 테이블 가장자리만 담는다. 휴대전화는 냐옹 쪽을 향하며 실제 제품 화면이나 로고는 그리지 않는다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "챗GPT로 옷도 고를 수 있대."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "아버지는 부드러운 걸 좋아해."
+            }
+          ]
+        },
+        {
+          "beat": "추천받은 후보도 색만 보지 않고 소재 설명을 살펴야 한다.",
+          "shot": "미디엄",
+          "location": "pantry",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "냐옹은 휴대전화를 테이블 위 받침에 놓고 후보를 살피며 화면을 누른다. 너구리는 상체를 살짝 숙여 같은 화면을 보고, 앞발로 자기 목깃을 가볍게 만진다.",
+          "scene": "화면은 두 인물을 향하고 독자에게는 기기 뒷면이 보인다. 두 인물의 얼굴이 보이도록 테이블 맞은편에서 잡는다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "그럼 소재 설명도 같이 보자."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "색만 보고 고를 뻔했네."
+            }
+          ]
+        },
+        {
+          "beat": "냐옹은 소재를 살핀 목도리 하나를 선물 후보로 정한다.",
+          "shot": "클로즈업",
+          "location": "pantry",
+          "density": "none",
+          "characters": [
+            "냐옹"
+          ],
+          "acting": "냐옹은 휴대전화를 보며 선택한 후보를 저장한 뒤 테이블에 내려놓는다. 눈을 잠깐 감고 아주 작게 웃으며, 곁에 둔 남색 머그컵 손잡이를 잡는다.",
+          "scene": "냐옹의 얼굴과 흰 앞발, 머그컵을 담는다. 휴대전화 화면은 냐옹 쪽을 향한 채 아래 가장자리에 작게 둔다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "이걸로 골랐어. 나쁘지 않네."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "아버지 취향으로 후보를 좁혔다.",
+      "closing_line2": "소재까지 보고 하나 골랐다.",
+      "alt": "탕비실에서 냐옹이 아버지에게 줄 목도리를 고르지 못한다. 너구리가 챗GPT로 옷도 고를 수 있다는 소식을 전하자, 냐옹은 아버지가 부드러운 것을 좋아한다고 말한다. 둘은 추천 후보의 색뿐 아니라 소재 설명도 살핀다. 냐옹은 목도리 하나를 골라 저장하고 작게 웃는다."
+    },
+    "acting_notes": [],
+    "bubble_issues": [],
+    "image": "2026-12-05-050817.jpg",
+    "round": 3
+  },
+  "ad": {
+    "course_id": "offline-agent-1day",
+    "title": "AI Basic & AI Agent 1DAY Class",
+    "url": "https://gptkoreaclass.com/courses/offline-ai-agent-1day",
+    "format": "오프라인",
+    "style": "오늘 연결",
+    "hook": "뉴스 속 AI, 내 일에는?",
+    "pitch": "AI를 업무에 써 보고 싶은데 혼자 시작하기 막막하다면, 강사와 함께 실무를 배우는 하루 수업이 있어요.",
+    "comment": "뉴스만 읽는다고 일이 바뀌진 않지."
+  }
+}
