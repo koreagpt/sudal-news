@@ -29,6 +29,23 @@ def _save(path: Path, data) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
 
 
+def load_pin(day: str) -> dict | None:
+    """data/pins/<날짜>.json: 운영자가 정한 그날의 메인 기사 (맨 앞 뉴스 + 웹툰 소재). 없으면 평소대로.
+
+    {"title", "link", "source", "published"(ISO), "snippet", "editor_note"(선택), "webtoon_idea"(선택)}
+    """
+    path = PROJECT / "data" / "pins" / f"{day}.json"
+    if not path.exists():
+        return None
+    pin = json.loads(path.read_text(encoding="utf-8"))
+    pin["candidate"] = {
+        "title": pin["title"], "link": pin["link"], "source": pin["source"], "lang": "ko",
+        "snippet": pin.get("snippet", ""), "feed_id": "pinned",
+        "published": datetime.fromisoformat(pin["published"]),
+    }
+    return pin
+
+
 def make_news(config: dict, day: str, use_ai: bool) -> dict:
     settings = config["curation"]
     candidates, report = collect(config["feeds"], settings["window_hours"])
@@ -41,9 +58,13 @@ def make_news(config: dict, day: str, use_ai: bool) -> dict:
         if info["error"]:
             print(f"  [피드 오류] {feed_id}: {info['error']}")
 
+    pin = load_pin(day)
+    if pin:  # 운영자가 정한 오늘의 메인 기사를 후보 맨 앞에 넣는다 (같은 기사가 후보에 있으면 그건 뺀다)
+        pool = [pin["candidate"]] + [item for item in pool if item["link"] != pin["candidate"]["link"]]
+        print(f"오늘의 메인 기사(고정): {pin['candidate']['title']} ({pin['candidate']['source']})")
     _save(PROJECT / "data" / "raw" / f"{day}.json", pool)
     result = curate(pool, settings["count"], settings["model"], use_ai=use_ai, effort=settings.get("reasoning_effort"),
-                    host=hosts.host_for(day, PROJECT))
+                    host=hosts.host_for(day, PROJECT), pin=pin)
     news = {
         "date": day,
         "generated_at": datetime.now(timezone.utc).isoformat(),

@@ -104,13 +104,22 @@ def system_prompt(host: dict) -> str:
             .replace("{NAME}", host["name"]).replace("{VOICE}", host["comment_voice"]))
 
 
-def curate_with_gpt(candidates: list[dict], count: int, model: str, effort: str | None = None, host: dict | None = None) -> dict:
+def curate_with_gpt(candidates: list[dict], count: int, model: str, effort: str | None = None, host: dict | None = None,
+                    pin: dict | None = None) -> dict:
+    # 운영자가 정한 '오늘의 메인 기사'(data/pins/날짜.json, 2026-12-04~)는 후보 [0]번에 들어온다.
+    # 첫 번째 뉴스로 두고 웹툰도 이 기사로 만든다
+    pin_note = ""
+    if pin:
+        pin_note = ("[0]번 기사는 운영자가 정한 오늘의 메인 기사다. 반드시 items의 첫 번째로 넣고, webtoon도 [0]번으로 지정해줘. "
+                    "나머지는 평소 기준대로 골라줘.\n")
+        if pin.get("editor_note"):
+            pin_note += f"메인 기사 메모: {pin['editor_note']}\n"
     data = llm.ask_json(
         model,
         system_prompt(host or hosts.all_hosts()[0]),
         (
             f"오늘의 후보 기사 {len(candidates)}개다. 이 중 {count}개를 골라 작성 규칙대로 정리해줘. "
-            f"candidate_id는 대괄호 안 번호다. 독자에게 가장 흥미로운 순서로 정렬해줘.\n\n"
+            f"candidate_id는 대괄호 안 번호다. 독자에게 가장 흥미로운 순서로 정렬해줘.\n{pin_note}\n"
             + _candidate_block(candidates)
         ),
         _schema(count),
@@ -140,6 +149,19 @@ def curate_with_gpt(candidates: list[dict], count: int, model: str, effort: str 
     pick = data.get("webtoon") or {}
     if 0 <= pick.get("candidate_id", -1) < len(candidates):
         webtoon = {"idea": pick["idea"].strip(), **_source_entry(candidates[pick["candidate_id"]])}
+
+    if pin:  # 메인 기사는 GPT가 빠뜨리거나 순서를 바꿔도 맨 앞으로, 웹툰도 이 기사로 고정
+        main = next((item for item in items if item["link"] == candidates[0]["link"]), None)
+        if main:
+            items.remove(main)
+            items.insert(0, main)
+        else:
+            print("[경고] GPT가 메인 기사를 고르지 않아 원제목으로 맨 앞에 넣습니다.")
+            items.insert(0, {"title": candidates[0]["title"], "summary": "", "comment": "", "category": "서비스·제품",
+                             **_source_entry(candidates[0])})
+            items = items[:count]
+        idea = pin.get("webtoon_idea") or (pick.get("idea", "").strip() if pick.get("candidate_id") == 0 else "")
+        webtoon = {"idea": idea or f"{candidates[0]['title']} 소식을 주인공이 일상에서 겪는 4컷", **_source_entry(candidates[0])}
 
     # 단톡방 한마디 (2026-12-02 사용자 요청): 운영자가 게시글과 함께 올릴 한 문장. 아침 메일에 넣는다
     chat = None
@@ -188,12 +210,16 @@ def curate_basic(candidates: list[dict], count: int) -> dict:
 
 
 def curate(candidates: list[dict], count: int, model: str, use_ai: bool = True, effort: str | None = None,
-           host: dict | None = None) -> dict:
+           host: dict | None = None, pin: dict | None = None) -> dict:
     if use_ai and llm.has_key():
         try:
-            return curate_with_gpt(candidates, count, model, effort, host)
+            return curate_with_gpt(candidates, count, model, effort, host, pin)
         except Exception as error:
             print(f"[경고] GPT 선별 실패, 기본 모드로 진행합니다: {type(error).__name__}: {error}")
     elif use_ai:
         print("[안내] OPENAI_API_KEY가 없어 기본 모드(키워드 선별, 요약 없음)로 진행합니다.")
-    return curate_basic(candidates, count)
+    result = curate_basic(candidates[1:] if pin else candidates, count - 1 if pin else count)
+    if pin:  # 기본 모드에서도 메인 기사는 맨 앞
+        result["items"].insert(0, {"title": candidates[0]["title"], "summary": "", "comment": "", "category": "AI 뉴스",
+                                   **_source_entry(candidates[0])})
+    return result
