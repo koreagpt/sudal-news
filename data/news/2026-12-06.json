@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T20:01:16.657918+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "스마트폰으로 찍은 공간을 입체 모형으로",
+      "summary": "스페이셜이 스마트폰으로 촬영한 공간을 수정 가능한 입체 모형으로 바꾸는 AI ‘에코-3 메시’를 공개했습니다. 이미지를 여러 겹으로 나누는 AI 모델도 공개됐습니다.",
+      "comment": "사무실을 찍어서 입체 모형으로 만들어 볼래요!",
+      "category": "서비스·제품",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218139",
+      "source": "AI타임스",
+      "original_title": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종",
+      "lang": "ko",
+      "published": "2026-12-05T07:36:15+00:00"
+    },
+    {
+      "title": "구글, ‘제미나이4 라이브’ 공개",
+      "summary": "구글이 ‘제미나이4 라이브’를 공개했습니다.",
+      "comment": "어떤 기능이 나왔는지 확인해 보고 싶어요!",
+      "category": "서비스·제품",
+      "link": "https://www.hankyung.com/article/2026120405231",
+      "source": "한국경제",
+      "original_title": "구글, '제미나이4 라이브' 공개",
+      "lang": "ko",
+      "published": "2026-12-04T08:27:42+00:00"
+    },
+    {
+      "title": "알리바바, 노트북에서 돌리는 AI 공개",
+      "summary": "알리바바가 일반 노트북에서도 실행하는 AI 모델 ‘큐원4-35B-A3B’를 공개했습니다. 글뿐 아니라 이미지와 동영상을 처리하며, 상업적 이용과 수정·재배포도 폭넓게 허용했습니다.",
+      "comment": "제 노트북에서도 돌아가는지 확인해 볼래요!",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+      "source": "AI타임스",
+      "original_title": "알리바바, 대형급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+      "lang": "ko",
+      "published": "2026-12-05T01:59:13+00:00"
+    },
+    {
+      "title": "교육부, 학교에 생성형 AI 활용 안내 배포",
+      "summary": "교육부가 학교에 생성형 AI 활용 안내를 배포했습니다. 내신과 수행평가에서 AI를 이용한 부정행위가 문제가 된 가운데 나온 조치입니다.",
+      "comment": "학교 과제에 AI를 어디까지 써도 될지 궁금해요!",
+      "category": "교육",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WY0prMnhsbDFobEp4dUtfemMweU5uMUJqemZBSmhCT3Q0T1pya090bDVsaUNyeUNGU1pVcURYX2l1QnVKRWJSdV9hZ1dOeEFTemNwV2VIWWpWaUZiUXVmNHdZNTNVWDhpWUHSAW9BVV95cUxOdksyTEpkZnRuNUtvUzZNSERwa25FcnVHbGViNGJ4X3M4Q1BIcDhYTVZUSE9XR0I5eDcyMFlXSi1HTDdYNlMybDJVM01manJBWlpKT2dKQVliRFZTek9ibE5uMEFOcVU3dzdRMzlieWs?oc=5",
+      "source": "머니투데이",
+      "original_title": "내신·수행평가 AI커닝에…교육부, 학교에 '생성형 AI 활용 가이드' 배포",
+      "lang": "ko",
+      "published": "2026-12-05T13:23:32+00:00"
+    },
+    {
+      "title": "AI 음성 식별 표시, 성능 평가 기준 마련",
+      "summary": "한국정보통신기술협회가 AI 음성에 넣은 식별 표시를 얼마나 잘 찾아내는지 평가하는 공통 기준을 채택했습니다. 잡음이 섞이거나 음질이 떨어졌을 때도 같은 조건에서 성능을 비교하도록 했습니다.",
+      "comment": "가짜 음성 구별 기술도 기준이 생겼네요!",
+      "category": "정책·사회",
+      "link": "https://zdnet.co.kr/view/?no=20261205122654",
+      "source": "지디넷코리아",
+      "original_title": "AI 보이스피싱 탐지 기준 생긴다",
+      "lang": "ko",
+      "published": "2026-12-05T03:26:54+00:00"
+    },
+    {
+      "title": "영국 국왕·AI 기업들, 인간 책임 원칙 발표",
+      "summary": "찰스 3세 영국 국왕과 주요 AI 기업들이 AI 개발 원칙을 발표했습니다. 중대한 결과를 낳는 결정의 통제권과 책임은 인간에게 둔다는 내용입니다.",
+      "comment": "AI에 맡겨도 최종 결정은 사람이 해야겠네요!",
+      "category": "정책·사회",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218137",
+      "source": "AI타임스",
+      "original_title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
+      "lang": "ko",
+      "published": "2026-12-05T06:33:25+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "사무실 배치를 바꾸려 종이에 그림을 그리던 뭉뭉 인턴이 선배에게 공간 촬영 AI 소식을 듣고, 스마트폰으로 사무실을 찍은 뒤, 만들어진 입체 모형을 보며 책상 위치를 고쳐 보는 4컷입니다.",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218139",
+    "source": "AI타임스",
+    "original_title": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종",
+    "lang": "ko",
+    "published": "2026-12-05T07:36:15+00:00"
+  },
+  "chat_line": {
+    "line": "노트북에서 AI 직접 돌려 보신 분 계세요?",
+    "about": "알리바바, 노트북에서 돌리는 AI 공개",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218127"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 27,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 12,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 9,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 5,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 3,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 2,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 0,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 5,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 2,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 2,
+    "topic": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종",
+    "source": "AI타임스",
+    "problems": [
+      "3컷: 말풍선 꼬리가 화자인 뭉뭉의 머리 쪽이 아니라 태블릿 화면을 가리켜, 기기에서 나오는 말처럼 보일 수 있습니다."
+    ],
+    "made_at": "2026-12-06T05:01+09:00",
+    "title": "AI로 회의실 배치 보기",
+    "script": {
+      "title": "AI로 회의실 배치 보기",
+      "subtitle": "휴대폰으로 찍어 입체로 봐요",
+      "panels": [
+        {
+          "beat": "종이에 그린 배치만으로는 테이블 옆 통로가 얼마나 좁은지 알기 어렵다.",
+          "shot": "롱샷",
+          "location": "meeting",
+          "density": "establishing",
+          "characters": [
+            "뭉뭉",
+            "너구리 대리"
+          ],
+          "acting": "뭉뭉은 배치도를 그린 종이를 한 손에 들고 다른 손의 연필로 긴 테이블을 가리킨다. 종이와 통로를 번갈아 보며 고개를 기울이고, 너구리 대리는 옆에서 종이를 내려다본다.",
+          "scene": "긴 나무 테이블과 벽걸이 화면, 화이트보드가 보이는 회의실이다. 밝고 고른 조명 아래 크림색과 나무색을 깔고 배경 대비를 낮춘다.",
+          "bubbles": [
+            {
+              "speaker": "뭉뭉",
+              "text": "옮기면 통로가 좁을까요?"
+            }
+          ]
+        },
+        {
+          "beat": "휴대폰으로 촬영한 공간을 AI가 입체로 재현한다는 소식을 듣는다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "뭉뭉",
+            "너구리 대리"
+          ],
+          "acting": "너구리 대리는 뉴스가 열린 휴대폰을 자신 쪽으로 향해 쥐고, 빈손으로 회의실 전체를 가리킨다. 뭉뭉은 대리의 손짓을 따라 방을 둘러보며 자기 휴대폰을 꺼낸다.",
+          "scene": "두 사람의 얼굴과 상반신, 테이블 모서리만 담는다. 휴대폰은 뒷면이 보이며 실제 기사 화면이나 로고는 그리지 않는다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "AI가 방을 입체로 만든대."
+            },
+            {
+              "speaker": "너구리 대리",
+              "text": "휴대폰으로 찍으면 된대."
+            }
+          ]
+        },
+        {
+          "beat": "촬영해 만든 입체 모형을 보니 옮기려던 테이블과 벽 사이의 통로가 눈에 들어온다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "뭉뭉"
+          ],
+          "acting": "뭉뭉은 촬영을 마친 휴대폰을 한 손에 쥐고 화면 속 통로 부분을 다른 손으로 짚는다. 어깨 너머로 화면을 들여다보는 얼굴 일부가 보이며, 귀를 쫑긋 세우고 몸을 앞으로 기울인다.",
+          "scene": "어깨 너머 구도로 뭉뭉 쪽을 향한 휴대폰 화면에 단순한 방 입체 모형을 보여 준다. 테이블과 벽 사이 공간만 또렷하게 표현하고 수치나 편집 기능은 넣지 않는다.",
+          "bubbles": [
+            {
+              "speaker": "뭉뭉",
+              "text": "벽 쪽은 피해야겠네요."
+            }
+          ]
+        },
+        {
+          "beat": "뭉뭉이 입체 모형을 참고해 종이 배치도에서 테이블 위치를 고친다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "뭉뭉",
+            "너구리 대리"
+          ],
+          "acting": "뭉뭉은 휴대폰을 내려놓고 종이에 그린 테이블 위치를 지운 뒤 가운데 쪽에 다시 그린다. 수정한 종이를 대리에게 내밀며 눈을 감고 활짝 웃고, 대리는 종이를 보며 고개를 끄덕인다.",
+          "scene": "테이블 위 종이에는 지운 흔적과 새로 그린 테이블, 양옆의 빈 통로가 보인다. 내려놓은 휴대폰 화면은 꺼져 있다.",
+          "bubbles": [
+            {
+              "speaker": "뭉뭉",
+              "text": "대리님, 가운데로 고쳤어요."
+            },
+            {
+              "speaker": "너구리 대리",
+              "text": "뭉뭉 씨, 의자도 놓아 보자."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "방을 입체로 보니 감이 왔다.",
+      "closing_line2": "종이 배치도부터 고쳤다.",
+      "alt": "회의실 배치를 종이에 그리던 뭉뭉이 통로 너비를 가늠하지 못한다. 너구리 대리에게 휴대폰 촬영으로 공간을 입체 재현하는 AI 소식을 듣는다. 촬영 뒤 입체 모형을 살펴본 뭉뭉은 벽 쪽을 피하기로 하고 종이 배치도의 테이블을 가운데로 고친다."
+    },
+    "acting_notes": [
+      "2컷: 휴대폰 촬영을 설명하는 장면이지만 두 인물 모두 휴대폰 화면이나 촬영 대상보다 위쪽을 바라보고 있어, 방을 촬영한다는 행동이 명확하게 전달되지 않습니다.",
+      "3컷: 뭉뭉이 태블릿에서 가리키는 곳이 벽 쪽이 아니라 테이블 중앙 부근이라, 벽 쪽 배치를 피하겠다는 대사와 손짓의 연결이 약합니다."
+    ],
+    "bubble_issues": [
+      "3컷: 말풍선 꼬리가 화자인 뭉뭉의 머리 쪽이 아니라 태블릿 화면을 가리켜, 기기에서 나오는 말처럼 보일 수 있습니다."
+    ],
+    "image": "2026-12-06-050350.jpg",
+    "round": 1
+  },
+  "ad": {
+    "course_id": "rnd-problem-solving",
+    "title": "AI와 함께하는 R&D 문제해결 워크플로우",
+    "url": "https://gptkoreaclass.com/courses/rnd-problem-solving",
+    "format": "온라인",
+    "style": "공감",
+    "hook": "어디서부터 풀지 막막하다면",
+    "pitch": "기술 내용을 드러내지 않고 조사하는 법부터, 문제를 다시 짚고 해법을 찾는 순서까지 배워요.",
+    "comment": "저도 오늘 문제부터 다시 짚어 볼래요!"
+  }
+}
