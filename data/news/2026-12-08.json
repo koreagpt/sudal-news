@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T20:01:28.030848+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "문서 작성·파일 정리 맡기는 ‘알비서’ 나온다",
+      "summary": "이스트소프트가 윈도우 PC에서 쓰는 AI ‘알비서’ 시험판을 14일 출시한다고 밝혔습니다. 자료 조사, 문서 작성, 파일 정리 등을 맡으며, 정보 접근과 작업 실행 여부는 이용자가 정합니다.",
+      "comment": "파일 정리 맡기기 전에 접근 권한부터 봐.",
+      "category": "서비스·제품",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158139",
+      "source": "테크M",
+      "original_title": "쇼핑·장애 복구도 AI가...권한 관리 힘주는 기업들",
+      "lang": "ko",
+      "published": "2026-12-07T08:29:54+00:00"
+    },
+    {
+      "title": "월 200달러대 AI 구독, 예상 작업량 비교",
+      "summary": "AI 평가기관 아레나가 구글·오픈AI·앤트로픽의 최고급 구독 상품을 비교했습니다. 사용 한도와 작업 비용으로 계산한 예상 작업량은 구글 ‘AI 울트라’가 가장 많았습니다.",
+      "comment": "많이 쓸 수 있어도 안 쓰면 구독료만 나가.",
+      "category": "서비스·제품",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218191",
+      "source": "AI타임스",
+      "original_title": "월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원",
+      "lang": "ko",
+      "published": "2026-12-07T08:35:28+00:00"
+    },
+    {
+      "title": "손 움직임 불편해도 화장 돕는 기기 국내 공개",
+      "summary": "로레알코리아가 손과 팔의 움직임에 제약이 있는 사람의 화장을 돕는 기기 ‘합타’를 국내에 처음 공개했습니다. AI와 정밀 센서 기술을 썼습니다.",
+      "comment": "혼자 화장할 수 있게 돕는 건 반갑네.",
+      "category": "서비스·제품",
+      "link": "https://zdnet.co.kr/view/?no=20261207183405",
+      "source": "지디넷코리아",
+      "original_title": "손 떨려도 혼자 립스틱 바른다…로레알, 뷰티테크 기기 '합타' 국내 첫 공개",
+      "lang": "ko",
+      "published": "2026-12-07T09:52:57+00:00"
+    },
+    {
+      "title": "부산시설공단, AI로 지하차도 관제시스템 개발",
+      "summary": "부산시설공단이 생성형 AI를 써서 지하차도 관제시스템을 직접 개발했습니다.",
+      "comment": "직접 만들었어도 안전 확인은 따로 해야지.",
+      "category": "업무활용",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pTk9VR0lOZFB4bFFDZGgteTNoVDE2bGxQVzM3N3ZjR0stc015dXI2eWJjdklMbWhLQ0czcDdGNm1CZE1BOXZ4OUoxWQ?oc=5",
+      "source": "아이뉴스24",
+      "original_title": "부산시설공단, 생성형 AI로 지하차도 관제시스템 직접 개발",
+      "lang": "ko",
+      "published": "2026-12-07T09:43:51+00:00"
+    },
+    {
+      "title": "아마존 수요 예측 AI, 휴일·개점 일정도 반영",
+      "summary": "아마존이 판매량 등에 휴일·개점 일정을 문장으로 더해 수요를 예측하는 ‘크로노스-3’를 공개했습니다. 자체 평가에서는 숫자만 쓸 때보다 예측 오차가 평균 약 30% 줄었습니다.",
+      "comment": "매출 숫자만 주지 말고 휴일도 알려줘.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218194",
+      "source": "AI타임스",
+      "original_title": "아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영",
+      "lang": "ko",
+      "published": "2026-12-07T07:45:00+00:00"
+    },
+    {
+      "title": "정부, 기업용 새 암호 전환 안내서 초안 공개",
+      "summary": "과기정통부와 KISA가 9일 기업용 양자내성암호 전환 안내서 초안을 공개하고 의견을 받습니다. 양자컴퓨터로도 풀기 어려운 암호로 바꾸는 절차를 안내합니다.",
+      "comment": "회사 보안 담당자라면 초안부터 확인해.",
+      "category": "정책·사회",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158137",
+      "source": "테크M",
+      "original_title": "정부, 양자내성암호 전환 가이드 9일 공개...보안업계도 대응 속도",
+      "lang": "ko",
+      "published": "2026-12-07T07:58:41+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "① 냐옹 대리가 어지러운 바탕화면을 보며 한숨 쉬고 ② 알비서에게 파일 정리를 맡기려다 ③ 접근 허용 화면에서 업무 폴더만 고른 뒤 ④ 동료에게 ‘정리는 맡겨도 권한은 내가 정해’라고 말한다.",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158139",
+    "source": "테크M",
+    "original_title": "쇼핑·장애 복구도 AI가...권한 관리 힘주는 기업들",
+    "lang": "ko",
+    "published": "2026-12-07T08:29:54+00:00"
+  },
+  "chat_line": {
+    "line": "AI에게 파일 정리, 어디까지 맡기고 싶으세요?",
+    "about": "문서 작성·파일 정리 맡기는 ‘알비서’ 나온다",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158139"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 32,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 17,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 10,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 10,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 4,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 9,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 12,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 18,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 4,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 1,
+    "topic": "쇼핑·장애 복구도 AI가...권한 관리 힘주는 기업들",
+    "source": "테크M",
+    "problems": [],
+    "made_at": "2026-12-08T05:01+09:00",
+    "title": "AI 파일 정리, 권한부터",
+    "script": {
+      "title": "AI 파일 정리, 권한부터",
+      "subtitle": "업무 폴더만 열어 줬다",
+      "panels": [
+        {
+          "beat": "냐옹은 파일이 뒤섞여 필요한 업무 자료를 찾지 못한다.",
+          "shot": "롱샷",
+          "location": "home",
+          "density": "establishing",
+          "characters": [
+            "냐옹"
+          ],
+          "acting": "흰색 편한 옷을 입은 냐옹이 소파에 앉아 노트북을 내려다본다. 한쪽 흰 앞발은 터치패드에 얹고, 다른 앞발은 턱에 댄 채 귀를 조금 뒤로 젖힌다.",
+          "scene": "회색 소파와 초록 체크 쿠션, 왼쪽 스탠드, 낮은 테이블의 머그컵과 창밖 밤 도시를 그린다. 어깨 너머로 보이는 노트북 바탕화면에는 파일 아이콘이 뒤섞여 있다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "업무 파일이 어디 갔지."
+            }
+          ]
+        },
+        {
+          "beat": "쇼핑까지 맡는 AI 소식을 보고 파일 정리를 시험해 보기로 한다.",
+          "shot": "미디엄",
+          "location": "home",
+          "density": "contact",
+          "characters": [
+            "냐옹"
+          ],
+          "acting": "냐옹이 자신을 향한 휴대전화의 뉴스 기사를 읽고 낮은 테이블에 내려놓는다. 시선을 노트북으로 옮기며 두 앞발을 자판에 올린다.",
+          "scene": "냐옹의 얼굴이 보이는 측면 구도이며 휴대전화와 노트북은 기기 뒷면만 보인다. 이후 파일 정리 과정은 특정 서비스가 아닌 가상 예시로 표현한다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "AI가 쇼핑도 대신한대."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "파일 정리부터 맡겨 볼까."
+            }
+          ]
+        },
+        {
+          "beat": "접근 허용 단계에서 모든 폴더 대신 업무 폴더만 고른다.",
+          "shot": "미디엄",
+          "location": "home",
+          "density": "contact",
+          "characters": [
+            "냐옹"
+          ],
+          "acting": "냐옹이 화면의 폴더 목록을 보며 몸을 조금 앞으로 기울인다. 흰 앞발로 터치패드를 눌러 업무 폴더만 선택하고, 꼬리 끝의 움직임을 멈춘다.",
+          "scene": "얼굴 일부가 보이는 어깨 너머 구도로 노트북 화면을 보여 준다. 가상 접근 허용 창에 ‘업무’, ‘개인 사진’ 두 항목을 두고 ‘업무’에만 선택 표시를 넣는다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "업무 폴더만 열어 줄게."
+            }
+          ]
+        },
+        {
+          "beat": "냐옹은 허용 범위를 정한 뒤 파일 정리를 실행한다.",
+          "shot": "미디엄",
+          "location": "home",
+          "density": "contact",
+          "characters": [
+            "냐옹"
+          ],
+          "acting": "냐옹이 선택한 업무 폴더를 다시 보고 실행 버튼을 누른다. 등받이에 기대며 눈을 잠깐 감고 아주 작게 웃는다.",
+          "scene": "노트북은 냐옹을 향하게 두고 기기 뒷면만 보인다. 테이블에 내려놓은 휴대전화와 머그컵 외에는 배경을 생략한다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "정리는 맡겨도 권한은 내가 정해."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "파일 정리를 맡겼다.",
+      "closing_line2": "업무 폴더만 열어 줬다.",
+      "alt": "집에서 업무 파일을 찾던 냐옹이 쇼핑도 대신하는 AI 뉴스를 읽는다. 가상 파일 정리 도구를 시험하다 접근 허용 창에서 멈춘다. 개인 사진은 제외하고 업무 폴더만 선택한 뒤 정리를 실행하며 작게 웃는다."
+    },
+    "acting_notes": [],
+    "bubble_issues": [],
+    "image": "2026-12-08-050241.jpg",
+    "round": 1
+  },
+  "ad": {
+    "course_id": "ai-paper-basic",
+    "title": "생성형 AI를 활용한 연구논문 작성 (기본과정)",
+    "url": "https://gptkoreaclass.com/courses/ai-research-paper",
+    "format": "온라인",
+    "style": "팁",
+    "hook": "논문 쓸 때 AI, 기초부터",
+    "pitch": "논문 쓸 때 AI 도구가 낯설다면, 기초부터 배우면 편해요. 연구자를 위한 온라인 입문 강의예요.",
+    "comment": "AI가 읽어 줘도 원문은 네가 확인해."
+  }
+}
