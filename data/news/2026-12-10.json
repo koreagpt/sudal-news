@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-09T16:37:38.368528+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "전 국민 무료 서비스 ‘모두의 AI’ 14일 첫 공개",
+      "summary": "전 국민이 무료로 쓰는 인공지능 서비스 ‘모두의 AI’가 14일 처음 공개됩니다.",
+      "comment": "무료라니, 공개되면 뭐가 되는지 보자.",
+      "category": "서비스·제품",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kbkZpQTFkVF9Rb2FSMmYtY0xsX0dMS0daY051WFZsWjhmWldVcklwM3l3UW1TSVNnMXNWcElnTWpjdjNYRXlpTDVmTFQxX0lGb0ZITXNB?oc=5",
+      "source": "중앙일보",
+      "original_title": "전국민 무료 인공지능 서비스 ‘모두의 AI’ 14일 첫 공개한다",
+      "lang": "ko",
+      "published": "2026-12-09T10:44:33+00:00"
+    },
+    {
+      "title": "사진 올려 이력서용 사진 만드는 ‘미브’ 웹 출시",
+      "summary": "이스트에이드가 AI로 이력서용 증명사진과 업무용 프로필 사진을 만드는 ‘미브’ 웹 서비스를 출시했습니다. PC와 모바일 브라우저에서도 사진을 올려 만들 수 있습니다.",
+      "comment": "이력서 사진 필요할 때 한번 써보자.",
+      "category": "서비스·제품",
+      "link": "https://www.inews24.com/view/2035630",
+      "source": "아이뉴스24",
+      "original_title": "이스트에이드, AI 증명사진 서비스 '미브' 출시",
+      "lang": "ko",
+      "published": "2026-12-09T07:07:47+00:00"
+    },
+    {
+      "title": "AI 답변에 우리 회사가 나오는지 무료로 확인",
+      "summary": "HDRN이 AI 검색에서 회사 이름이 얼마나 언급되고 홈페이지가 출처로 쓰이는지 확인하는 무료 기능을 공개했습니다. AI 서비스 6종을 분석하며 회원가입은 필요 없습니다.",
+      "comment": "우리 회사도 나오는지 한번 확인해 봐.",
+      "category": "업무활용",
+      "link": "https://zdnet.co.kr/view/?no=20261209174002",
+      "source": "지디넷코리아",
+      "original_title": "HDRN, AI 검색 노출 무료 진단…공식 홈페이지 인용률까지 분석",
+      "lang": "ko",
+      "published": "2026-12-09T08:40:13+00:00"
+    },
+    {
+      "title": "문장으로 게임 만드는 로블록스 ‘빌드’ 미국 출시",
+      "summary": "로블록스가 AI 게임 제작 도구 ‘빌드’를 미국 내 이용 자격을 갖춘 이용자에게 순차 제공하기 시작했습니다. 코딩을 몰라도 모바일에서 문장을 입력해 기본 게임을 만들 수 있습니다.",
+      "comment": "만들고 싶은 게임을 글로 적으면 된대.",
+      "category": "서비스·제품",
+      "link": "https://zdnet.co.kr/view/?no=20261209215841",
+      "source": "지디넷코리아",
+      "original_title": "로블록스, 130만 명 쓴 AI 게임 제작 도구 '빌드' 미국 출시",
+      "lang": "ko",
+      "published": "2026-12-09T12:58:41+00:00"
+    },
+    {
+      "title": "인천~울산 자율주행 트레일러 화물운송 시작",
+      "summary": "마스오토와 롯데글로벌로지스가 인천~울산 자율주행 트레일러 화물운송을 시작했습니다. 운전자가 감독하는 방식으로 하루 왕복 800km를 주 5회 운행합니다.",
+      "comment": "완전 무인은 아니고, 운전자가 감독한대.",
+      "category": "서비스·제품",
+      "link": "https://zdnet.co.kr/view/?no=20261209174918",
+      "source": "지디넷코리아",
+      "original_title": "마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루 800km",
+      "lang": "ko",
+      "published": "2026-12-09T10:05:12+00:00"
+    },
+    {
+      "title": "무안공항 새 떼 이동경로 예측 AI 개발 추진",
+      "summary": "인공지능산업융합사업단이 무안공항 주변 새 떼의 이동경로를 예측하는 AI 개발 과제를 공고했습니다. 10초 뒤 위치를 예측해 오차 20m 이내인 비율 90% 이상을 목표로 합니다.",
+      "comment": "아직 개발 목표야. 실제 성과는 지켜보자.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218264",
+      "source": "AI타임스",
+      "original_title": "무안공항서 새 떼 이동경로 예측 AI 개발 추진…\"10초 뒤 위치 예측 정확도 90% 목표\"",
+      "lang": "ko",
+      "published": "2026-12-09T07:15:55+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "달몽 사원이 업무용 프로필 사진을 요청받고 오래된 사진을 찾다가, 미브 웹 서비스를 열고, 사진을 올려 새 이미지를 만든 뒤, 동료에게 원본과 나란히 보여주며 어느 쪽이 나은지 묻는 4컷.",
+    "link": "https://www.inews24.com/view/2035630",
+    "source": "아이뉴스24",
+    "original_title": "이스트에이드, AI 증명사진 서비스 '미브' 출시",
+    "lang": "ko",
+    "published": "2026-12-09T07:07:47+00:00"
+  },
+  "chat_line": {
+    "line": "무료라는 ‘모두의 AI’, 어떤 기능이 나올까요?",
+    "about": "전 국민 무료 서비스 ‘모두의 AI’ 14일 첫 공개",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kbkZpQTFkVF9Rb2FSMmYtY0xsX0dMS0daY051WFZsWjhmWldVcklwM3l3UW1TSVNnMXNWcElnTWpjdjNYRXlpTDVmTFQxX0lGb0ZITXNB?oc=5"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 49,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 25,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 14,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 12,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 1,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 25,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 33,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 9,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 7,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 2,
+    "topic": "이스트에이드, AI 증명사진 서비스 '미브' 출시",
+    "source": "아이뉴스24",
+    "problems": [
+      "2컷: 왼쪽 달몽의 말풍선이 오른쪽 너구리 대리의 말풍선보다 먼저 읽히는 배치다. 지정된 대사 순서인 ‘서비스 소개 → 사진을 올리겠다는 응답’과 반대여서 읽는 순서가 헷갈린다.",
+      "4컷: 왼쪽 달몽의 말풍선이 오른쪽 너구리 대리의 말풍선보다 먼저 읽힌다. 지정된 ‘새 사진 평가 → 전송 결정’ 순서와 반대이므로 말풍선 위치 조정이 필요하다."
+    ],
+    "made_at": "2026-12-10T01:42+09:00",
+    "title": "AI로 프로필 사진 만들기",
+    "script": {
+      "title": "AI로 프로필 사진 만들기",
+      "subtitle": "원래 사진과 나란히 봤어요",
+      "panels": [
+        {
+          "beat": "업무용 프로필 사진이 필요한데 가진 사진은 너무 오래됐다.",
+          "shot": "롱샷",
+          "location": "desk",
+          "density": "establishing",
+          "characters": [
+            "달몽"
+          ],
+          "acting": "달몽은 의자에 힘없이 앉아 모니터 속 오래된 사진을 본다. 한 손은 마우스에, 다른 손은 사원증에 얹고 반쯤 감긴 눈으로 사진과 사원증을 번갈아 본다.",
+          "scene": "왼쪽 큰 창으로 따뜻한 빛이 들어오는 창가 책상이다. 모니터와 노트북, 오른쪽 끝 넓은 잎 화분, 왼쪽 펜꽂이와 서류, 남색 머그컵을 낮은 대비로 배치한다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "프로필 사진이 너무 옛날이네."
+            }
+          ]
+        },
+        {
+          "beat": "미브가 AI로 증명사진을 만드는 서비스임을 알고 사진을 올려 본다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "너구리 대리는 오른쪽 옆자리에서 몸을 기울여 달몽의 모니터를 본다. 달몽은 여전히 졸린 표정으로 마우스를 쥐고 사진 파일을 고른다.",
+          "scene": "두 사람의 얼굴이 보이는 구도로, 모니터는 두 사람이 보는 쪽을 향해 뒷면만 보인다. 화면 구성이나 실제 서비스 로고는 그리지 않는다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "미브는 AI 증명사진 서비스래."
+            },
+            {
+              "speaker": "달몽",
+              "text": "사진 올려서 만들어 볼게요."
+            }
+          ]
+        },
+        {
+          "beat": "완성된 사진을 곧바로 쓰지 않고 원래 얼굴과 닮았는지 비교한다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "달몽은 모니터의 두 사진을 번갈아 보다가 눈을 잠깐 동그랗게 뜬다. 마우스를 놓고 손바닥으로 화면을 가리키며, 옆에 선 너구리 대리에게 고개를 돌린다.",
+          "scene": "두 사람의 얼굴이 보이는 어깨 너머 구도로 화면 속 업로드 사진과 생성 사진을 나란히 보여 준다. 두 사진의 털색·얼굴 비례·눈 디자인은 같고, 생성 사진만 배경과 옷매무새가 단정하다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "대리님, 저처럼 보이나요?"
+            }
+          ]
+        },
+        {
+          "beat": "동료와 닮은 모습을 확인하고 새 프로필 사진을 골라 보낸다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "너구리 대리는 화면을 보며 입꼬리를 올리고 고개를 끄덕인다. 달몽은 다시 반쯤 감긴 눈으로 돌아와 작게 미소 짓고, 마우스로 고른 사진을 업무 메시지에 첨부한다.",
+          "scene": "앞선 컷보다 옆으로 물러나 두 사람의 얼굴과 마우스를 쥔 손을 담는다. 모니터는 인물 쪽을 향해 뒷면만 보이며, 남색 머그컵은 손이 닿지 않은 채 놓여 있다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "새 사진도 딱 달몽 씨네."
+            },
+            {
+              "speaker": "달몽",
+              "text": "이걸로 보내야겠어요."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "AI로 새 사진을 만들었다.",
+      "closing_line2": "내 얼굴인지 보고 골랐다.",
+      "alt": "달몽이 업무용 프로필로 쓸 오래된 사진을 보며 난감해한다. 너구리 대리에게 AI 증명사진 서비스 미브를 소개받고 사진을 올린다. 완성된 사진과 원래 사진을 나란히 놓고 자신처럼 보이는지 묻는다. 동료의 확인을 받은 달몽이 작은 미소로 새 사진을 골라 보낸다."
+    },
+    "acting_notes": [],
+    "bubble_issues": [
+      "2컷: 왼쪽 달몽의 말풍선이 오른쪽 너구리 대리의 말풍선보다 먼저 읽히는 배치다. 지정된 대사 순서인 ‘서비스 소개 → 사진을 올리겠다는 응답’과 반대여서 읽는 순서가 헷갈린다.",
+      "4컷: 왼쪽 달몽의 말풍선이 오른쪽 너구리 대리의 말풍선보다 먼저 읽힌다. 지정된 ‘새 사진 평가 → 전송 결정’ 순서와 반대이므로 말풍선 위치 조정이 필요하다."
+    ],
+    "image": "2026-12-10-014440.jpg",
+    "round": 2
+  },
+  "ad": {
+    "course_id": "word-hwp-report",
+    "title": "AI로 완성하는 Word, HWP 보고서 자동화",
+    "url": "https://gptkoreaclass.com/courses/word-hwp-report-automation",
+    "format": "온라인",
+    "style": "당번 추천",
+    "hook": "보고서 쓸 일도 남았네요",
+    "pitch": "보고서 써야 할 때, AI에 일을 시키는 법부터 Word·한글 문서를 자동으로 만드는 법까지 알려 줘요.",
+    "comment": "사진 골랐으면 보고서도 같이 끝내자."
+  }
+}
