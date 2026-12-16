@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T20:01:35.011731+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "맥용 제미나이, 한국에서도 컴퓨터 조작 무료",
+      "summary": "구글이 맥용 제미나이의 파일·프로그램 조작 기능을 무료 이용자에게도 열었습니다. 한국 등 4개국의 만 18세 이상 개인 계정에 영어로 제공합니다.",
+      "comment": "무료여도 내 컴퓨터 맡기는 건 신중히 해.",
+      "category": "서비스·제품",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218505",
+      "source": "AI타임스",
+      "original_title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
+      "lang": "ko",
+      "published": "2026-12-16T08:50:39+00:00"
+    },
+    {
+      "title": "닷츠, 대신 이메일 보내고 답장받아 업무 처리",
+      "summary": "오픈AI가 닷츠에 외부 사람과 이메일을 주고받으며 후속 업무를 처리하는 기능을 추가했습니다. 업체 견적 비교나 행사 일정 조율 등을 맡기는 기능입니다.",
+      "comment": "견적 요청은 맡겨도 최종 선택은 네 몫이야.",
+      "category": "업무활용",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218503",
+      "source": "AI타임스",
+      "original_title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+      "lang": "ko",
+      "published": "2026-12-16T09:02:12+00:00"
+    },
+    {
+      "title": "네이버, 미용실 예약하는 AI 비서 ‘버드’ 출시",
+      "summary": "네이버가 AI 비서 ‘버드’를 출시했습니다. 단골 미용실 예약 등을 대신 처리합니다.",
+      "comment": "예약 맡겨도 날짜랑 시간은 확인해.",
+      "category": "서비스·제품",
+      "link": "https://www.hankyung.com/article/2026121645551",
+      "source": "한국경제",
+      "original_title": "알아서 단골 미용실 예약…네이버 AI비서 '버드' 출시",
+      "lang": "ko",
+      "published": "2026-12-16T08:36:26+00:00"
+    },
+    {
+      "title": "메타, PC 직접 조작하는 ‘뮤즈’ 윈도우 앱 출시",
+      "summary": "메타가 이용자의 허락을 받아 PC를 직접 조작하는 AI 비서 ‘뮤즈’의 윈도우 앱을 출시했습니다. 마이크로소프트 스토어에서 무료로 내려받습니다.",
+      "comment": "무료 다운로드와 무료 이용은 다른 말이야.",
+      "category": "서비스·제품",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218506",
+      "source": "AI타임스",
+      "original_title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
+      "lang": "ko",
+      "published": "2026-12-16T08:44:06+00:00"
+    },
+    {
+      "title": "챗GPT로 보험사 상대 소송…1심서 지급 명령",
+      "summary": "변호사를 선임한 보험사를 상대로 챗GPT를 써서 소송에 대응한 사례가 보도됐습니다. 1심은 보험사에 488만 원을 지급하라고 명령했습니다.",
+      "comment": "한 번 이겼다고 법률 답변 다 믿진 마.",
+      "category": "업무활용",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3UjNXTUNSUkVWQkZqenZ3bm1JTzA5Uzg3bUhGSU9zYXBPV1Y5N2I1aFJSTjNkSThHSVhmbFJnQ1Nlekk2UlYyWnBKMmRYZzhxSVlz?oc=5",
+      "source": "JTBC",
+      "original_title": "변호사 선임한 보험사에 챗GPT로 맞섰다…1심, 488만 원 지급 명령",
+      "lang": "ko",
+      "published": "2026-12-16T11:57:52+00:00"
+    },
+    {
+      "title": "앤트로픽, 러시아군 입대 사기 조직 계정 차단",
+      "summary": "앤트로픽이 외국인을 속여 러시아군에 입대시키려던 조직의 클로드 이용을 적발하고 계정을 차단했습니다. 오픈AI와 메타도 같은 조직의 계정을 차단하거나 정지했습니다.",
+      "comment": "AI가 쓴 채용 안내도 회사부터 확인해.",
+      "category": "정책·사회",
+      "link": "https://zdnet.co.kr/view/?no=20261216204737",
+      "source": "지디넷코리아",
+      "original_title": "앤트로픽, 클로드로 러시아군 병력 모은 조직 적발…최소 52명 가담",
+      "lang": "ko",
+      "published": "2026-12-16T11:47:37+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "① 여러 업체에 견적 메일을 쓰다 지친 냐옹 대리가 ② 닷츠에 견적 요청을 맡기고 ③ 돌아온 답장 비교까지 맡긴 뒤 ④ 최종 업체를 골라 달라는 상사에게 ‘결재까지 제가 대신해요?’라고 되묻는다.",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218503",
+    "source": "AI타임스",
+    "original_title": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+    "lang": "ko",
+    "published": "2026-12-16T09:02:12+00:00"
+  },
+  "chat_line": {
+    "line": "업체 견적 메일, AI한테 맡겨보고 싶으세요?",
+    "about": "닷츠, 대신 이메일 보내고 답장받아 업무 처리",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218503"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 43,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 19,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 12,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 9,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 9,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 27,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 25,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 10,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 5,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 2,
+    "topic": "오픈AI '닷츠', 사용자 대신 외부인과 이메일 주고받으며 업무 처리",
+    "source": "AI타임스",
+    "problems": [
+      "3컷: 냐옹의 말풍선 꼬리가 냐옹이 아니라 노트북 화면 쪽을 가리킨다. 꼬리 방향을 화자 쪽으로 수정해야 한다.",
+      "4컷: 왼쪽에 냐옹의 답변, 오른쪽에 거북 팀장의 질문이 배치되어 일반적인 좌→우 독서 순서로 읽으면 답변이 질문보다 먼저 나온다.",
+      "4컷: 거북 팀장의 말풍선이 책상에 올린 손 일부와 팔을 가린다."
+    ],
+    "made_at": "2026-12-17T05:01+09:00",
+    "title": "AI에 맡긴 견적 메일",
+    "script": {
+      "title": "AI에 맡긴 견적 메일",
+      "subtitle": "답장을 모아 업체를 골랐다",
+      "panels": [
+        {
+          "beat": "냐옹은 여러 업체에 같은 견적 요청 메일을 반복해 쓰고 있다.",
+          "shot": "롱샷",
+          "location": "meeting",
+          "density": "establishing",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "냐옹은 노트북을 보며 흰 앞발 하나를 키보드에 얹고 다른 팔로 턱을 받친다. 반쯤 내리깐 눈과 뒤로 살짝 젖힌 귀를 유지하고, 너구리는 옆자리에서 냐옹을 바라본다.",
+          "scene": "긴 나무 테이블과 화이트보드가 있는 회의실을 따뜻한 저채도로 그린다. 노트북 화면은 냐옹을 향하고 독자에게는 뒷면이 보이며, 벽걸이 화면에는 도형만 있다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "같은 견적 요청을 몇 번 쓰냐."
+            }
+          ]
+        },
+        {
+          "beat": "닷츠는 사용자를 대신해 메일을 주고받는 AI다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "너구리는 뉴스 기사를 띄운 휴대전화를 냐옹 쪽으로 내민다. 냐옹은 팔짱을 낀 채 턱을 살짝 들고 휴대전화로 시선을 옮긴다.",
+          "scene": "두 인물의 얼굴과 테이블 가장자리만 남긴다. 휴대전화 화면은 두 인물을 향하고 독자에게는 기기 뒷면이 보인다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "닷츠는 메일을 주고받는 AI래."
+            },
+            {
+              "speaker": "너구리 대리",
+              "text": "견적 요청도 대신 맡겨 봐."
+            }
+          ]
+        },
+        {
+          "beat": "견적 요청을 맡겨 받은 답장에서 가격뿐 아니라 납품일도 비교한다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "냐옹"
+          ],
+          "acting": "냐옹은 노트북의 두 답장을 번갈아 보며 한쪽 앞발로 터치패드를 누른다. 입을 작게 다물고 꼬리 끝을 멈춘 채 납품일에 시선을 고정한다.",
+          "scene": "시간이 지난 뒤, 냐옹의 어깨 너머에서 화면과 옆얼굴이 함께 보이는 구도다. 냐옹을 향한 화면에는 돌아온 견적 답장 두 개를 나란히 놓고, 한쪽은 낮은 가격과 늦은 납품일로 표시한다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "싸도 납품일이 늦네."
+            }
+          ]
+        },
+        {
+          "beat": "냐옹은 조건에 맞는 업체를 골라 결재를 요청한다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "거북 팀장"
+          ],
+          "acting": "거북 팀장은 테이블 끝에 한 손을 얹고 냐옹을 바라본다. 냐옹은 선택한 답장을 띄운 노트북을 팀장 쪽으로 돌린 뒤, 눈을 감고 아주 작게 웃는다.",
+          "scene": "노트북 화면은 팀장을 향하고 독자에게는 뒷면이 보인다. 두 사람의 얼굴과 노트북을 돌려 건네는 동작을 중심으로 그린다.",
+          "bubbles": [
+            {
+              "speaker": "거북 팀장",
+              "text": "냐옹 대리, 업체는 골랐어요?"
+            },
+            {
+              "speaker": "냐옹",
+              "text": "네. 결재는 팀장님 몫입니다."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "견적 메일은 AI가 주고받았다.",
+      "closing_line2": "나는 조건을 보고 업체를 골랐다.",
+      "alt": "회의실에서 같은 견적 요청 메일을 반복해 쓰던 냐옹에게 너구리가 메일을 대신 주고받는 AI 닷츠를 소개한다. 요청을 맡긴 냐옹은 돌아온 답장의 가격과 납품일을 비교한다. 업체를 골랐냐는 거북 팀장에게 노트북을 돌려 보여 주며 결재는 팀장님 몫이라고 작게 웃는다."
+    },
+    "acting_notes": [
+      "2컷: 너구리가 휴대전화를 냐옹에게 제시하는 듯하지만 화면은 너구리 쪽을 향하고 있다. 함께 화면을 보는 연출이라면 냐옹 쪽으로 기기를 돌리고 시선도 화면에 맞추는 편이 명확하다."
+    ],
+    "bubble_issues": [
+      "3컷: 냐옹의 말풍선 꼬리가 냐옹이 아니라 노트북 화면 쪽을 가리킨다. 꼬리 방향을 화자 쪽으로 수정해야 한다.",
+      "4컷: 왼쪽에 냐옹의 답변, 오른쪽에 거북 팀장의 질문이 배치되어 일반적인 좌→우 독서 순서로 읽으면 답변이 질문보다 먼저 나온다.",
+      "4컷: 거북 팀장의 말풍선이 책상에 올린 손 일부와 팔을 가린다."
+    ],
+    "image": "2026-12-17-050512.jpg",
+    "round": 1
+  },
+  "ad": {
+    "course_id": "ms-office-auto",
+    "title": "코드없이 끝내는, MS office 업무자동화",
+    "url": "https://gptkoreaclass.com/courses/ms-office-automation",
+    "format": "온라인",
+    "style": "팁",
+    "hook": "엑셀 반복 작업도 AI에 맡기려면",
+    "pitch": "엑셀·PPT·워드에서 반복하는 일은 AI로 자동화하는 법을 배워 두면 편해요. 이 강의에서 배워요.",
+    "comment": "일은 맡겨도, 확인까지 빼먹진 마."
+  }
+}
