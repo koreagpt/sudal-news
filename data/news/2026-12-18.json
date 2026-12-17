@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T20:01:25.576663+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "제품 주소 넣으면 리뷰 분석부터 광고 제작까지",
+      "summary": "플러스제로가 제품 페이지 주소를 넣으면 이용자 리뷰를 분석해 광고 배너와 카드뉴스를 만드는 ‘캠펭’을 출시했습니다.",
+      "comment": "고객이 남긴 리뷰로 광고 문구도 만들어 볼래요!",
+      "category": "업무활용",
+      "link": "https://zdnet.co.kr/view/?no=20261217173836",
+      "source": "지디넷코리아",
+      "original_title": "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
+      "lang": "ko",
+      "published": "2026-12-17T09:09:17+00:00"
+    },
+    {
+      "title": "구글, 보고 듣고 말하는 작업을 동시에 하는 AI 공개",
+      "summary": "구글이 실시간 대화 AI 모델 ‘제미나이 라이브 1’과 ‘듀플렉스 1’을 공개했습니다. 대화 중 맞장구를 치거나 주변 상황에 따라 먼저 말을 건넵니다.",
+      "comment": "말하는 중에도 반응한다니 직접 대화해 보고 싶어요!",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+      "source": "AI타임스",
+      "original_title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
+      "lang": "ko",
+      "published": "2026-12-17T08:58:03+00:00"
+    },
+    {
+      "title": "챗GPT·클로드에서 대화로 주문·반품 처리",
+      "summary": "테크타카가 물류 서비스 ‘아르고’를 챗GPT·클로드에 연결했습니다. 대화로 주문과 반품을 처리하는 기능입니다.",
+      "comment": "주문·반품 업무를 말로 어떻게 처리하는지 궁금해요!",
+      "category": "업무활용",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQQU11Z1NPMGR3b3NhaFBqa2hnWW1rdXJER3NJMzNzcWhhQUlSdHpmV0VKZ240SDNyVkdjUi1UN0JpVmJOSXBpUV91MzZvLVhXVExlNlZmZEVnVG9haE5zMS15cy1TLTl0cWt3QjZoaVIzYS1nVmg5MnVlVjlweldYQlpvUHlTTHB1QlBsM3B1TzBXWUNtUFI1LTMxaU9RNndkXy01TDhsQnNHLU9sQ00wOV81b2NBaEl0LVN5RVl1d0dIWVBPU1A1YTFpZ0diT0VPZW9uRHU3OC00c0VtWVZkaGQ4WHA5V21pZmhxdW8xVVRWc0pYNXprdHRRcFJob3kwckhsZEZMX3VrMWhUVEtQa3VUZWhtVXpvTUlheDBzYmR4WE4xWVAtRThoV0VkWWdCODMxZndPTmY0WGJu?oc=5",
+      "source": "바이라인네트워크",
+      "original_title": "테크타카, 챗GPT·클로드에 풀필먼트 서비스 ‘아르고’ 연동…대화로 주문·반품 처리",
+      "lang": "ko",
+      "published": "2026-12-17T09:55:02+00:00"
+    },
+    {
+      "title": "메타 뮤즈, 소리 맞춘 영상 최대 30초 생성",
+      "summary": "메타가 ‘뮤즈’에 새 이미지·동영상 생성 모델을 도입했습니다. 최대 30초 영상을 만들고, 영상에 소리를 맞추거나 여러 장면을 연결합니다.",
+      "comment": "짧은 영상에 소리까지 맞춰 만들어 보고 싶어요!",
+      "category": "서비스·제품",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218551",
+      "source": "AI타임스",
+      "original_title": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
+      "lang": "ko",
+      "published": "2026-12-17T09:08:27+00:00"
+    },
+    {
+      "title": "롯데이노베이트, 산업 현장용 AI 통번역 출시",
+      "summary": "롯데이노베이트가 건설 현장에서 쌓은 AI 통번역 기술을 구독형 서비스로 출시했습니다. 실시간 통역과 문서·영상 번역, 양방향 소통 기능을 제공합니다.",
+      "comment": "외국어로 업무 설명할 때 한번 써 보고 싶어요!",
+      "category": "서비스·제품",
+      "link": "https://www.inews24.com/view/2038667",
+      "source": "아이뉴스24",
+      "original_title": "롯데이노베이트, 통합 AI 플랫폼 기반 산업 특화 통번역 서비스 출시",
+      "lang": "ko",
+      "published": "2026-12-17T07:57:14+00:00"
+    },
+    {
+      "title": "미 하원 민주당, 일자리 보호 담은 AI 권리장전 공개",
+      "summary": "미국 하원 민주당이 AI 안전성 검사 의무화와 일자리 보호 등을 담은 10개 정책 원칙을 공개했습니다. 새 의회에서 결의안으로 상정한 뒤 법안을 마련할 계획입니다.",
+      "comment": "일자리 보호가 어떤 법으로 이어질지 지켜볼래요!",
+      "category": "정책·사회",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218580",
+      "source": "AI타임스",
+      "original_title": "미 하원 민주당, 'AI 권리장전' 공개...안전성 검사 의무화·토큰 수수료 부과",
+      "lang": "ko",
+      "published": "2026-12-17T07:20:00+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "광고 문구를 쓰다 멈춘 뭉뭉 인턴이 제품 주소를 캠펭에 넣고, AI가 분석한 고객 리뷰를 읽고, 만들어진 배너와 카드뉴스를 확인한 뒤 동료에게 검토를 부탁하는 4컷입니다.",
+    "link": "https://zdnet.co.kr/view/?no=20261217173836",
+    "source": "지디넷코리아",
+    "original_title": "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
+    "lang": "ko",
+    "published": "2026-12-17T09:09:17+00:00"
+  },
+  "chat_line": {
+    "line": "광고 만들 때 고객 리뷰도 참고하시나요?",
+    "about": "제품 주소 넣으면 리뷰 분석부터 광고 제작까지",
+    "link": "https://zdnet.co.kr/view/?no=20261217173836"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 49,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 19,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 13,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 14,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 1,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 18,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 25,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 8,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 5,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 3,
+    "topic": "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
+    "source": "지디넷코리아",
+    "problems": [
+      "3컷: 뭉뭉의 말풍선 꼬리가 뭉뭉이 아니라 노트북 화면 안쪽을 향해 있어 화자 연결이 불명확하다."
+    ],
+    "made_at": "2026-12-18T05:01+09:00",
+    "title": "고객 후기로 AI 광고 만들기",
+    "script": {
+      "title": "고객 후기로 AI 광고 만들기",
+      "subtitle": "만든 문구는 후기와 맞춰 봐요",
+      "panels": [
+        {
+          "beat": "뭉뭉이 제품 광고에 무슨 말을 써야 할지 몰라 멈춘다.",
+          "shot": "롱샷",
+          "location": "other",
+          "density": "establishing",
+          "characters": [
+            "뭉뭉",
+            "너구리 대리"
+          ],
+          "acting": "뭉뭉은 제품 사진을 내려다보며 둥근 앞발로 펜을 쥔 채 어깨를 웅크린다. 너구리 대리는 옆에서 빈 광고 용지를 바라본다.",
+          "scene": "사내 광고 작업 코너의 나무 테이블에 제품 사진과 빈 광고 용지가 놓여 있고 노트북은 닫혀 있다. 크림색 배경과 남색 게시판을 낮은 대비로 그린다.",
+          "bubbles": [
+            {
+              "speaker": "뭉뭉",
+              "text": "제품 자랑을 뭘로 쓰죠?"
+            }
+          ]
+        },
+        {
+          "beat": "캠펭이 고객 후기를 분석해 광고를 만드는 AI임을 알게 된다.",
+          "shot": "미디엄",
+          "location": "other",
+          "density": "contact",
+          "characters": [
+            "뭉뭉",
+            "너구리 대리"
+          ],
+          "acting": "너구리 대리는 뭉뭉을 보며 노트북 쪽으로 손바닥을 편다. 뭉뭉은 귀를 세우고 자신을 향한 화면을 보며 제품 주소를 입력한다.",
+          "scene": "두 인물의 얼굴과 노트북 뒷면이 보이는 구도다. 테이블과 제품 사진만 남기고 배경을 줄인다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "캠펭은 광고 만드는 AI야."
+            },
+            {
+              "speaker": "너구리 대리",
+              "text": "고객 후기를 분석해서 만들어."
+            }
+          ]
+        },
+        {
+          "beat": "뭉뭉이 AI가 만든 광고에서 후기가 뒷받침하지 않는 표현을 발견한다.",
+          "shot": "미디엄",
+          "location": "other",
+          "density": "contact",
+          "characters": [
+            "뭉뭉"
+          ],
+          "acting": "뭉뭉은 귀를 쫑긋 세우고 화면의 후기 요약과 광고 문구를 번갈아 본다. 한 앞발로 화면 속 ‘가장’을 짚고 다른 앞발은 마우스에 얹는다.",
+          "scene": "뭉뭉의 어깨 너머로 볼과 입이 보이게 잡고, 화면은 뭉뭉을 향한다. 가상 작업 예시로 후기 요약의 ‘가볍다’와 배너 초안의 ‘가장 가벼운’을 크게 보여 준다.",
+          "bubbles": [
+            {
+              "speaker": "뭉뭉",
+              "text": "‘가장’은 후기에 없는데요?"
+            }
+          ]
+        },
+        {
+          "beat": "뭉뭉이 과장된 말을 빼고 동료에게 광고 검토를 부탁한다.",
+          "shot": "미디엄",
+          "location": "other",
+          "density": "contact",
+          "characters": [
+            "뭉뭉",
+            "너구리 대리"
+          ],
+          "acting": "뭉뭉은 수정한 광고 출력물을 너구리 대리에게 건네며 눈을 감고 활짝 웃고 꼬리를 흔든다. 너구리 대리는 출력물을 받아 들고 후기 요약 옆에 나란히 놓는다.",
+          "scene": "테이블 위에 ‘가벼워요’로 고친 배너와 카드뉴스 초안, 고객 후기 요약 출력물을 펼친다. 노트북은 덮어 두고 두 사람의 얼굴과 종이를 함께 담는다.",
+          "bubbles": [
+            {
+              "speaker": "뭉뭉",
+              "text": "대리님, 광고 좀 봐 주세요."
+            },
+            {
+              "speaker": "너구리 대리",
+              "text": "응, 후기랑 맞는지 보자."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "고객 후기로 광고 초안을 얻었다.",
+      "closing_line2": "후기에 없는 말은 뺐다.",
+      "alt": "광고 문구를 못 쓰던 뭉뭉에게 너구리 대리가 고객 후기를 분석해 광고를 만드는 AI 서비스 캠펭을 알려 준다. 제품 주소를 넣은 뭉뭉은 후기의 ‘가볍다’가 광고에서 ‘가장 가벼운’으로 바뀐 것을 발견한다. 과장된 말을 뺀 배너와 카드뉴스를 출력해 대리에게 함께 검토해 달라고 부탁한다."
+    },
+    "acting_notes": [
+      "4컷: 검토를 부탁하며 건네는 광고 출력물의 앞면이 독자 쪽을 향해 있어, 두 인물이 광고 뒷면을 보며 대화하는 구도다. 출력물을 너구리 대리 쪽으로 기울이면 검토 상황이 더 자연스럽다."
+    ],
+    "bubble_issues": [
+      "3컷: 뭉뭉의 말풍선 꼬리가 뭉뭉이 아니라 노트북 화면 안쪽을 향해 있어 화자 연결이 불명확하다."
+    ],
+    "image": "2026-12-18-050637.jpg",
+    "round": 1
+  },
+  "ad": {
+    "course_id": "word-hwp-report",
+    "title": "AI로 완성하는 Word, HWP 보고서 자동화",
+    "url": "https://gptkoreaclass.com/courses/word-hwp-report-automation",
+    "format": "온라인",
+    "style": "당번 추천",
+    "hook": "보고서 작업도 AI에 맡겨 봐요",
+    "pitch": "워드·한글로 보고서 쓰실 때 도움 되겠어요. AI에 요청하는 법부터 문서 작업을 자동으로 처리하는 법까지 알려 줘요.",
+    "comment": "저도 오늘 보고서에 써 볼래요!"
+  }
+}
