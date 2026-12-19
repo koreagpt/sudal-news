@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-19T19:51:05.759529+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "윈도우 챗GPT도 말로 컴퓨터 조작",
+      "summary": "오픈AI가 윈도우용 챗GPT 앱에 ‘스카이다이브’를 출시했습니다. 컴퓨터 화면을 보면서 음성 지시에 따라 마우스와 키보드를 조작하는 기능입니다.",
+      "comment": "말로 시켜도, 제대로 했는지는 확인해.",
+      "category": "서비스·제품",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+      "source": "AI타임스",
+      "original_title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+      "lang": "ko",
+      "published": "2026-12-19T09:31:38+00:00"
+    },
+    {
+      "title": "네이버 버드, 취향 기억해 필요한 일 제안",
+      "summary": "네이버의 AI 비서 ‘버드’는 대화에서 파악한 취향과 생활 습관을 기억해 필요한 일을 먼저 제안합니다. 데이터는 이용자가 미리 동의·승인한 범위에서 사용합니다.",
+      "comment": "잘 기억하는 비서일수록 동의부터 읽어.",
+      "category": "서비스·제품",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681837",
+      "source": "블로터",
+      "original_title": "[네이버 버드] AI는 나를 얼마나 알고 있을까",
+      "lang": "ko",
+      "published": "2026-12-18T07:54:54+00:00"
+    },
+    {
+      "title": "개인정보위, AI 안경에 촬영·녹음 표시 권고",
+      "summary": "개인정보보호위원회가 스마트 안경 개인정보 보호 안내서를 공개했습니다. 촬영·녹음 표시 기능을 넣고, 이 기능을 무력화하지 못하도록 하라는 권고를 담았습니다.",
+      "comment": "찍히는 사람도 찍히는 줄은 알아야지.",
+      "category": "정책·사회",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681882",
+      "source": "블로터",
+      "original_title": "구글·메타·삼성 만난 개인정보위…AI 안경 촬영 표시 권고 [현장+]",
+      "lang": "ko",
+      "published": "2026-12-18T10:43:59+00:00"
+    },
+    {
+      "title": "구글, 대화로 업무용 AI 맞춤 학습하는 도구 공개",
+      "summary": "구글이 대화 몇 차례로 업무에 맞게 AI를 추가 학습시키는 도구를 공개했습니다. 보유한 데이터 분석부터 모델 선택, 추가 학습과 성능 평가까지 자동으로 진행합니다.",
+      "comment": "만들기 쉬워져도, 업무에 맞는지는 따져봐.",
+      "category": "업무활용",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+      "source": "AI타임스",
+      "original_title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+      "lang": "ko",
+      "published": "2026-12-19T08:51:30+00:00"
+    },
+    {
+      "title": "AI용 메모리 수요 늘자 노트북·게임기도 가격 상승",
+      "summary": "AI 데이터센터 증설 경쟁으로 메모리 반도체 가격이 오르면서 게임기·태블릿·노트북 가격도 뛰었습니다. 지난해 70만원이던 스위치2·게임 묶음은 올해 같은 돈으로 본체도 사기 어렵습니다.",
+      "comment": "노트북 바꿀 돈부터 다시 계산해야겠네.",
+      "category": "정책·사회",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681851",
+      "source": "블로터",
+      "original_title": "산타도 등골 휜다…게임기·노트북 덮친 '칩플레이션'",
+      "lang": "ko",
+      "published": "2026-12-19T03:00:04+00:00"
+    },
+    {
+      "title": "정부, AI가 쇼핑하고 결제하는 실증사업 추진",
+      "summary": "정부가 AI가 쇼핑한 상품을 결제까지 하는 실증사업을 추진합니다. 내년 3월 발주를 목표로 첫해 50억~60억원을 투입하는 방안을 검토 중입니다.",
+      "comment": "물건 고르는 것과 내 돈 쓰는 건 다르지.",
+      "category": "정책·사회",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158512",
+      "source": "테크M",
+      "original_title": "정부, '에이전틱 페이' 실증사업 추진...내년 3월 발주·50~60억원 예상",
+      "lang": "ko",
+      "published": "2026-12-18T08:43:15+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "① 냐옹 대리가 마우스를 붙잡고 반복 작업을 하다가 ② 윈도우 챗GPT에 말로 작업을 시키고 ③ 팔짱을 낀 채 화면을 지켜보다가 ④ 퇴근하려는 동료에게 ‘조작은 맡겼고, 확인은 내가 해’라며 다시 화면을 들여다본다.",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+    "source": "AI타임스",
+    "original_title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+    "lang": "ko",
+    "published": "2026-12-19T09:31:38+00:00"
+  },
+  "chat_line": {
+    "line": "컴퓨터에 말로 시킨다면 무슨 일부터 맡기실래요?",
+    "about": "윈도우 챗GPT도 말로 컴퓨터 조작",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218643"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 24,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 8,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 12,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 9,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 1,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 2,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 2,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 2,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 2,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 2,
+    "topic": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+    "source": "AI타임스",
+    "problems": [],
+    "made_at": "2026-12-20T04:51+09:00",
+    "title": "AI에 맡긴 PC 조작",
+    "script": {
+      "title": "AI에 맡긴 PC 조작",
+      "subtitle": "윈도우에서도 일을 맡겨 본다",
+      "panels": [
+        {
+          "beat": "냐옹은 같은 컴퓨터 조작을 반복하느라 퇴근 준비를 못 한다.",
+          "shot": "롱샷",
+          "location": "desk",
+          "density": "establishing",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "냐옹은 화면을 보며 흰 앞발로 마우스를 쥐고, 다른 팔은 책상에 걸친다. 반쯤 내리깐 눈과 뒤로 기운 귀를 유지하고 꼬리 끝을 탁탁 친다. 오른쪽 자리의 너구리는 가방을 챙기다 냐옹을 돌아본다.",
+          "scene": "왼쪽 큰 창으로 저녁빛이 들고 노란 천장 조명이 켜진 사무실이다. 모니터와 노트북, 오른쪽 끝 화분, 왼쪽 펜꽂이와 서류, 남색 머그컵을 고정 배치한다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "같은 걸 몇 번 누르는 거야."
+            }
+          ]
+        },
+        {
+          "beat": "윈도우로 확대된 AI 작업 기능 소식을 듣고 말로 반복 작업을 맡긴다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "너구리는 휴대전화를 자기 쪽으로 향해 기사를 읽으며 냐옹에게 말한다. 냐옹은 모니터를 바라본 채 마우스에서 앞발을 떼고 짧게 지시한다.",
+          "scene": "두 인물의 얼굴이 보이는 책상 앞 구도이며 모니터는 뒷면만 보인다. 노트북은 덮어 둔다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "윈도우 챗GPT도 조작한대."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "이 반복 작업을 해 줘."
+            }
+          ]
+        },
+        {
+          "beat": "냐옹은 조작이 진행되는 것과 원하는 결과가 나오는 것은 별개임을 짚는다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "냐옹"
+          ],
+          "acting": "냐옹은 팔짱을 끼고 턱을 살짝 든 채 화면을 지켜본다. 잠시 뒤 한쪽 앞발을 풀어 마우스에 얹고, 결과를 확인하려고 몸을 조금 앞으로 기울인다.",
+          "scene": "냐옹의 얼굴과 상체를 중심으로 잡고 모니터 뒷면을 화면 가장자리에 둔다. 배경은 책상 모서리와 머그컵만 남긴다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "끝났는지는 내가 봐야겠네."
+            }
+          ]
+        },
+        {
+          "beat": "냐옹은 반복 조작 대신 결과를 확인하는 데 손을 쓴다.",
+          "shot": "미디엄",
+          "location": "desk",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "가방을 멘 너구리가 책상 옆에서 걸음을 멈추자 냐옹이 잠깐 고개를 돌려 말한다. 냐옹은 다시 화면으로 시선을 돌리고 마우스를 움직여 결과를 차례로 살핀다. 귀는 편안한 각도로 돌아온다.",
+          "scene": "너구리의 얼굴과 앉아 있는 냐옹의 얼굴이 함께 보이게 잡는다. 모니터 화면은 냐옹을 향하고 독자에게는 뒷면만 보인다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "조작은 맡겼어."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "확인은 내가 하고 갈게."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "반복 조작은 AI에 맡겼다.",
+      "closing_line2": "나는 결과를 확인했다.",
+      "alt": "사무실에서 냐옹 대리가 반복 클릭에 지쳐 있다. 퇴근을 준비하던 너구리가 윈도우에서도 AI가 조작한다는 소식을 전하자, 냐옹은 말로 작업을 맡긴다. 팔짱을 끼고 지켜보던 냐옹은 다시 마우스를 잡는다. 너구리에게 조작은 맡겼고 확인은 직접 하고 가겠다고 말하며 결과를 살핀다."
+    },
+    "acting_notes": [
+      "2컷: 냐옹이 너구리를 바라보며 손바닥을 내밀고 있어, AI가 아니라 너구리에게 반복 작업을 시키는 장면으로 읽힐 수 있다.",
+      "3컷: 팔짱을 낀 모습과 마우스를 조작하는 모습이 한 공간에 함께 있어, 작업을 맡긴 뒤 결과를 확인한다는 행동 흐름이 불분명하다.",
+      "4컷: 확인하고 가겠다는 대사와 달리 냐옹의 시선이 모니터가 아닌 너구리 쪽을 향해 있어, 결과 확인 동작은 명확하게 드러나지 않는다.",
+      "엑스트라: 3컷: 냐옹 대리가 좌우에 두 명 동시에 등장한다. 시간 경과나 별도 장면을 나타내는 구분이 없어, 대본에 없는 동일 인물의 복제처럼 보인다."
+    ],
+    "bubble_issues": [],
+    "image": "2026-12-20-045306.jpg",
+    "round": 1
+  },
+  "ad": {
+    "course_id": "data-analysis",
+    "title": "AI를 활용한 엑셀 자동화와 데이터 분석",
+    "url": "https://gptkoreaclass.com/courses/data-analysis",
+    "format": "온라인",
+    "style": "공감",
+    "hook": "엑셀 반복 작업에 지쳤다면",
+    "pitch": "엑셀에서 같은 작업을 되풀이할 때, 챗GPT로 자동화하는 법을 배워 보세요. 데이터 분석도 배워요.",
+    "comment": "계산은 맡겨도 숫자는 네가 확인해."
+  }
+}
