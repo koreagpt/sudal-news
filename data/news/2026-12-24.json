@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T20:01:37.225233+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "카카오, 말로 메시지·송금 맡기는 ‘하츠’ 공개",
+      "summary": "카카오가 29일 비공개 시험을 앞둔 AI ‘하츠’의 주요 기능을 공개했습니다. 음성으로 요청하면 카카오톡 메시지 보내기, 선물 고르기, 송금, 일정 관리 등을 대신하는 기능입니다.",
+      "comment": "말로 일정 맡기는 기능부터 써 보고 싶어요!",
+      "category": "서비스·제품",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158649",
+      "source": "테크M",
+      "original_title": "\"엄마한테 늦는다고 보내줘\"...카카오 AI 에이전트 '하츠' 29일 출격",
+      "lang": "ko",
+      "published": "2026-12-23T07:03:28+00:00"
+    },
+    {
+      "title": "회의록부터 이메일 초안까지, ‘일레븐AI’ 공개",
+      "summary": "일레븐랩스가 회의를 기록하는 컴퓨터용 앱 ‘일레븐AI’를 맥용 사전 체험 버전으로 공개했습니다. 온라인·대면 회의를 기록해 회의록, 요약본, 업무 목록, 이메일 초안을 만듭니다.",
+      "comment": "회의 끝나고 보낼 메일까지 맡겨 보고 싶어요!",
+      "category": "업무활용",
+      "link": "https://www.etnews.com/20261223000480",
+      "source": "전자신문",
+      "original_title": "일레븐랩스, 회의 기록·음성 인식 AI 앱 '일레븐AI' 공개",
+      "lang": "ko",
+      "published": "2026-12-23T10:12:24+00:00"
+    },
+    {
+      "title": "클로드에서 국내 판례로 법률 쟁점 검토한다",
+      "summary": "로앤컴퍼니가 법률 AI ‘슈퍼로이어’를 클로드에 연결하는 기능을 출시했습니다. 국내 판례 552만 건을 바탕으로 법률 쟁점을 분석하고 검토 의견서를 작성합니다.",
+      "comment": "판례 찾고 의견서 쓰는 과정을 보고 싶어요!",
+      "category": "업무활용",
+      "link": "https://www.etnews.com/20261223000497",
+      "source": "전자신문",
+      "original_title": "클로드서 국내 판례 기반 답변…로앤컴퍼니 '슈퍼로이어' 연동",
+      "lang": "ko",
+      "published": "2026-12-23T14:01:19+00:00"
+    },
+    {
+      "title": "구글, AI의 위험한 행동 막는 감시 AI 공개",
+      "summary": "구글이 AI의 행동을 실행 전에 살피고 위험하면 막는 감시 AI를 공개했습니다. 외부의 악성 지시로 AI를 오작동시키는 공격의 성공률을 방어 장치가 없을 때의 3분의 1로 낮췄습니다.",
+      "comment": "AI에게 일을 맡길 때 이런 장치도 확인해야겠어요!",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+      "source": "AI타임스",
+      "original_title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+      "lang": "ko",
+      "published": "2026-12-23T08:48:07+00:00"
+    },
+    {
+      "title": "장애인 TV 지원, AI 이용권도 고르게 바꾼다",
+      "summary": "정부가 시청각장애인에게 같은 규격의 TV를 주던 지원을 바우처 방식으로 바꿉니다. 원하는 TV나 유료방송, AI 서비스 이용권 등을 직접 고르도록 하는 계획을 내년부터 단계적으로 추진합니다.",
+      "comment": "필요한 서비스를 직접 고를 수 있게 되네요!",
+      "category": "정책·사회",
+      "link": "https://zdnet.co.kr/view/?no=20261223183120",
+      "source": "지디넷코리아",
+      "original_title": "장애인용 TV 대신 유료방송·AI 이용권 바우처 나눈다",
+      "lang": "ko",
+      "published": "2026-12-23T09:31:20+00:00"
+    },
+    {
+      "title": "KAIST, 강의계획서에 AI 사용 기준 적는다",
+      "summary": "KAIST가 내년 봄학기부터 수업 활동별 AI 사용 기준을 강의계획서에 적도록 할 계획입니다. 교육·평가 모델 수립위원회도 꾸려 수업과 평가, 학생 선발 방식을 새로 설계합니다.",
+      "comment": "과제 시작 전에 AI 사용 기준부터 확인하겠어요!",
+      "category": "교육",
+      "link": "https://zdnet.co.kr/view/?no=20261223194450",
+      "source": "지디넷코리아",
+      "original_title": "KAIST, AI 시대 평가위한 커리큘럼 개편 착수",
+      "lang": "ko",
+      "published": "2026-12-23T10:44:50+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "뭉뭉 인턴이 회의 중 받아쓰느라 발언을 놓치는 1컷, 맥에서 일레븐AI로 다음 회의를 기록하는 2컷, 생성된 회의록과 업무 목록을 확인하는 3컷, 이메일 초안을 검토하며 회의 후 정리를 마치는 4컷으로 구성합니다.",
+    "link": "https://www.etnews.com/20261223000480",
+    "source": "전자신문",
+    "original_title": "일레븐랩스, 회의 기록·음성 인식 AI 앱 '일레븐AI' 공개",
+    "lang": "ko",
+    "published": "2026-12-23T10:12:24+00:00"
+  },
+  "chat_line": {
+    "line": "카톡에서 말로 일정 맡기기, 써 보고 싶으세요?",
+    "about": "카카오, 말로 메시지·송금 맡기는 ‘하츠’ 공개",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158649"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 45,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 17,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 10,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 7,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 11,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 19,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 11,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 9,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 5,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": false,
+    "attempts": 3,
+    "topic": "일레븐랩스, 회의 기록·음성 인식 AI 앱 '일레븐AI' 공개",
+    "source": "전자신문",
+    "problems": [
+      "Panel 2: leave a clearly empty background area (about 35% of the panel width) above or beside 너구리 대리's head for a speech bubble; keep other heads away from it."
+    ],
+    "made_at": "2026-12-24T05:07+09:00",
+    "title": "AI 회의록, 날짜는 수정",
+    "script": {
+      "title": "AI 회의록, 날짜는 수정",
+      "subtitle": "받아쓰기 대신 회의에 집중해요",
+      "panels": [
+        {
+          "beat": "뭉뭉이 회의 내용을 받아쓰다가 이어지는 말을 놓친다.",
+          "shot": "롱샷",
+          "location": "meeting",
+          "density": "establishing",
+          "characters": [
+            "뭉뭉",
+            "너구리 대리",
+            "거북 팀장"
+          ],
+          "acting": "뭉뭉은 공책을 보며 둥근 앞발로 펜을 바쁘게 움직이다 고개를 든다. 귀가 처지고 몸은 테이블 앞으로 기울어 있으며, 맞은편 팀장은 설명하던 손을 잠시 멈춘다.",
+          "scene": "긴 나무 테이블과 도형만 표시된 벽걸이 화면, 화이트보드가 있는 회의실이다. 크림색과 나무색 배경에 밝고 고른 조명을 쓰고, 뭉뭉의 민트색 맨투맨과 노란 사원증 끈을 또렷하게 그린다.",
+          "bubbles": [
+            {
+              "speaker": "뭉뭉",
+              "text": "적느라 다음 말을 놓쳤어요."
+            }
+          ]
+        },
+        {
+          "beat": "다음 회의에서는 음성으로 회의를 기록하는 AI 앱을 써 보기로 한다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "뭉뭉",
+            "너구리 대리",
+            "거북 팀장"
+          ],
+          "acting": "너구리 대리는 뭉뭉을 보며 펼친 앞발로 노트북을 가리킨다. 뭉뭉은 노트북에 한쪽 앞발을 얹고 동료들을 바라보며, 팀장은 고개를 끄덕인다.",
+          "scene": "다음 회의가 시작되기 전, 같은 테이블에 녹음용 노트북을 놓는다. 화면은 뭉뭉 쪽을 향하고 독자에게는 기기 뒷면만 보이며, 실제 제품 로고는 없다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "일레븐AI가 회의를 기록한대."
+            },
+            {
+              "speaker": "뭉뭉",
+              "text": "대리님, 녹음해도 될까요?"
+            }
+          ]
+        },
+        {
+          "beat": "기록을 읽어 보니 일정 날짜를 바로잡아야 한다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "뭉뭉",
+            "거북 팀장"
+          ],
+          "acting": "회의를 마친 뭉뭉은 화면을 읽다가 귀를 쫑긋 세우고 한쪽 앞발을 입력 장치에 올린다. 옆으로 다가온 팀장은 화면의 날짜를 가리키며, 두 인물의 얼굴은 모두 보인다.",
+          "scene": "노트북은 두 인물을 향하게 두고 화면 글자는 보이지 않게 한다. 배경은 테이블 가장자리만 남겨 기록을 함께 확인하는 행동에 집중한다.",
+          "bubbles": [
+            {
+              "speaker": "거북 팀장",
+              "text": "뭉뭉 씨, 날짜는 맞아요?"
+            },
+            {
+              "speaker": "뭉뭉",
+              "text": "팀장님, 금요일로 고칠게요."
+            }
+          ]
+        },
+        {
+          "beat": "뭉뭉이 수정한 회의록을 건네며 이번에는 회의 내용도 놓치지 않았음을 보여 준다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "뭉뭉",
+            "거북 팀장"
+          ],
+          "acting": "뭉뭉은 수정한 회의록 출력물을 두 앞발로 팀장에게 건네며 눈을 감고 활짝 웃는다. 짧은 꼬리가 흔들리고, 팀장은 종이 아래쪽을 받으며 미소 짓는다.",
+          "scene": "닫힌 노트북 옆에서 회의록을 전달한다. 종이에는 짧은 줄들과 수정된 날짜인 ‘금요일’만 간결하게 표시한다.",
+          "bubbles": [
+            {
+              "speaker": "뭉뭉",
+              "text": "오늘은 회의도 잘 들었어요!"
+            }
+          ]
+        }
+      ],
+      "closing_line1": "받아쓰는 동안 놓치던 말이 줄었다.",
+      "closing_line2": "회의록 날짜는 고쳐서 건넸다.",
+      "alt": "회의를 받아쓰느라 다음 말을 놓친 뭉뭉. 다음 회의에는 너구리 대리에게 소개받은 음성 기록 AI를 동료들의 동의를 얻어 쓴다. 회의 뒤 팀장과 기록을 읽다가 날짜를 금요일로 수정한다. 뭉뭉은 회의도 잘 들었다며 웃고, 수정한 회의록을 팀장에게 건넨다."
+    },
+    "round": 3
+  },
+  "ad": {
+    "course_id": "rnd-problem-solving",
+    "title": "AI와 함께하는 R&D 문제해결 워크플로우",
+    "url": "https://gptkoreaclass.com/courses/rnd-problem-solving",
+    "format": "온라인",
+    "style": "공감",
+    "hook": "어디서부터 풀어야 할지 막막하다면",
+    "pitch": "기술을 드러내지 않고 조사하는 법을 배워요. 문제를 다시 짚고 해법으로 잇는 과정도 익혀요.",
+    "comment": "저도 오늘 문제부터 다시 짚어 볼래요!"
+  }
+}
