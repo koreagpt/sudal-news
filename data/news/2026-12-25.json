@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T20:01:18.982790+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "오픈AI 닷츠, 회의 듣고 후속 업무 초안까지",
+      "summary": "오픈AI가 AI 비서 ‘닷츠’에 회의 기록과 비공개 질의응답 기능을 추가했습니다. 회의 중 사용자가 약속한 업무의 초안도 별도 지시 없이 준비합니다.",
+      "comment": "회의 끝나고 할 일 정리할 때 도움 되겠네.",
+      "category": "업무활용",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218833",
+      "source": "AI타임스",
+      "original_title": "오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비",
+      "lang": "ko",
+      "published": "2026-12-24T08:32:11+00:00"
+    },
+    {
+      "title": "누구나 무료로 쓰는 ‘모두의 AI’, 국산 모델 적용",
+      "summary": "정부의 무료 AI 서비스 ‘모두의 AI’에 국산 AI 모델만 적용된 것으로 파악됐습니다. 사업자인 SK텔레콤·KT·카카오는 자체 모델과 국내 AI 기업의 모델을 조합했습니다.",
+      "comment": "무료 AI 찾고 있었다면 이것도 알아둬.",
+      "category": "서비스·제품",
+      "link": "https://www.inews24.com/view/9991871",
+      "source": "아이뉴스24",
+      "original_title": "[단독] '모두의 AI' 3사 LLM 구성 확인해보니…국산 모델 100% 적용",
+      "lang": "ko",
+      "published": "2026-12-24T05:49:08+00:00"
+    },
+    {
+      "title": "월드랩스, 사진 한 장으로 편집 가능한 3D 공간 생성",
+      "summary": "월드랩스가 이미지 한 장으로 10m 규모의 입체 공간을 약 1분 만에 만드는 AI ‘마텔’을 공개했습니다. 물체를 따로 고치거나 여러 공간을 연결해 도시 규모로 넓히는 방식입니다.",
+      "comment": "사진 속 공간을 만들고 물건도 고친대.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218851",
+      "source": "AI타임스",
+      "original_title": "월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성...텐센트도 가세",
+      "lang": "ko",
+      "published": "2026-12-24T07:34:19+00:00"
+    },
+    {
+      "title": "네이버, AI가 고른 매장 리뷰를 상단에 표시",
+      "summary": "네이버가 ‘플레이스 플러스’에 ‘사장님 픽 리뷰’를 도입했습니다. AI가 방문자 리뷰에서 매장의 강점과 관련 리뷰를 추천하면 사업주가 리뷰 탭 상단에 올리는 기능입니다.",
+      "comment": "가게 장점이 담긴 후기를 찾는 데 쓰겠네.",
+      "category": "업무활용",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158677",
+      "source": "테크M",
+      "original_title": "매장 경쟁력 발굴도 'AI'로...네이버, 소상공인 마케팅 지원 영역 넓힌다",
+      "lang": "ko",
+      "published": "2026-12-24T05:16:48+00:00"
+    },
+    {
+      "title": "AI 요약 뉴스, 출처 있어도 원문 확인 드물어",
+      "summary": "AI로 조작된 뉴스를 이용자가 절반도 가려내지 못했다는 연구 결과가 세미나에서 소개됐습니다. AI 요약 뉴스에 출처가 있어도 원문을 거의 확인하지 않는 것으로 나타났습니다.",
+      "comment": "나도 요약만 읽고 넘겼는데, 원문 좀 봐야겠네.",
+      "category": "연구·기술",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158682",
+      "source": "테크M",
+      "original_title": "\"AI 허위정보, 절반도 못 가려낸다...출처 확인도 안해\"...2026 AI 세미나",
+      "lang": "ko",
+      "published": "2026-12-24T06:14:42+00:00"
+    },
+    {
+      "title": "장애인·고령층 미디어 지원, 온라인 영상으로 확대",
+      "summary": "방송미디어통신위원회가 TV 방송 중심의 미디어 지원을 온라인 동영상과 주문형 영상으로 넓히는 계획을 발표했습니다. AI 기술도 활용하며 내년부터 단계적으로 추진합니다.",
+      "comment": "온라인 영상도 보기 편해지도록 지원한대.",
+      "category": "정책·사회",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682324",
+      "source": "블로터",
+      "original_title": "TV에 머문 장애인 미디어 지원…OTT·AI로 영역 확대",
+      "lang": "ko",
+      "published": "2026-12-24T02:35:24+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "① 달몽 사원이 회의에서 자료 정리를 맡겠다고 말하고 ② 끝나자마자 할 일을 적으려다 한숨 쉬고 ③ 닷츠가 준비한 후속 업무 초안을 발견하고 ④ 커피를 한 모금 마시며 초안부터 확인하는 4컷.",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218833",
+    "source": "AI타임스",
+    "original_title": "오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비",
+    "lang": "ko",
+    "published": "2026-12-24T08:32:11+00:00"
+  },
+  "chat_line": {
+    "line": "회의 후 할 일 정리, AI에 맡겨보고 싶으세요?",
+    "about": "오픈AI 닷츠, 회의 듣고 후속 업무 초안까지",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218833"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 32,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 16,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 9,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 9,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 0,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 8,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 14,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 5,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 5,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 3,
+    "topic": "오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비",
+    "source": "AI타임스",
+    "problems": [],
+    "made_at": "2026-12-25T05:01+09:00",
+    "title": "회의 뒤 할 일, AI가 초안",
+    "script": {
+      "title": "회의 뒤 할 일, AI가 초안",
+      "subtitle": "빈칸 대신 초안부터 본다",
+      "panels": [
+        {
+          "beat": "회의가 끝나도 달몽에게는 후속 업무를 정리하는 일이 남는다.",
+          "shot": "롱샷",
+          "location": "meeting",
+          "density": "establishing",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "달몽은 빈 수첩을 내려다보며 둥근 손으로 펜을 쥔 채 어깨를 늘어뜨린다. 너구리 대리는 자기 쪽을 향한 노트북 화면을 보다가 달몽 쪽으로 고개를 돌린다.",
+          "scene": "긴 나무 테이블에 회의 자료와 빈 수첩이 놓여 있다. 뒤로 도형만 남은 벽걸이 화면과 화이트보드가 보이며, 크림색과 나무색 위주로 대비를 낮춘다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "끝나니까 할 일이 더 많네…"
+            }
+          ]
+        },
+        {
+          "beat": "회의를 듣고 후속 업무 초안을 준비하는 AI 소식을 접한다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "너구리 대리는 달몽을 보며 노트북을 달몽 쪽으로 돌려 밀어 준다. 달몽은 반쯤 감긴 눈으로 화면을 내려다보며 펜을 수첩 위에 내려놓는다.",
+          "scene": "두 인물의 얼굴이 보이도록 테이블 건너에서 잡는다. 노트북 화면은 달몽을 향하며 독자에게는 뒷면만 보인다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "회의 듣고 할 일 초안도 준대."
+            }
+          ]
+        },
+        {
+          "beat": "달몽은 준비된 초안을 읽고 업무 순서를 직접 고른다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "달몽은 화면을 읽다가 잠깐 눈을 동그랗게 뜬다. 한 손은 노트북 조작판에 얹고 다른 손으로 회의 자료를 모으며, 너구리 대리는 옆에서 조용히 기다린다.",
+          "scene": "노트북 화면은 달몽 쪽으로 유지하고 두 사람의 얼굴과 자료를 모으는 손을 함께 담는다. 배경은 테이블 가장자리만 남긴다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "오, 벌써 초안이 있네요."
+            },
+            {
+              "speaker": "달몽",
+              "text": "자료 정리를 먼저 해야겠네요."
+            }
+          ]
+        },
+        {
+          "beat": "빈칸 앞에서 막막하던 달몽이 커피를 마시며 초안을 검토한다.",
+          "shot": "미디엄",
+          "location": "pantry",
+          "density": "context",
+          "characters": [
+            "달몽"
+          ],
+          "acting": "달몽은 남색 머그컵으로 커피를 한 모금 마신 뒤, 자기 쪽을 향한 노트북 화면으로 시선을 돌린다. 다른 손은 조작판에 얹고 등을 편하게 기댄 채 입꼬리만 살짝 올린다.",
+          "scene": "작은 둥근 테이블에 노트북과 회의 자료가 놓여 있고, 뒤로 커피머신과 창 옆 화분이 보인다. 화면은 독자에게 보이지 않으며 부드러운 실내 조명이 감싼다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "처음부터 적을 필요는 없네…"
+            }
+          ]
+        }
+      ],
+      "closing_line1": "할 일 초안이 먼저 나왔다.",
+      "closing_line2": "나는 읽고 순서를 골랐다.",
+      "alt": "회의가 끝난 뒤 달몽이 빈 수첩 앞에서 어깨를 늘어뜨린다. 너구리 대리가 회의를 듣고 할 일 초안을 준비하는 AI를 알려 준다. 달몽은 초안을 읽고 자료 정리부터 하기로 고른다. 탕비실로 옮긴 달몽은 커피를 마시며 빈칸 대신 준비된 초안을 검토한다."
+    },
+    "acting_notes": [
+      "3컷: 초안을 발견했다는 대사와 달리 달몽의 시선이 노트북보다 손에 든 종이 쪽으로 향한다. 초안을 화면에서 확인하는 장면이라면 화면을 보는 시선을 더 명확히 하는 편이 좋다."
+    ],
+    "bubble_issues": [],
+    "image": "2026-12-25-050414.jpg",
+    "round": 1
+  },
+  "ad": {
+    "course_id": "ms-office-auto",
+    "title": "코드없이 끝내는, MS office 업무자동화",
+    "url": "https://gptkoreaclass.com/courses/ms-office-automation",
+    "format": "온라인",
+    "style": "공감",
+    "hook": "회의 뒤 자료 만들기 막막했다면",
+    "pitch": "엑셀 정리하고 발표 자료도 만들어야 하죠. AI로 엑셀·파워포인트·워드 작업을 자동화하는 법을 배워요.",
+    "comment": "나도 한숨부터 나와. 하나씩 해 보자."
+  }
+}
