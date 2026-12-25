@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-25T20:01:33.764139+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "애플, 사진 한 장으로 3D 만드는 모델 공개",
+      "summary": "애플이 사진 한 장을 3D로 바꾸는 AI 모델 ‘플리토’를 공개했습니다. M5 맥스 맥북 프로에서 생성에 3.2초가 걸렸으며, 배경 제거와 파일 저장 시간은 뺀 수치입니다.",
+      "comment": "3초라지만, 사진 준비하고 저장하는 시간은 별도야.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+      "source": "AI타임스",
+      "original_title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+      "lang": "ko",
+      "published": "2026-12-25T06:45:53+00:00"
+    },
+    {
+      "title": "공무원이 만든 법령·공문서 도구, 챗GPT 등재",
+      "summary": "한국 공무원이 만든 법령 검색·공문서 처리 도구가 챗GPT 공식 플러그인에 등재됐습니다.",
+      "comment": "법령 찾기는 맡겨도, 적용할 조항은 직접 봐.",
+      "category": "업무활용",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5QUxTcF9rODBqQXhGdUtISWhXRjR0NTJnR2NMcE95Y2NCOV95TVNwRnJKckpBc0JPVDlsSXZVZFQ1N0FoRkFMU1E0RWotWmZvbWw5UnNB?oc=5",
+      "source": "지디넷코리아",
+      "original_title": "韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재",
+      "lang": "ko",
+      "published": "2026-12-25T03:26:36+00:00"
+    },
+    {
+      "title": "구글, 사진 속 사람을 3D로 재현하는 기술 공개",
+      "summary": "구글이 사진·영상으로 사람의 3D 얼굴을 재현하고 표정과 몸동작을 조절하는 기술을 공개했습니다. 관련 서비스를 만드는 데 상업적으로도 쓰도록 개방했습니다.",
+      "comment": "남의 얼굴로 시험하기 전에 허락부터 받아.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218865",
+      "source": "AI타임스",
+      "original_title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
+      "lang": "ko",
+      "published": "2026-12-25T02:47:08+00:00"
+    },
+    {
+      "title": "챗GPT·클로드에서 내 쇼핑몰 매출 분석한다",
+      "summary": "데이터라이즈가 쇼핑몰 데이터를 외부 AI에 연결하는 ‘데이터라이즈 MCP’를 출시했습니다. 쇼핑몰 운영자는 챗GPT·클로드에서 매출과 마케팅 성과를 분석할 수 있게 됐습니다.",
+      "comment": "분석은 편해져도, 어떤 데이터를 넘기는지는 봐.",
+      "category": "업무활용",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682425",
+      "source": "블로터",
+      "original_title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
+      "lang": "ko",
+      "published": "2026-12-24T09:32:36+00:00"
+    },
+    {
+      "title": "캘리포니아, 고객의 사람 상담원 연결권 보장",
+      "summary": "캘리포니아주가 내년 1월 1일부터 사람 상담원 연결 권리를 법으로 보장합니다. 기업은 요청 후 15분 내 연결하거나 1영업일 내 상담을 잡도록 성실히 노력해야 합니다.",
+      "comment": "챗봇이 답을 못 하면 사람한테 넘겨야지.",
+      "category": "정책·사회",
+      "link": "https://zdnet.co.kr/view/?no=20261225143351",
+      "source": "지디넷코리아",
+      "original_title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+      "lang": "ko",
+      "published": "2026-12-25T09:51:14+00:00"
+    },
+    {
+      "title": "네이버 쇼핑 방송, AI 진행 영상 반복 허용",
+      "summary": "네이버가 AI 가상 인물이 진행하는 영상을 쇼핑 방송에서 최대 1시간 반복 송출하도록 활용 기준을 완화합니다.",
+      "comment": "같은 설명이 또 나오면 반복 영상인지 봐.",
+      "category": "서비스·제품",
+      "link": "https://www.inews24.com/view/9992009",
+      "source": "아이뉴스24",
+      "original_title": "최대 1시간 반복 송출 가능⋯네이버 쇼핑 방송 'AI 쇼호스트' 활용 기준 완화",
+      "lang": "ko",
+      "published": "2026-12-24T23:00:01+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "냐옹 대리가 동료의 허락을 받고 사진으로 3D 얼굴을 만든 뒤, 표정을 바꾸고 몸동작도 조절해 보다가 동료에게 ‘내 얼굴로 장난은 여기까지’라는 말을 듣는 4컷.",
+    "new_thing": "구글 3D 디지털 휴먼 기술",
+    "snippet": "구글이 사진이나 영상으로 사람의 3D 얼굴을 재현하고 표정과 신체 움직임을 제어할 수 있는 디지털 휴먼 기술을 오픈소스로 공개해 개발자들의 호응을 얻고 있다. 주요 AI 기업들이 디지털 휴먼을 새로운 사업 영역으로 주목하는 가운데, 관련 서비스를 개발하는 데 필요한 기반 기술을 상업적으로 활용할 수 있도록 개방했다.구글은 21일(현지시간) 3D 인간 모델 프로젝트인 'GNM(Generative aNthropometric Model)'의 전신 모델을 공개했다. 앞서 17일에는 사진이나 영상으로 3D 얼굴을 재구성하는 기술을 선보였다.",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218865",
+    "source": "AI타임스",
+    "original_title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
+    "lang": "ko",
+    "published": "2026-12-25T02:47:08+00:00"
+  },
+  "chat_line": {
+    "line": "챗봇 말고 사람 연결, 필요했던 적 있으시죠?",
+    "about": "캘리포니아, 고객의 사람 상담원 연결권 보장",
+    "link": "https://zdnet.co.kr/view/?no=20261225143351"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 24,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 10,
+      "error": null
+    },
+    "gnews_new": {
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 12,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 5,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 1,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 1,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 4,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 6,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 1,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": false,
+    "attempts": 3,
+    "topic": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
+    "source": "AI타임스",
+    "problems": [
+      "Device screens must face their user; from the reader's side show only the plain back of the device: 3컷: 너구리 대리가 노트북 뒤편에 있는데 독자 쪽으로 화면이 보인다. 너구리도 같은 화면을 보는 연출로 읽혀 기기 방향이 부자연스럽다."
+    ],
+    "made_at": "2026-12-26T05:07+09:00",
+    "title": "구글 GNM, 얼굴을 입체로",
+    "script": {
+      "title": "구글 GNM, 얼굴을 입체로",
+      "subtitle": "개발용 코드가 공개됐다",
+      "panels": [
+        {
+          "beat": "구글이 입체 인간 모델을 만드는 기술의 코드를 공개했다.",
+          "shot": "롱샷",
+          "location": "pantry",
+          "density": "establishing",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "너구리는 둥근 테이블의 노트북을 한 앞발로 가리키며 냐옹을 본다. 냐옹은 팔짱을 끼고 턱을 조금 든 채 너구리를 바라본다.",
+          "scene": "커피머신과 컵이 놓인 벽면 조리대, 창 옆 화분을 따뜻한 저채도 수채색으로 그린다. 노트북 화면은 두 인물 쪽을 향하고 독자에게는 뒷면이 보인다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "구글 GNM 코드가 공개됐대."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "영상 만드는 거야?"
+            }
+          ]
+        },
+        {
+          "beat": "사진으로 만드는 결과물은 단순 영상이 아니라 입체 얼굴이다.",
+          "shot": "미디엄",
+          "location": "pantry",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "두 인물의 어깨 너머로 옆얼굴 일부와 화면을 함께 보여 준다. 너구리는 화면의 사진을 가리키고, 냐옹은 팔짱을 풀어 한 앞발을 터치패드에 올린다.",
+          "scene": "공개 코드를 실행해 둔 간단한 실험 화면에 가상의 성인 사람 사진과 그 사진으로 재구성한 입체 얼굴을 나란히 배치한다. 실제 제품 화면이나 로고 없이 둥근 도형과 얼굴 모형만 그린다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "사진으로 입체 얼굴을 만든대."
+            }
+          ]
+        },
+        {
+          "beat": "냐옹이 직접 조작하자 입체 얼굴의 표정이 달라진다.",
+          "shot": "미디엄",
+          "location": "pantry",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "냐옹의 어깨 너머로 옆얼굴과 화면이 함께 보인다. 냐옹은 화면을 주시하며 터치패드를 움직이고, 너구리는 테이블에 앞발을 짚고 가까이 들여다본다.",
+          "scene": "실험 화면의 표정 조절 막대가 움직이고, 앞 컷에서 무표정이던 입체 얼굴의 입꼬리가 올라간다. 원래 사진은 그대로 두어 조절 전후의 차이가 보이게 한다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "표정도 따로 바꿀 수 있네."
+            }
+          ]
+        },
+        {
+          "beat": "화면 속 표정을 바꾸던 냐옹에게 동료가 웃는 얼굴을 부탁한다.",
+          "shot": "미디엄",
+          "location": "pantry",
+          "density": "none",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "너구리는 터치패드에서 떨어진 냐옹의 앞발을 살짝 가리키며 냐옹의 얼굴을 본다. 냐옹은 한 앞발을 다시 터치패드에 얹고, 눈을 살짝 감으며 아주 작게 웃는다.",
+          "scene": "두 인물을 정면에서 잡아 노트북 뒷면만 보이게 한다. 배경은 낮은 대비의 크림색으로 비워 작은 미소가 먼저 읽히게 한다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "너도 그렇게 좀 웃어 봐."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "내 표정 말고 화면 봐."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "사진으로 입체 얼굴을 만들었다.",
+      "closing_line2": "표정은 따로 바꿔 봤다.",
+      "alt": "탕비실에서 너구리가 구글 GNM 코드 공개 소식을 전한다. 냐옹은 공개 코드를 실행한 화면에서 사람 사진이 입체 얼굴로 재구성된 모습을 보고, 직접 표정을 바꾼다. 너구리가 냐옹에게도 웃어 보라고 하자, 냐옹은 작게 웃으며 자기 얼굴 말고 화면을 보라고 한다."
+    },
+    "acting_notes": [
+      "1컷: 너구리 대리의 손가락이 노트북 화면보다 냐옹의 몸 쪽을 가리켜, 공개된 코드를 소개하는 동작의 대상이 불명확하다.",
+      "4컷: 냐옹이 눈을 감고 고개를 들어 '화면 봐'라는 대사와 화면으로 주의를 돌리는 연기의 연결이 약하다."
+    ],
+    "bubble_issues": [
+      "3컷: 냐옹의 말풍선이 노트북 화면 상단을 크게 가려, 중요한 소품인 화면 속 원본 얼굴과 입체 얼굴 일부가 가려진다."
+    ],
+    "round": 3
+  },
+  "ad": {
+    "course_id": "word-hwp-report",
+    "title": "AI로 완성하는 Word, HWP 보고서 자동화",
+    "url": "https://gptkoreaclass.com/courses/word-hwp-report-automation",
+    "format": "온라인",
+    "style": "당번 추천",
+    "new": false,
+    "hook": "우리 보고서도 AI에 맡겨 볼까요?",
+    "pitch": "보고서 쓸 때마다 손이 많이 가죠. Word·한글 문서 작업을 AI로 자동화하는 법을 알려 줘요.",
+    "comment": "작성은 맡겨도, 검토는 네 일이야."
+  }
+}
