@@ -1,6 +1,6 @@
 {
-  "_about": "수달일보 뉴스 사이에 하루 하나씩 끼우는 협회 강의 카드의 목록. 새 교육센터 gptkoreaclass.com(2026-11-14 확인)의 강의 페이지에 적힌 내용만 옮겼다. facts에 없는 내용(가격·효과·수치)은 소개 문구에 쓰지 않는다. 오프라인 과정은 모집 중인 회차가 있는 것만 넣는다(다음 회차 준비 중인 과정은 회차가 열리면 다시 넣는다). 강의를 빼거나 고치려면 이 파일만 수정하면 된다.",
-  "status": "새 사이트 기준으로 다시 정리 (2026-11-14)",
+  "_about": "일보 뉴스 사이에 하루 하나씩 끼우는 협회 강의 카드의 목록. 교육센터 gptkoreaclass.com(2026-12-25 확인)의 강의 페이지에 적힌 내용만 옮겼다. facts에 없는 내용(가격·효과·수치)은 소개 문구에 쓰지 않는다. 오프라인 과정은 모집 중인 회차가 있는 것만 넣고, until(교육 전날)을 적어 그 날짜가 지나면 자동으로 빠지게 한다. new_until을 적은 강의는 그 날짜까지 '새 과정'으로 조금 더 자주, '새로 열린 과정'이라는 말과 함께 소개된다. 강의를 빼거나 고치려면 이 파일만 수정하면 된다.",
+  "status": "2026-12-25 교육센터와 다시 대조: 새 온라인 3개(바이브코딩 웹 자동화, 생산·제조, AX 리더)와 오프라인 MS 오피스 자동화(1/21) 추가, 연구논문 과정은 개편된 페이지로 교체, 리더 특강(목록에서 빠짐)은 삭제, 1DAY 날짜 2027-01-14로 수정",
   "courses": [
     {
       "id": "gpt-ai-standard",
@@ -8,23 +8,30 @@
       "url": "https://gptkoreaclass.com/courses/gpt-ai-standard",
       "format": "온라인",
       "facts": "생성형 AI 이해부터 엑셀·PPT 자동화, 데이터 분석까지 한 번에 배우는 협회 대표 온라인 종합과정. 36개 차시, 총 11시간 31분, 수강 기간 1년.",
-      "good_for": ["입문", "챗GPT", "프롬프트", "생성형 AI 기초", "엑셀", "PPT", "제안서"]
-    },
-    {
-      "id": "leaders",
-      "title": "리더(경영진, 임원)를 위한 GPT & AI 특강",
-      "url": "https://gptkoreaclass.com/courses/leaders",
-      "format": "온라인",
-      "facts": "경영진이 알아야 할 생성형 AI의 핵심을 담은 온라인 미니과정. 7개 차시, 총 3시간 52분, 수강 기간 1년.",
-      "good_for": ["리더", "경영", "도입 전략", "조직", "의사결정", "요약"]
+      "good_for": [
+        "입문",
+        "챗GPT",
+        "프롬프트",
+        "생성형 AI 기초",
+        "엑셀",
+        "PPT",
+        "제안서"
+      ]
     },
     {
       "id": "data-analysis",
       "title": "AI를 활용한 엑셀 자동화와 데이터 분석",
       "url": "https://gptkoreaclass.com/courses/data-analysis",
       "format": "온라인",
-      "facts": "ChatGPT로 배우는 엑셀·VBA·파이썬 데이터 분석 실무 온라인 종합과정. 20개 차시, 총 7시간 17분, 수강 기간 180일.",
-      "good_for": ["엑셀", "데이터", "분석", "함수", "숫자", "표"]
+      "facts": "ChatGPT로 배우는 엑셀·VBA·파이썬 데이터 분석 실무 온라인 종합과정. 20개 차시, 총 7시간 17분, 수강 기간 1년.",
+      "good_for": [
+        "엑셀",
+        "데이터",
+        "분석",
+        "함수",
+        "숫자",
+        "표"
+      ]
     },
     {
       "id": "word-hwp-report",
@@ -32,7 +39,14 @@
       "url": "https://gptkoreaclass.com/courses/word-hwp-report-automation",
       "format": "온라인",
       "facts": "프롬프트·마크다운 설계부터 Word/HWP 고급 자동화와 시각화까지 다루는 온라인 종합과정. 35개 차시, 총 17시간 12분, 수강 기간 1년.",
-      "good_for": ["보고서", "문서 작성", "한글", "HWP", "워드", "제안서"]
+      "good_for": [
+        "보고서",
+        "문서 작성",
+        "한글",
+        "HWP",
+        "워드",
+        "제안서"
+      ]
     },
     {
       "id": "ms-office-auto",
@@ -40,47 +54,171 @@
       "url": "https://gptkoreaclass.com/courses/ms-office-automation",
       "format": "온라인",
       "facts": "AI·VBA·Python으로 엑셀·PPT·워드를 자동화하는 온라인 미니과정. 14개 차시, 총 7시간 49분, 수강 기간 1년.",
-      "good_for": ["오피스", "엑셀", "파워포인트", "반복 업무", "자동화", "매크로"]
+      "good_for": [
+        "오피스",
+        "엑셀",
+        "파워포인트",
+        "반복 업무",
+        "자동화",
+        "매크로"
+      ]
+    },
+    {
+      "id": "vibe-coding-web",
+      "title": "바이브코딩으로 웹 업무 자동화하기",
+      "url": "https://gptkoreaclass.com/courses/vibe-coding-web-automation",
+      "format": "온라인",
+      "facts": "웹 정보를 매일 챙기는 직장인을 위한 온라인 종합과정. 코딩 없이 말로 시켜 매일 아침 뉴스 수집·요약·뉴스레터 발송을 자동화한다. 수집 전에 robots.txt·약관·저작권부터 확인한다. 8개 차시, 총 3시간 33분, 수강 기간 1년.",
+      "good_for": [
+        "바이브코딩",
+        "코딩",
+        "뉴스",
+        "뉴스레터",
+        "보도자료",
+        "모니터링",
+        "웹",
+        "자동화",
+        "수집",
+        "요약",
+        "메일"
+      ],
+      "new_until": "2027-01-31"
     },
     {
       "id": "planning-workflow",
       "title": "AI와 함께하는 사업기획 워크플로우",
       "url": "https://gptkoreaclass.com/courses/planning-workflow",
       "format": "온라인",
-      "facts": "리서치부터 보고서 초안과 디자인까지, 기획 한 건을 끝까지 끌고 가는 온라인 종합과정. 6개 차시, 총 3시간 37분.",
-      "good_for": ["기획", "리서치", "자료 조사", "출처", "딥리서치", "보고서 초안"]
+      "facts": "리서치부터 보고서 초안과 디자인까지, 기획 한 건을 끝까지 끌고 가는 온라인 종합과정. 6개 차시, 총 3시간 37분, 수강 기간 1년.",
+      "good_for": [
+        "기획",
+        "리서치",
+        "자료 조사",
+        "출처",
+        "딥리서치",
+        "보고서 초안"
+      ]
     },
     {
       "id": "rnd-problem-solving",
       "title": "AI와 함께하는 R&D 문제해결 워크플로우",
       "url": "https://gptkoreaclass.com/courses/rnd-problem-solving",
       "format": "온라인",
-      "facts": "기술을 드러내지 않고 조사하고, 문제를 다시 정의해 해법까지 잇는 온라인 종합과정. 7개 차시, 총 5시간 52분.",
-      "good_for": ["연구개발", "R&D", "문제 해결", "기술", "제조", "특허"]
+      "facts": "기술을 드러내지 않고 조사하고, 문제를 다시 정의해 해법까지 잇는 온라인 종합과정. 7개 차시, 총 5시간 52분, 수강 기간 1년.",
+      "good_for": [
+        "연구개발",
+        "R&D",
+        "문제 해결",
+        "기술",
+        "제조",
+        "특허"
+      ]
     },
     {
-      "id": "ai-paper-basic",
-      "title": "생성형 AI를 활용한 연구논문 작성 (기본과정)",
-      "url": "https://gptkoreaclass.com/courses/ai-research-paper",
+      "id": "ai-research-writing",
+      "title": "생성형 AI를 활용한 연구논문 작성",
+      "url": "https://gptkoreaclass.com/courses/ai-research-writing",
       "format": "온라인",
-      "facts": "연구자를 위한 AI 툴 입문(Perplexity, DeepL, SciSpace, ChatPDF, GPTs) 온라인 미니과정. 10개 차시, 총 3시간, 수강 기간 180일.",
-      "good_for": ["논문", "연구", "번역", "자료 조사", "출처 확인"]
+      "facts": "연구계획서에서 선행연구 리뷰, 설문·실험 설계, 통계 분석, 초안까지 논문이 만들어지는 순서대로 배우는 온라인 종합과정. 인문·사회계와 자연·이공계 예제로 나뉜다. 9개 차시, 총 4시간 51분, 수강 기간 1년.",
+      "good_for": [
+        "논문",
+        "연구",
+        "연구계획서",
+        "선행연구",
+        "통계",
+        "대학원",
+        "설문",
+        "출처 확인"
+      ]
+    },
+    {
+      "id": "manufacturing-workflow",
+      "title": "생산·제조 부문의 AI 활용 실무",
+      "url": "https://gptkoreaclass.com/courses/manufacturing-workflow",
+      "format": "온라인",
+      "facts": "생산·공정관리 실무자를 위한 온라인 종합과정. 생산일보 취합부터 주간보고, 불량 분석, 담당자 메일까지 코딩 없이 AI로 자동화한다. 6개 차시, 총 3시간 53분, 수강 기간 1년.",
+      "good_for": [
+        "제조",
+        "생산",
+        "공장",
+        "공정",
+        "불량",
+        "품질",
+        "주간보고",
+        "생산일보",
+        "스마트공장",
+        "로봇"
+      ],
+      "new_until": "2027-01-31"
+    },
+    {
+      "id": "leaders-ax",
+      "title": "AX 추진 리더(CEO,임원,팀장)를 위한 바이브코딩",
+      "url": "https://gptkoreaclass.com/courses/leaders-ax",
+      "format": "온라인",
+      "facts": "조직의 AI 전환을 이끄는 리더를 위한 온라인 미니과정. 업무 노하우를 AI가 읽는 파일로 남기고, 한 줄로 일을 맡기는 참모 에이전트까지 만든다. 코딩 경험은 필요 없다. 10개 차시, 총 3시간 53분, 수강 기간 1년.",
+      "good_for": [
+        "리더",
+        "임원",
+        "팀장",
+        "경영",
+        "AX",
+        "AI 전환",
+        "에이전트",
+        "조직",
+        "도입",
+        "보고서 검토"
+      ],
+      "new_until": "2027-01-31"
     },
     {
       "id": "offline-agent-1day",
       "title": "AI Basic & AI Agent 1DAY Class",
       "url": "https://gptkoreaclass.com/courses/offline-ai-agent-1day",
       "format": "오프라인",
-      "facts": "강사와 함께하는 오프라인 1DAY 7시간 실무 공개교육(PHASE 1~3). 2026년 12월 17일, 서울 강남구 테헤란로, 정원 25명.",
-      "good_for": ["에이전트", "AI 비서", "리서치", "실습", "입문"]
+      "facts": "강사와 함께하는 오프라인 1DAY 7시간 실습 공개교육(PHASE 1~3). 말로 시켜 나의 디지털 명함과 브랜드 홈을 만들고, 누구나 접속하는 내 URL과 QR까지 완성한다. 2027년 1월 14일, 서울 강남구 테헤란로, 정원 25명.",
+      "good_for": [
+        "에이전트",
+        "AI 비서",
+        "실습",
+        "입문",
+        "홈페이지",
+        "명함",
+        "바이브코딩"
+      ],
+      "until": "2027-01-13"
+    },
+    {
+      "id": "offline-office-automation",
+      "title": "AI, VBA, Python으로 끝내는 MS 오피스 자동화",
+      "url": "https://gptkoreaclass.com/courses/offline-office-automation",
+      "format": "오프라인",
+      "facts": "강사와 함께하는 오프라인 1DAY 7시간 실습 교육(Module 1~7). 전사 명단을 부서별 파일로 나누고, 같은 양식의 파일 수십 개를 한 장으로 모으고, 수료증처럼 이름만 바뀌는 문서를 한 번에 만든다. 2027년 1월 21일, 서울 강남구 테헤란로, 정원 20명.",
+      "good_for": [
+        "엑셀",
+        "취합",
+        "오피스",
+        "매크로",
+        "반복 업무",
+        "수료증",
+        "명단",
+        "자동화",
+        "VBA"
+      ],
+      "until": "2027-01-20"
     },
     {
       "id": "certificate",
       "title": "[생성형 AI 활용 전문가] 자격증 과정",
-      "url": "https://gptkoreaclass.com/#cert",
+      "url": "https://gptkoreaclass.com/courses/certificate",
       "format": "온라인·오프라인",
-      "facts": "7개 과정(온라인 6개·오프라인 1개)을 이수하고 평가를 통과하면 협회 자격증이 발급되는 과정. 자격증은 공식 홈페이지에서 성명과 번호로 진위를 확인할 수 있다.",
-      "good_for": ["자격증", "커리어", "체계적인 학습", "종합"]
+      "facts": "실무 AI 과정 7개(온라인 6개·집합교육 1개)를 이수하고 평가를 통과하면 한국GPT협회가 발급하는 등록민간자격(등록번호 2024-002219). 발급된 자격증은 성명과 자격증 번호로 누구나 조회할 수 있다.",
+      "good_for": [
+        "자격증",
+        "커리어",
+        "체계적인 학습",
+        "종합"
+      ]
     }
   ]
 }

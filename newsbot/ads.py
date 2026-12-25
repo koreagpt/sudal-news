@@ -26,6 +26,12 @@ INSTRUCTIONS = """너는 '한국GPT협회 {PAPER}'의 편집자다. AI 뉴스 6�
 
 규칙
 - 후보 중 오늘 이야기와 가장 자연스럽게 이어지는 강의 하나를 고른다. 딱 맞는 게 없으면 일반 직장인에게 유용한 것을 고른다.
+- 오늘 이야기에 새 모델·새 기능 소식이 있으면, 그 소식을 보고 '나도 해 보고 싶다'는 마음에서 이어지는 강의를 먼저 본다
+  (예: AI가 일을 대신 해 주는 소식 → 말로 시켜 자동화하는 과정). 억지로 엮지는 않는다.
+- 후보에 [새 과정] 표시가 있는 강의는 비슷하게 어울리면 먼저 고르고, hook이나 pitch에서 '새로 열린 과정'이라고 한 번 알려 준다.
+  표시가 없는 강의를 새 과정이라고 하지 않는다.
+- 오프라인 과정은 facts에 적힌 날짜와 장소를 pitch에 그대로 넣는다. 날짜를 바꾸거나 '마감 임박', '서두르세요' 같은 말은 쓰지 않는다.
+- 누구를 위한 강의인지(리더, 생산·제조 담당, 논문 쓰는 사람 등) facts에 적혀 있으면 그 사람에게 말하듯 쓴다.
 - 강의 정보(facts)에 적힌 내용만 쓴다. 가격, 할인, 수강 효과·시간 절약 수치, '최고·1위·무조건' 같은 과장, 마감 압박은 쓰지 않는다.
 - 뉴스의 사실을 바꾸거나 강의와 억지로 엮지 않는다. 연결이 약하면 그냥 일상적인 필요로 소개한다.
 - 지정한 말투 유형(style)을 따른다.
@@ -76,8 +82,17 @@ def _today_text(news: dict, webtoon_title: str = "") -> str:
     return "\n".join(parts)
 
 
+def is_new(course: dict, day: str) -> bool:
+    """courses.json에 new_until을 적어 둔 날짜까지는 새 과정으로 소개한다."""
+    return bool(course.get("new_until")) and day <= course["new_until"]
+
+
 def candidates(courses: list[dict], text: str, recent: set[str], day: str) -> list[dict]:
-    """오늘 이야기와 관련 있는 강의 2개 + 무작위 2개 (최근에 나온 강의는 빼고)."""
+    """오늘 이야기와 관련 있는 강의 2개 + 무작위 2개 (최근에 나온 강의, 교육일이 지난 오프라인 과정은 빼고).
+
+    새 과정(new_until)은 점수를 조금 더 주고, 후보 4개에 하나는 꼭 들어가게 한다 (2026-12-25).
+    """
+    courses = [course for course in courses if not course.get("until") or day <= course["until"]]  # 지난 회차는 소개하지 않는다
     pool = [course for course in courses if course["id"] not in recent] or courses
     rng = random.Random(int(hashlib.sha256(day.encode()).hexdigest(), 16))
 
@@ -85,13 +100,17 @@ def candidates(courses: list[dict], text: str, recent: set[str], day: str) -> li
 
     def score(course):
         words = [w for w in course["good_for"] + course["title"].replace(",", " ").split() if w not in generic]
-        return sum(1 for word in words if len(word) >= 2 and word in text) + rng.random() * 0.8
+        return sum(1 for word in words if len(word) >= 2 and word in text) + rng.random() * 0.8 + (0.7 if is_new(course, day) else 0) + (0.5 if course.get("until") else 0)  # 날짜가 정해진 오프라인 과정은 그 전에 알린다
 
     ranked = sorted(pool, key=score, reverse=True)
     chosen = ranked[:2]
     rest = [course for course in pool if course not in chosen]
     rng.shuffle(rest)
-    return chosen + rest[:2]
+    picked = chosen + rest[:2]
+    fresh = [course for course in rest[2:] if is_new(course, day)]
+    if fresh and not any(is_new(course, day) for course in picked):
+        picked[-1] = fresh[0]
+    return picked
 
 
 def _fallback(course: dict, style: str, host: dict) -> dict:
@@ -120,7 +139,7 @@ def make(project: Path, config: dict, day: str, news: dict, webtoon_title: str =
 
     copy, chosen = None, pool[0]
     if llm.has_key():
-        listing = "\n".join(f"- id={c['id']} | {c['title']} ({c['format']}) | facts: {c['facts']}" for c in pool)
+        listing = "\n".join(f"- id={c['id']} | {'[새 과정] ' if is_new(c, day) else ''}{c['title']} ({c['format']}) | facts: {c['facts']}" for c in pool)
         try:
             data = llm.ask_json(
                 config["curation"]["model"], instructions,
@@ -134,4 +153,4 @@ def make(project: Path, config: dict, day: str, news: dict, webtoon_title: str =
             print(f"[경고] 강의 카드 문구 생성 실패, 기본 문구로: {type(error).__name__}: {error}")
     copy = copy or _fallback(chosen, style_name, host)
     return {"course_id": chosen["id"], "title": chosen["title"], "url": chosen["url"], "format": chosen["format"],
-            "style": style_name, **copy}
+            "style": style_name, "new": is_new(chosen, day), **copy}

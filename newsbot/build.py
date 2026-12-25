@@ -282,7 +282,7 @@ def _ad_card(ad: dict, root: str, site: dict) -> str:
     """뉴스 3번 다음에 끼우는 협회 강의 카드 (광고임을 분명히 표시)."""
     return f"""
   <li class="card ad-card">
-    <div class="card-meta"><span class="ad-label">협회 강의</span><span class="ad-format">{escape(ad.get("format", ""))}</span></div>
+    <div class="card-meta"><span class="ad-label">협회 강의</span><span class="ad-format">{escape(ad.get("format", ""))}{" · 새 과정" if ad.get("new") else ""}</span></div>
     <p class="ad-hook">{escape(ad["hook"])}</p>
     <h3><a href="{escape(_utm(ad["url"], "course_card", site.get("current_day")))}" target="_blank" rel="noopener">{escape(ad["title"])}</a></h3>
     <p class="summary">{escape(ad["pitch"])}</p>
@@ -290,7 +290,7 @@ def _ad_card(ad: dict, root: str, site: dict) -> str:
       <img src="{root}{site.get("face", "static/img/dalmong-face.png")}" alt="{escape(site.get("reporter", {}).get("name", ""))}" width="34" height="34">
       <p>{escape(ad["comment"])}</p>
     </div>
-    <p class="source">한국GPT협회 온라인교육
+    <p class="source">한국GPT협회 교육센터
       <a class="ad-go" href="{escape(_utm(ad["url"], "course_card", site.get("current_day")))}" target="_blank" rel="noopener">강의 보러 가기 <span aria-hidden="true">↗</span></a></p>
   </li>"""
 
