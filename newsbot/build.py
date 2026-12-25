@@ -108,7 +108,7 @@ def _theme(site: dict) -> str:
 
 
 def _crew(site: dict, root: str) -> str:
-    """하루씩 돌아가며 일보를 맡는 당번 사원 3명의 사원증 (오늘 당번 강조)."""
+    """하루씩 돌아가며 일보를 맡는 당번 사원들의 사원증 (오늘 당번 강조)."""
     crew = site.get("hosts") or []
     if len(crew) < 2:
         return ""
@@ -126,7 +126,7 @@ def _crew(site: dict, root: str) -> str:
     return f"""
   <section class="crew" aria-label="일보 당번 사원">
     <h2 class="crew-title">하루씩 돌아가며 맡아요</h2>
-    <ol class="crew-cards">{"".join(cards)}</ol>
+    <ol class="crew-cards" style="--crew-count: {len(cards)}">{"".join(cards)}</ol>
   </section>"""
 
 

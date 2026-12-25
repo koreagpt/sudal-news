@@ -11,7 +11,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-from . import KST, hosts, lettering, llm
+from . import KST, fetch, hosts, lettering, llm
 from .style import NATURAL_KOREAN
 
 NOTE = "AI 뉴스를 바탕으로 한 가상 상황입니다."
@@ -79,8 +79,17 @@ def _bible_text(bible: dict) -> str:
     return "\n".join(lines)
 
 
-def recent_episodes(project: Path, day: str, limit: int = 5) -> str:
-    """최근 자동 웹툰 요약 (역할·장소·결말이 반복되지 않게 대본 작가에게 준다)."""
+def recent_topics(project: Path, day: str, limit: int = 12) -> str:
+    """최근 웹툰 제목 목록 (기사를 고르는 편집자에게 준다: 같은 종류의 소재를 또 고르지 않게). 2026-12-25 추가."""
+    path = project / "data" / "webtoons.json"
+    if not path.exists():
+        return ""
+    toons = [t for t in json.loads(path.read_text(encoding="utf-8")) if t["date"] < day]
+    return "\n".join(f"- {t['date']} 「{t['title']}」 {t.get('subtitle', '')}" for t in toons[-limit:])
+
+
+def recent_episodes(project: Path, day: str, limit: int = 10) -> str:
+    """최근 자동 웹툰 요약 (소재·역할·장소·결말이 반복되지 않게 대본 작가에게 준다)."""
     path = project / "data" / "webtoons.json"
     if not path.exists():
         return ""
@@ -101,10 +110,23 @@ def script_instructions(bible: dict) -> str:
 
 {_bible_text(bible)}
 
-이야기 원칙 (회차 완결형, 정보형 웹툰)
-- 독자가 따라 할 수 있는 한 가지 문제를 정한다. 4컷 흐름: 1컷 {hosts.josa(me, '이/가')} 겪는 구체적인 불편 → 2컷 소식을 접하거나 방법을 시도 → 3컷 결과에서 판단이 필요한 지점을 발견(확인·수정·선택) → 4컷 무엇이 달라졌는지 행동으로 보여 주며 닫는다.
+이야기 원칙 (회차 완결형, 오늘의 새 소식이 주인공 — 2026-12-25 운영자 요청으로 바꿈)
+- 이 웹툰은 "요즘 AI에 이런 게 새로 나왔다"를 알려 주는 만화다. 오늘 뉴스에서 새로 나온 것(서비스·모델·기능)이 무엇이고 무엇을 해 주는지가 4컷의 중심이다. 흔한 업무 고민에 AI를 끼워 넣은, 어느 날에나 있을 법한 이야기로 바꾸지 않는다.
+- 새로 나온 서비스·모델·기능의 이름은 제목이나 1~2컷 대사에 한 번은 나온다. 'AI', 'AI 앱'으로만 뭉뚱그리지 않는다. 낯선 이름은 처음 나올 때 '카카오톡 AI 비서 하츠'처럼 어디의 무엇인지 붙여서 말한다. 이름이 따로 없는 소식이면 무엇을 해 주는지를 사람이 말하듯 완성된 문장으로 푼다(설명 문구를 말풍선에 그대로 붙여 넣지 않는다).
+- 2컷이나 3컷에서 그 새 기능이 실제로 하는 일을 한 장면으로 보여 준다(말로 시키니 메시지가 보내진다, 사진 한 장이 입체 공간이 된다 등). 뉴스에 적힌 범위 안에서만 그린다.
+- 이야기 틀은 아래에서 오늘 소식에 가장 맞는 것을 하나 고른다. 최근 회차와 같은 틀을 연달아 쓰지 않는다.
+  · 처음 써 보기: 소식을 듣고 직접 해 본다 → 되는 것과 아직 안 되는 것을 본다.
+  · 기대와 실제: 다 될 줄 알았는데 기사에 나온 조건이나 한계를 만난다.
+  · 전과 후: 어제까지 하던 방식과 오늘 달라진 방식을 나란히 보여 준다.
+  · 주변 반응: 동료와 팀장이 같은 소식을 서로 다르게 받아들인다(반가움, 의심, 시큰둥).
+  · 생활 속 장면: 집, 출퇴근길, 탕비실에서 일이 아니라 생활에 써 본다.
+- 기사에 '출시·공개'라고 나온 것은 {hosts.josa(me, '이/가')} 직접 써 보는 장면으로 쓴다. '예정·시험 중·일부 대상'이라고 나온 것은 직접 쓰는 장면을 지어내지 않고, 동료와 그 소식을 두고 주고받는 이야기로 쓴다(나오면 어디에 쓸지, 지금은 어떻게 하고 있는지, 누구는 반기고 누구는 시큰둥한지).
+- {hosts.josa(me, '이/가')} 혼자 뉴스를 읽으며 혼잣말하는 컷은 한 컷까지만 쓴다. 나머지 컷은 다른 인물과 말을 주고받거나, 새 기능이 하는 일을 화면이나 행동으로 보여 준다. "나도 써 보고 싶다", "기다려야겠다"로만 닫지 않고, 4컷은 인물다운 행동이나 한마디로 피식 웃게 닫는다.
+- 회의록 정리, 보고서·메일 초안, 일정 정리 같은 사무 업무는 그것이 오늘 뉴스의 내용일 때만 다룬다. 뉴스가 다른 내용인데 이런 업무 상황으로 끌고 가지 않는다.
+- "AI가 해 준 결과는 직접 확인하자"로 닫는 결말은 최근 회차에 여러 번 나왔다. 오늘 뉴스가 바로 그 내용일 때만 쓰고, 아니면 새 소식에서 달라진 점으로 닫는다.
+- 4컷 흐름: 1컷 상황과 소식의 만남 → 2컷 새로 나온 것이 무엇인지 쉬운 말로 → 3컷 그것이 하는 일을 눈으로 확인하거나 뜻밖의 점을 발견 → 4컷 무엇이 달라졌는지 행동으로 보여 주며 닫는다.
 - {hosts.josa(me, '이/가')} 이번 화에서 바뀌는 것(막막함→선택, 시큰둥→관심, 의심→인정 등)이 하나 있어야 한다. 성격과 말투는 설정집의 주인공을 따른다.
-- 최근 회차와 역할·장소·결말 방식을 겹치지 않게 한다. 같은 인물이 매번 정답을 알려 주는 구도를 반복하지 않는다.
+- 최근 회차와 소재·역할·장소·결말 방식을 겹치지 않게 한다. 같은 인물이 매번 정답을 알려 주는 구도를 반복하지 않는다. 사무실 책상만 쓰지 말고 설정집의 다른 장소(집, 출퇴근 지하철, 탕비실)도 소식에 맞으면 쓴다.
 - 뉴스에 없는 사실(수치, 날짜, 기능, 발언)을 사실처럼 쓰지 않는다. 필요하면 일반적인 상황으로 표현한다.
 - 실존 인물의 얼굴, 실제 회사 로고, 실제 제품 화면을 그리지 않는다. 서비스 이름은 대사에 꼭 필요할 때만 쓴다.
 - scene·acting(그림 지시)에는 서비스·회사·언론사 이름을 쓰지 않는다. 'AI 채팅 앱', '사진 앱', '뉴스 기사'처럼 일반 이름으로 쓴다.
@@ -144,8 +166,10 @@ def script_instructions(bible: dict) -> str:
 - 설정집의 고정 배치(창 위치, 책상, 화분 등)를 바꾸지 않는다.
 
 글자 규칙 (그림에 그대로 그려지므로 짧고 정확하게)
-- title(14자 이내): 처음 보는 사람이 제목만 읽고 '무슨 AI 이야기인지' 바로 알 수 있게 쓴다. 오늘 다루는 AI 기능이나 업무(슬라이드, 회의록, 장보기, 챗봇 기억 등)와 그로 인해 생긴 변화나 상황을 담는다.
-  은유·말장난·속뜻만으로 된 제목은 쓰지 않는다. 나쁜 예: '엎기 전에', '설명도 이사 중' (무슨 이야기인지 모름). 좋은 예: '슬라이드, 구성부터 보기', 'AI에게 장보기 맡긴 날', '챗봇 바꿔도 설명은 한 번'.
+- title(16자 이내): 처음 보는 사람이 제목만 읽고 '무슨 새 소식인지' 바로 알 수 있게 쓴다. 오늘 새로 나온 것의 이름(서비스·모델·기능)이나 새로 할 수 있게 된 일을 담는다.
+  'AI로 ○○하기', 'AI ○○, 확인부터'처럼 어느 날에나 붙일 수 있는 제목은 쓰지 않는다. 은유·말장난·속뜻만으로 된 제목도 쓰지 않는다.
+  나쁜 예: 'AI로 회의록 쓰기', 'AI 보고서, 고쳐서 제출' (무엇이 새로 나왔는지 모름), '엎기 전에' (무슨 이야기인지 모름).
+  좋은 예: '카톡에 AI 비서가 생겼다', '클로드로 수납장 설계', '사진 한 장이 3D 방으로', '챗봇 바꿔도 설명은 한 번'.
 - subtitle(18자 이내): 제목을 보충해 오늘 웹툰의 상황이나 뉴스 핵심을 한 번 더 짚는다. 제목과 같은 말을 반복하지 않는다.
 - panels는 정확히 4개. 컷마다 말풍선 1~2개, 말풍선 하나는 18자 이내, 전체 말풍선 6개 이하. 말풍선 글은 의미 단위로 읽히게 쓴다(조사·어미만 따로 떨어지지 않게).
 - speaker는 "{me}", "AI", 또는 조연 이름.
@@ -237,6 +261,7 @@ REVIEW_SCHEMA = {
 REGION_INSTRUCTIONS = """너는 웹툰 식자 담당의 보조다. 글자 없이 그려진 컷 이미지마다 인물 위치를 표시한다.
 - 좌표는 그 컷 이미지 안의 비율(왼쪽 위 0,0 ~ 오른쪽 아래 1,1)이다.
 - characters: 컷에 보이는 대본 인물마다 name(대본에 적힌 이름 그대로), 머리 상자(head_x0~head_y1, 귀까지 포함),
+  얼굴 상자(face_x0~face_y1: 눈·코·입이 있는 얼굴 부분만. 토끼의 긴 귀나 뾰족한 귀, 머리털은 넣지 않는다),
   몸 전체 상자(body_x0~body_y1), 입 위치(mouth_x, mouth_y), 얼굴(눈·코·입)이 보이는지 face_visible. 뒷모습이면 false이고 입 위치는 머리 쪽 가장자리로 한다.
   화자가 'AI'면 그 화면이나 휴대전화를 머리 상자로, 화면 가운데를 입으로 한다.
 - keep_clear: 말풍선이 가리면 안 되는 것(물건을 쥔 손, 가리키는 손끝, 이야기에 중요한 화면·서류)의 상자.
@@ -258,11 +283,13 @@ REGION_SCHEMA = {
                             "properties": {
                                 "name": {"type": "string"},
                                 "head_x0": BOX, "head_y0": BOX, "head_x1": BOX, "head_y1": BOX,
+                                "face_x0": BOX, "face_y0": BOX, "face_x1": BOX, "face_y1": BOX,
                                 "body_x0": BOX, "body_y0": BOX, "body_x1": BOX, "body_y1": BOX,
                                 "mouth_x": BOX, "mouth_y": BOX,
                                 "face_visible": {"type": "boolean"},
                             },
                             "required": ["name", "head_x0", "head_y0", "head_x1", "head_y1",
+                                         "face_x0", "face_y0", "face_x1", "face_y1",
                                          "body_x0", "body_y0", "body_x1", "body_y1", "mouth_x", "mouth_y", "face_visible"],
                             "additionalProperties": False,
                         },
@@ -310,7 +337,8 @@ CLARITY_INSTRUCTIONS = """너는 이 4컷 웹툰을 처음 보는 50~60대 독�
 3. 마무리 두 줄이 비유·말장난이라 뜻을 곰곰이 생각해야 한다.
 4. 인물의 행동·소품이 대사와 어긋난다 (예: 화면 속 결과를 본다면서 갑자기 설명 없는 종이를 짚음).
 5. 말풍선이 끊긴 말이라 무슨 뜻인지 모르겠다.
-위 다섯 가지 중 하나라도 해당하면 clear는 false, 아니면 true. 사소한 아쉬움으로 false를 주지 않는다.
+6. '오늘 새로 나온 것'이 주어졌는데, 제목·부제·대사 어디에도 그것의 이름이나 그것이 하는 일이 나오지 않아 어느 날에나 있을 법한 AI 이야기로만 읽힌다.
+위 여섯 가지 중 하나라도 해당하면 clear는 false, 아니면 true. 사소한 아쉬움으로 false를 주지 않는다.
 problems에는 꼭 고쳐야 할 것만 많아야 3개, 짧고 구체적으로 적는다. unclear_words에는 2번에 해당하는 말만 적는다."""
 
 CLARITY_SCHEMA = {
@@ -325,9 +353,10 @@ CLARITY_SCHEMA = {
 }
 
 
-def check_script(model: str, script: dict) -> dict:
-    """그리기 전에 '처음 보는 어른이 바로 이해하는지' 글로만 검사한다 (그림 값이 들지 않는다)."""
-    lines = [f"제목: {script['title']}", f"부제: {script['subtitle']}"]
+def check_script(model: str, script: dict, new_thing: str = "") -> dict:
+    """그리기 전에 '처음 보는 어른이 바로 이해하는지, 오늘의 새 소식이 드러나는지' 글로만 검사한다 (그림 값이 들지 않는다)."""
+    lines = [f"오늘 새로 나온 것: {new_thing}"] if new_thing else []
+    lines += [f"제목: {script['title']}", f"부제: {script['subtitle']}"]
     for number, panel in enumerate(script["panels"], 1):
         talk = " / ".join(f"{b['speaker']}: {b['text']}" for b in panel["bubbles"])
         lines.append(f"{number}컷 행동: {panel['acting']} | 대사: {talk}")
@@ -342,10 +371,17 @@ def write_script(model: str, source: dict, bible: dict, recent: str = "", check_
         f"요약: {source.get('summary', '')}",
         f"출처: {source.get('source', '')}",
     ]
+    if source.get("new_thing"):
+        lines.append(f"오늘 새로 나온 것: {source['new_thing']}")
+    if source.get("snippet"):
+        lines.append(f"기사 발췌: {source['snippet'][:400]}")
+    body = fetch.article_text(source.get("link", ""))  # 본문이 있으면 새 기능이 실제로 하는 일을 더 정확히 그릴 수 있다
+    if body:
+        lines.append("기사 본문 일부 (사실 확인용. 여기 적힌 사실만 쓰고 문장을 그대로 옮기지 않는다):\n" + body)
     if source.get("idea"):
         lines.append(f"편집자의 4컷 아이디어: {source['idea']}")
     if recent:
-        lines.append("최근 회차 (역할·장소·결말을 겹치지 않게):\n" + recent)
+        lines.append("최근 회차 (소재·역할·장소·결말을 겹치지 않게):\n" + recent)
     feedback: list[str] = []
     for attempt in range(1, 3):  # 이해하기 어려우면 그리기 전에 대본부터 한 번 다시 쓴다
         content = "\n".join(lines)
@@ -354,7 +390,7 @@ def write_script(model: str, source: dict, bible: dict, recent: str = "", check_
         script = llm.ask_json(model, script_instructions(bible), content, script_schema(bible), "webtoon_script", "low")
         if len(script["panels"]) != 4:
             raise RuntimeError(f"대본의 컷 수가 4개가 아닙니다: {len(script['panels'])}개")
-        verdict = check_script(check_model or model, script)
+        verdict = check_script(check_model or model, script, source.get("new_thing", ""))
         if verdict["clear"]:
             return script
         feedback = verdict["problems"][:3] + [f"설명 없이 나온 말: {word}" for word in verdict["unclear_words"][:3]]
@@ -381,12 +417,20 @@ def image_prompt(script: dict, feedback: list[str], bible: dict) -> str:
     for number, panel in enumerate(script["panels"], 1):
         place = locations.get(panel["location"])
         where = f"Location: {place['name']} — {place['layout']} Light: {place['light']}" if place else "Location: as described."
-        speakers = ", ".join(sorted({bubble["speaker"] for bubble in panel["bubbles"]}))
+        speakers = list(dict.fromkeys(bubble["speaker"] for bubble in panel["bubbles"]))
+        if len(panel["bubbles"]) >= 2:  # 말풍선이 둘이면 위쪽 띠를 통째로 비워야 각자 머리 위에 하나씩 놓을 수 있다
+            space = (f"this panel carries {len(panel['bubbles'])} speech bubbles. Keep the whole top 38% of the panel as plain empty background "
+                     f"(wall, window or ceiling): every head, including the tips of long ears, stays below that band. "
+                     f"Seat {' and '.join(speakers)} clearly apart, left and right, so each has empty background directly above the head; "
+                     f"no faces, ears or hands in the band.")
+        else:
+            space = (f"leave a clearly empty background area (wall, window or ceiling, about 35% of the panel width "
+                     f"and 40% of its height) right above or beside {', '.join(speakers)}'s head for a speech bubble, "
+                     f"clear of long ears too; no faces or hands there.")
         panels.append(
             f"Panel {number} ({SHOT_EN[panel['shot']]}; {DENSITY_EN[panel['density']]}). {where}\n"
             f"  Acting: {_generic(panel['acting'])} Scene: {_generic(panel['scene'])}\n"
-            f"  Bubble space: leave a clearly empty background area (wall, window or ceiling, about 35% of the panel width "
-            f"and 40% of its height) right above or beside {speakers}'s head for speech bubbles; no faces or hands there."
+            f"  Bubble space: {space}"
         )
     cast_lines = "\n".join(f"- {c['name']} ({c['species']}): {c['look']}" for c in cast) or "- none"
 
@@ -446,6 +490,7 @@ def detect_regions(model: str, art: Path, panels: list[tuple[int, int]], script:
             "name": c["name"],
             "box": (clamp(c["head_x0"]) * width, clamp(c["head_y0"]) * h, clamp(c["head_x1"]) * width, clamp(c["head_y1"]) * h),
             "body": (clamp(c["body_x0"]) * width, clamp(c["body_y0"]) * h, clamp(c["body_x1"]) * width, clamp(c["body_y1"]) * h),
+            "face": (clamp(c["face_x0"]) * width, clamp(c["face_y0"]) * h, clamp(c["face_x1"]) * width, clamp(c["face_y1"]) * h),
             "mouth": (clamp(c["mouth_x"]) * width, clamp(c["mouth_y"]) * h),
             "face_visible": bool(c.get("face_visible", True)),
         } for c in found["characters"]]
@@ -469,7 +514,8 @@ def layout_bubbles(width: int, panels: list[tuple[int, int]], script: dict, regi
             if lenient:
                 bad = spec["face_overlap"] > FACE_LIMIT * 2
             else:
-                bad = spec["face_overlap"] > FACE_LIMIT or spec.get("closer_to_other") or spec.get("clear_overlap", 0) > 0.45
+                bad = (spec["face_overlap"] > FACE_LIMIT or spec.get("closer_to_other") or spec.get("tail_crosses")
+                       or spec.get("clear_overlap", 0) > 0.45)
             if bad:
                 crowded.append(f"Panel {number}: leave a clearly empty background area (about 35% of the panel width) "
                                f"above or beside {bubble['speaker']}'s head for a speech bubble; keep other heads away from it.")

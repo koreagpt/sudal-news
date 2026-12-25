@@ -175,8 +175,11 @@ def _bezier(a, control, b, steps=10):
              (1 - t) ** 2 * a[1] + 2 * (1 - t) * t * control[1] + t ** 2 * b[1]) for t in (i / steps for i in range(steps + 1))]
 
 
-def _tail_polygon(box, tail):
-    """말풍선 안쪽에서 시작해 말하는 사람 쪽으로 매끈하게 뻗는 꼬리 (살짝 휜 쐐기 모양)."""
+def _tail_polygon(box, tail, stop=None):
+    """말풍선 안쪽에서 시작해 말하는 사람 쪽으로 매끈하게 뻗는 꼬리 (살짝 휜 쐐기 모양).
+
+    stop(얼굴이 시작되는 점)이 있으면 꼬리 끝이 그 점을 넘지 않는다 — 눈·안경 위로 꼬리가 올라가지 않게.
+    """
     x0, y0, x1, y1 = box
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
     half_w, half_h = (x1 - x0) / 2, (y1 - y0) / 2
@@ -185,6 +188,9 @@ def _tail_polygon(box, tail):
     ux, uy = dx / distance, dy / distance
     edge = min(half_w / max(abs(ux), 1e-3), half_h / max(abs(uy), 1e-3))  # 중심에서 풍선 테두리까지
     length = min(max(distance - edge - 16 * SCALE, 0) * 0.7, 58 * SCALE)  # 얼굴에 닿기 전에 끝낸다
+    if stop:  # 얼굴 바로 앞까지만. 말풍선이 얼굴에 붙어 있어도 짧은 꼬리는 남긴다
+        to_face = math.hypot(stop[0] - cx, stop[1] - cy) - edge - 4 * SCALE
+        length = min(length, max(to_face, 14 * SCALE))
     if length < 10 * SCALE:
         return None
     base = min(min(half_w, half_h) * 0.62, 36 * SCALE)
@@ -207,7 +213,7 @@ def is_device(speaker: str) -> bool:
     return speaker.strip().upper().startswith("AI") or any(word in speaker for word in ("화면", "스피커", "휴대폰", "기기"))
 
 
-def _draw_bubble(layer, box, tail, lines, font, line_h, device: bool = False):
+def _draw_bubble(layer, box, tail, lines, font, line_h, device: bool = False, tail_stop=None):
     """말풍선과 꼬리를 한 덩어리 모양으로 만든 뒤 테두리를 한 번에 둘러 이음매가 없게 그린다.
 
     device=True면 화면 속 목소리용으로 모서리가 각지고 남색 테두리·옅은 하늘색 바탕이다.
@@ -218,7 +224,7 @@ def _draw_bubble(layer, box, tail, lines, font, line_h, device: bool = False):
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
     outline = round(2.6 * SCALE)
     radius = 9 * SCALE if device else min((y1 - y0) / 2, (x1 - x0) / 2, 34 * SCALE)
-    tail_poly = _tail_polygon(box, tail) if tail else None
+    tail_poly = _tail_polygon(box, tail, tail_stop) if tail else None
 
     xs = [x0, x1] + ([p[0] for p in tail_poly] if tail_poly else [])
     ys = [y0, y1] + ([p[1] for p in tail_poly] if tail_poly else [])
@@ -299,7 +305,8 @@ def compose(art_path: Path, out_path: Path, script: dict, layout: list[list[dict
             cy = min(max(p_top_page + spec["cy"] * p_h, p_top_page + margin + h / 2), p_bottom_page - margin - h / 2)
             box = ((cx - w / 2) * S, (cy - h / 2) * S, (cx + w / 2) * S, (cy + h / 2) * S)
             tail = (spec["tail_x"] * width * S, (p_top_page + spec["tail_y"] * p_h) * S)
-            _draw_bubble(layer, box, tail, lines, bubble_font, line_h, is_device(bubble["speaker"]))
+            stop = ((spec["stop_x"] * width * S, (p_top_page + spec["stop_y"] * p_h) * S) if spec.get("stop_x") is not None else None)
+            _draw_bubble(layer, box, tail, lines, bubble_font, line_h, is_device(bubble["speaker"]), stop)
 
     # 바닥글: 마무리 두 줄 + 작은 안내·출처
     foot_top = header_h + art_area.height
@@ -339,10 +346,13 @@ def place_bubbles(width: int, panel_h: int, bubbles: list[tuple[str, str]], head
                   keep_clear: list[tuple]) -> list[dict]:
     """얼굴 위치를 보고 말풍선 자리를 계산한다.
 
-    heads: [{"name", "box": 머리 (x0, y0, x1, y1), "body": 몸 전체 상자(선택), "mouth": (x, y)}] — 컷 안의 픽셀 좌표.
-    규칙: 어떤 얼굴도 가리지 않기 → 몸·중요한 소품도 되도록 피하고 빈 배경에 → 말하는 인물 가까이
-          → 다른 인물보다 말하는 인물에 더 가깝게
+    heads: [{"name", "box": 머리 (x0, y0, x1, y1, 귀 포함), "face": 눈·코·입 상자(선택), "body": 몸 전체 상자(선택),
+             "mouth": (x, y)}] — 컷 안의 픽셀 좌표.
+    규칙: 어떤 얼굴(눈·코·입)도 가리지 않기 → 귀·몸·중요한 소품도 되도록 피하고 빈 배경에 → 말하는 인물 가까이
+          → 다른 인물보다 말하는 인물에 더 가깝게, 꼬리가 다른 인물의 머리를 지나가지 않게
           → 같은 컷의 말풍선끼리 겹치지 않고 읽는 순서(위→아래, 왼→오) 유지 → 위쪽 선호.
+    2026-12-25: 귀가 긴 인물(토끼)은 머리 상자가 커서 말풍선 둘 곳이 없어지고, 먼 자리에 놓인 말풍선의 꼬리가
+    다른 인물을 가리키던 문제를 고쳤다. 얼굴과 귀를 따로 보고(귀는 조금 덮어도 된다), 꼬리가 다른 머리를 지나는 자리는 피한다.
     bubbles: [(대사, 화자)]. 말풍선 모양(줄 너비·글자 크기)을 여러 가지로 시험해 가장 덜 가리는 자리를 고른다.
     돌려주는 값은 compose()가 쓰는 비율 좌표(cx·tail_x는 페이지 폭, cy·tail_y는 컷 높이 기준)와
     고른 모양(wrap, scale), 얼굴을 가린 비율(face_overlap: 말풍선 넓이 대비)이다.
@@ -351,6 +361,24 @@ def place_bubbles(width: int, panel_h: int, bubbles: list[tuple[str, str]], head
     pad = width * 0.012
     def grow(h):
         return (h["box"][0] - pad, h["box"][1] - pad, h["box"][2] + pad, h["box"][3] + pad)
+
+    def core(h):
+        """눈·코·입이 있는 얼굴 부분. 표시가 없거나 이상하면(머리 밖, 너무 작음) 머리 상자 전체를 얼굴로 본다."""
+        box, face = h["box"], h.get("face")
+        if face:
+            face = (max(face[0], box[0]), max(face[1], box[1]), min(face[2], box[2]), min(face[3], box[3]))
+            head_area = (box[2] - box[0]) * (box[3] - box[1])
+            if face[2] > face[0] and face[3] > face[1] and (face[2] - face[0]) * (face[3] - face[1]) >= head_area * 0.15:
+                return (face[0] - pad, face[1] - pad, face[2] + pad, face[3] + pad)
+        return grow(h)
+
+    def crosses(cx, cy, mouth, others):
+        """말풍선에서 말하는 사람 입으로 가는 길이 다른 인물의 머리를 지나는가 (꼬리가 엉뚱한 사람을 가리키게 된다)."""
+        for step in range(1, 20):
+            x, y = cx + (mouth[0] - cx) * step / 20, cy + (mouth[1] - cy) * step / 20
+            if any(o["box"][0] <= x <= o["box"][2] and o["box"][1] <= y <= o["box"][3] for o in others):
+                return True
+        return False
     bodies = [tuple(h["body"]) for h in heads if h.get("body")]
     # 뒷모습처럼 얼굴이 안 보이는 머리는 얼굴이 아니라 몸으로 본다 (말풍선이 살짝 덮어도 된다)
     faces = [h for h in heads if h.get("face_visible", True)]
@@ -381,11 +409,15 @@ def place_bubbles(width: int, panel_h: int, bubbles: list[tuple[str, str]], head
                         continue
                     if strict_order and placed and rect[1] < placed[-1][1] - h * 0.1:
                         continue  # 한국어는 위→아래: 다음 말풍선이 앞 말풍선보다 위로 가지 않는다
-                    # 다른 인물의 얼굴은 절대 가리지 않고, 말하는 사람 얼굴 가장자리(귀 등)는 조금 허용
-                    other_face = sum(_overlap(rect, grow(o)) for o in faces if o is not head) / area
-                    own_face = _overlap(rect, grow(head)) / area if head and head in faces else 0.0
+                    if strict_order and placed and cx < (placed[-1][0] + placed[-1][2]) / 2 and rect[1] < placed[-1][3] - h * 0.05:
+                        continue  # 앞 말풍선보다 왼쪽에 둘 거면 완전히 아래에 (높이가 겹치는 왼쪽 말풍선은 먼저 읽힌다)
+                    # 다른 인물의 얼굴은 절대 가리지 않고, 귀는 되도록 피하되 말하는 사람 자기 귀는 조금 덮어도 된다
+                    other_face = sum(_overlap(rect, core(o)) for o in faces if o is not head) / area
+                    other_ears = sum(_overlap(rect, grow(o)) for o in faces if o is not head) / area - other_face
+                    own_face = _overlap(rect, core(head)) / area if head and head in faces else 0.0
+                    own_ears = (_overlap(rect, grow(head)) / area - own_face) if head and head in faces else 0.0
                     clear_hit = sum(_overlap(rect, k) for k in keep_clear) / area
-                    cost = 60 * other_face + 45 * own_face
+                    cost = 60 * other_face + 45 * own_face + 22 * max(other_ears, 0) + 9 * max(own_ears, 0)
                     cost += 35 * clear_hit
                     cost += 6 * sum(_overlap(rect, b) for b in bodies) / area
                     to_speaker = math.hypot(cx - hx, cy - hy)
@@ -399,6 +431,11 @@ def place_bubbles(width: int, panel_h: int, bubbles: list[tuple[str, str]], head
                             closer_to_other = True
                     if closer_to_other:
                         cost += 8.0
+                    tail_crosses = bool(head) and crosses(cx, cy, mouth, [o for o in heads if o is not head])
+                    if tail_crosses:
+                        cost += 12.0
+                    if index < len(bubbles) - 1:  # 뒤에 말풍선이 더 있으면 첫 말풍선은 위쪽에 (아래에 다음 자리를 남긴다)
+                        cost += 1.5 * cy / panel_h
                     if placed:  # 읽는 순서: 다음 말풍선은 앞 말풍선의 오른쪽이나 아래에
                         prev = placed[-1]
                         prev_cx, prev_cy = (prev[0] + prev[2]) / 2, (prev[1] + prev[3]) / 2
@@ -410,14 +447,26 @@ def place_bubbles(width: int, panel_h: int, bubbles: list[tuple[str, str]], head
                     cost += 1.2 * cy / panel_h
                     cost += 0.35 * shape_index  # 기본 모양을 우선
                     if best_cost is None or cost < best_cost:
-                        best, best_cost = (cx, cy, rect, wrap, scale, other_face + 0.8 * own_face, closer_to_other, clear_hit), cost
+                        best, best_cost = (cx, cy, rect, wrap, scale,
+                                           other_face + 0.8 * own_face + 0.35 * max(other_ears, 0) + 0.15 * max(own_ears, 0),
+                                           closer_to_other, clear_hit, tail_crosses), cost
         if best is None:  # 둘 곳이 없으면 위쪽 가운데
             w, h, _ = bubble_size(text, width)
             cx, cy = width / 2, margin_y + h / 2
-            best = (cx, cy, (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), 0.27, 1.0, 1.0, True, 1.0)
+            best = (cx, cy, (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), 0.27, 1.0, 1.0, True, 1.0, False)
         placed.append(best[2])
+        stop = None
+        if head and head.get("face_visible", True):  # 꼬리는 입 쪽을 향하되 얼굴(눈·안경) 위로 들어가지 않게 얼굴 앞에서 멈춘다
+            face = core(head)
+            if face[0] <= mouth[0] <= face[2] and face[1] <= mouth[1] <= face[3]:
+                for step in range(41):
+                    x, y = best[0] + (mouth[0] - best[0]) * step / 40, best[1] + (mouth[1] - best[1]) * step / 40
+                    if face[0] <= x <= face[2] and face[1] <= y <= face[3]:
+                        stop = (x, y)
+                        break
         layout.append({"cx": best[0] / width, "cy": best[1] / panel_h,
                        "tail_x": mouth[0] / width, "tail_y": mouth[1] / panel_h,
+                       "stop_x": stop[0] / width if stop else None, "stop_y": stop[1] / panel_h if stop else None,
                        "wrap": best[3], "scale": best[4], "face_overlap": round(best[5], 3),
-                       "closer_to_other": best[6], "clear_overlap": round(best[7], 3)})
+                       "closer_to_other": best[6], "clear_overlap": round(best[7], 3), "tail_crosses": best[8]})
     return layout

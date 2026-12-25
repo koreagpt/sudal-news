@@ -29,7 +29,7 @@ on:
         required: false
         default: auto
         type: choice
-        options: [auto, dalmong, nyaong, mungmung]
+        options: [auto, dalmong, nyaong, mungmung, somsom]
       topic:
         description: "웹툰 소재로 쓸 뉴스 번호 (비우면 AI가 고름). charsheet일 때는 시안 id (비우면 전부), redraw일 때는 날짜들 (예: 2026-10-20 2026-10-21)"
         required: false

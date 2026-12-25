@@ -84,7 +84,7 @@
       "attitude": "shy but meticulous new intern: slightly hunched shoulders, careful polite posture, big attentive eyes, ears alert",
       "pose": "small, about a head shorter than the otter, standing politely and holding a small open notebook and a pen against the chest with both paws, feet together",
       "expressions": "1) a shy small smile with ears slightly lowered, 2) a worried face reading a smartphone held in both paws, ears drooping backward, 3) a relieved happy smile with ears perked straight up and eyes sparkling",
-      "chosen": "2026-11-26 사용자 선택, 이름 '솜솜 인턴'. 기준 그림 data/reference/rabbit-character.jpg. 아직 hosts.json·bible.json 미등록(투입 시점에 등록, 그때 뭉뭉은 사원으로 승진).",
+      "chosen": "2026-11-26 사용자 선택, 이름 '솜솜 인턴'. 기준 그림 data/reference/rabbit-character.jpg. 2026-12-25 hosts.json에 등록(id somsom), 첫 당번 2026-12-28. 뭉뭉은 그날부터 사원.",
       "profile_ko": {
         "role": "새 인턴 (뭉뭉 인턴은 이때 사원으로 승진)",
         "fixed": [

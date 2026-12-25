@@ -606,7 +606,7 @@ html { scroll-behavior: smooth; }
   border-radius: 14px;
 }
 
-/* ---------- 하루씩 돌아가며 맡는 당번 사원 3명 ---------- */
+/* ---------- 하루씩 돌아가며 맡는 당번 사원들 ---------- */
 .crew { max-width: 480px; margin: 0 auto 22px; }
 .crew-title { margin: 0 0 10px; font-family: var(--display); font-weight: 400; font-size: 18px; }
 
@@ -615,7 +615,7 @@ html { scroll-behavior: smooth; }
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--crew-count, 3), minmax(0, 1fr));
   gap: 8px;
 }
 

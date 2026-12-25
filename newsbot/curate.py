@@ -19,6 +19,7 @@ SYSTEM_PROMPT = """너는 '한국GPT협회 {PAPER}'의 편집자다. {PAPER}는 
 
 편집 원칙
 - 독자가 "오, 나도 써볼 수 있겠다" 또는 "이건 알아둬야겠다"라고 느낄 기사를 고른다. 새 서비스·기능, 업무 활용 사례, 일상에 영향을 주는 정책·사회 변화가 우선이다.
+- 요즘 사람들이 이야기하는 새 소식을 먼저 챙긴다(2026-12-25 운영자 요청): 새 AI 모델 출시, 많은 사람이 쓰는 서비스(챗GPT·제미나이·클로드·카카오톡·네이버 등)의 새 기능, AI가 새로 할 수 있게 된 일(영상·음성·3D·기기 조작·AI 기기 등). 이런 소식이 후보에 있으면 빠뜨리지 않고 앞쪽에 둔다. 그렇다고 제목을 부풀리거나 자극적으로 쓰지는 않는다.
 - 같은 사건을 다룬 기사는 하나만 고른다. 한 회사 소식이 여러 개를 차지하지 않게 주제를 고르게 섞는다.
 - 실적·주가, 지자체 행사·협약·MOU, 단순 인사·사옥 이전, 보도자료성 홍보 기사는 피한다.
 - 국내 언론의 한국어 기사만 다룬다. 제목과 요약은 자연스러운 한국어로 쓴다.
@@ -32,9 +33,15 @@ SYSTEM_PROMPT = """너는 '한국GPT협회 {PAPER}'의 편집자다. {PAPER}는 
 - summary_ko: 무엇이 일어났는지 1~2문장, 120자 이내. 존댓말(~했습니다/~입니다).
 - host_comment: {VOICE}. 40자 이내, 독자 입장에서 의미를 짚는다. 이모지 금지. 협회나 강의 홍보 문구는 넣지 않는다.
 - category: 주어진 목록 중 하나.
-- 마지막으로, 고른 기사 중 직장인의 일상 장면으로 4컷 웹툰을 만들기 가장 좋은 기사 하나를 webtoon에 지정하고, {NAME_IGA} 주인공인 4컷 아이디어를 한 문장으로 쓴다.
+- 마지막으로, 고른 기사 중 오늘 4컷 웹툰으로 다룰 기사 하나를 webtoon에 지정한다. 고르는 기준은 위에서부터 우선이다.
+  1) 요즘 새로 나온 것: 새 모델, 잘 알려진 서비스의 새 기능, AI가 새로 할 수 있게 된 일. 독자가 "이런 게 나왔어?" 하고 궁금해할 소식.
+  2) 그 새로운 점을 그림으로 보여 줄 수 있는 것(직접 써 보는 장면, 전과 달라진 장면).
+  3) 최근 웹툰과 겹치지 않는 것. 사용자 메시지의 '최근 웹툰' 목록과 같은 종류의 이야기는 피한다.
+  회의록 정리, 보고서·메일 초안, 일정 정리처럼 이미 여러 번 다룬 사무 업무 이야기는 다른 새 소식이 하나라도 있으면 고르지 않는다. 기업 내부 도입 사례, 평가 수치만 있는 연구, 정책·예산 기사도 웹툰 소재로는 뒤로 둔다.
+  new_thing: 그 기사에서 새로 나온 것의 이름을 기사에 적힌 그대로 쓴다(서비스·모델·기능 이름, 25자 이내). 처음 듣는 사람도 무엇인지 알게 어디의 무엇인지 붙여 쓴다(예: '카카오톡 AI 비서 하츠', '클로드 3D 설계 기능', '챗GPT 효과음 만들기'). 기사에 없는 이름을 지어내지 않는다. 이름이 따로 없으면 '말로 불 끄는 아파트 AI'처럼 무엇을 해 주는지로 쓴다. 'AI' 한 단어만 쓰지 않는다.
+  idea: {NAME_IGA} 주인공인 4컷 아이디어 한 문장. 새로 나온 것을 직접 써 보거나 소식을 접하는 장면이 중심이고, 장소는 사무실 책상이 아니어도 된다(집, 출퇴근길, 탕비실 등). 기사에 없는 기능을 지어내지 않는다. 기사에 '출시·공개'라고 나오면 직접 써 보는 장면으로, '예정·시험 중·일부 대상'이라고 나오면 동료와 그 소식을 두고 이야기 나누는 장면으로 쓴다. 혼자 뉴스를 읽기만 하는 아이디어는 쓰지 않는다.
 - 제목과 요약은 기사 내용을 지키되, 신문 보도자료 말투가 아니라 동료에게 소식을 전하듯 쉬운 말로 쓴다.
-- chat_line: 고른 기사 중 오픈채팅방 사람들이 가장 반가워하거나 이야기를 나누고 싶어 할 소식 하나를 골라, 운영자가 게시글과 함께 단톡방에 툭 던지는 한마디를 쓴다. 당번 캐릭터가 아니라 사람 운영자의 말투로, 자연스러운 존댓말 한 문장, 35자 이내. 가볍게 반가워하거나("드디어 AI 안경이 나왔네요!") 가볍게 물어보는("회의록 요약, 다들 어떻게 하세요?") 식으로 쓴다. 이모지는 0~1개. 기사에 없는 사실, 과장, 협회·강의 홍보는 넣지 않는다.
+- chat_line: 고른 기사 중 오픈채팅방 사람들이 가장 반가워하거나 이야기를 나누고 싶어 할 소식 하나를 골라, 운영자가 게시글과 함께 단톡방에 툭 던지는 한마디를 쓴다. 당번 캐릭터가 아니라 사람 운영자의 말투로, 자연스러운 존댓말 한 문장, 35자 이내. 가볍게 반가워하거나("드디어 AI 안경이 나왔네요!") 가볍게 물어보는("카톡 AI 비서, 다들 써 보실 건가요?") 식으로 쓴다. 이모지는 0~1개. 기사에 없는 사실, 과장, 협회·강의 홍보는 넣지 않는다.
 
 """ + NATURAL_KOREAN
 
@@ -60,9 +67,10 @@ def _schema(count: int) -> dict:
                 "type": "object",
                 "properties": {
                     "candidate_id": {"type": "integer"},
+                    "new_thing": {"type": "string"},
                     "idea": {"type": "string"},
                 },
-                "required": ["candidate_id", "idea"],
+                "required": ["candidate_id", "new_thing", "idea"],
                 "additionalProperties": False,
             },
             "chat_line": {
@@ -105,7 +113,7 @@ def system_prompt(host: dict) -> str:
 
 
 def curate_with_gpt(candidates: list[dict], count: int, model: str, effort: str | None = None, host: dict | None = None,
-                    pin: dict | None = None) -> dict:
+                    pin: dict | None = None, recent_toons: str = "") -> dict:
     # 운영자가 정한 '오늘의 메인 기사'(data/pins/날짜.json, 2026-12-04~)는 후보 [0]번에 들어온다.
     # 첫 번째 뉴스로 두고 웹툰도 이 기사로 만든다
     pin_note = ""
@@ -119,8 +127,9 @@ def curate_with_gpt(candidates: list[dict], count: int, model: str, effort: str 
         system_prompt(host or hosts.all_hosts()[0]),
         (
             f"오늘의 후보 기사 {len(candidates)}개다. 이 중 {count}개를 골라 작성 규칙대로 정리해줘. "
-            f"candidate_id는 대괄호 안 번호다. 독자에게 가장 흥미로운 순서로 정렬해줘.\n{pin_note}\n"
-            + _candidate_block(candidates)
+            f"candidate_id는 대괄호 안 번호다. 독자에게 가장 흥미로운 순서로 정렬해줘.\n{pin_note}"
+            + (f"최근 웹툰 (같은 종류의 이야기는 웹툰 소재로 다시 고르지 않는다):\n{recent_toons}\n" if recent_toons else "")
+            + "\n" + _candidate_block(candidates)
         ),
         _schema(count),
         "daily_news",
@@ -148,7 +157,9 @@ def curate_with_gpt(candidates: list[dict], count: int, model: str, effort: str 
     webtoon = None
     pick = data.get("webtoon") or {}
     if 0 <= pick.get("candidate_id", -1) < len(candidates):
-        webtoon = {"idea": pick["idea"].strip(), **_source_entry(candidates[pick["candidate_id"]])}
+        chosen = candidates[pick["candidate_id"]]
+        webtoon = {"idea": pick["idea"].strip(), "new_thing": pick.get("new_thing", "").strip(),
+                   "snippet": chosen.get("snippet", ""), **_source_entry(chosen)}
 
     if pin:  # 메인 기사는 GPT가 빠뜨리거나 순서를 바꿔도 맨 앞으로, 웹툰도 이 기사로 고정
         main = next((item for item in items if item["link"] == candidates[0]["link"]), None)
@@ -161,7 +172,9 @@ def curate_with_gpt(candidates: list[dict], count: int, model: str, effort: str 
                              **_source_entry(candidates[0])})
             items = items[:count]
         idea = pin.get("webtoon_idea") or (pick.get("idea", "").strip() if pick.get("candidate_id") == 0 else "")
-        webtoon = {"idea": idea or f"{candidates[0]['title']} 소식을 주인공이 일상에서 겪는 4컷", **_source_entry(candidates[0])}
+        webtoon = {"idea": idea or f"{candidates[0]['title']} 소식을 주인공이 일상에서 겪는 4컷",
+                   "new_thing": pick.get("new_thing", "").strip() if pick.get("candidate_id") == 0 else "",
+                   "snippet": candidates[0].get("snippet", ""), **_source_entry(candidates[0])}
 
     # 단톡방 한마디 (2026-12-02 사용자 요청): 운영자가 게시글과 함께 올릴 한 문장. 아침 메일에 넣는다
     chat = None
@@ -210,10 +223,10 @@ def curate_basic(candidates: list[dict], count: int) -> dict:
 
 
 def curate(candidates: list[dict], count: int, model: str, use_ai: bool = True, effort: str | None = None,
-           host: dict | None = None, pin: dict | None = None) -> dict:
+           host: dict | None = None, pin: dict | None = None, recent_toons: str = "") -> dict:
     if use_ai and llm.has_key():
         try:
-            return curate_with_gpt(candidates, count, model, effort, host, pin)
+            return curate_with_gpt(candidates, count, model, effort, host, pin, recent_toons)
         except Exception as error:
             print(f"[경고] GPT 선별 실패, 기본 모드로 진행합니다: {type(error).__name__}: {error}")
     elif use_ai:

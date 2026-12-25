@@ -161,3 +161,37 @@ def balance(candidates: list[dict], limit: int, per_feed: int = 12) -> list[dict
         if len(picked) >= limit:
             break
     return picked
+
+
+_NOISE = re.compile(r"무단\s*전재|재배포|저작권|Copyright|ⓒ|©|구독|제보|Internet Explorer|브라우저|로그인|@[A-Za-z0-9.-]+\.[a-z]{2,}", re.IGNORECASE)
+
+
+def article_text(link: str, limit: int = 1500) -> str:
+    """기사 본문 문단을 조금 가져온다 (웹툰 대본 작가가 '무엇이 새로 나왔는지'를 사실대로 알게). 실패하면 빈 문자열.
+
+    2026-12-25 추가. 대본에 문장을 옮겨 쓰는 용도가 아니라 사실 확인용이다. 구글뉴스 링크는 본문 주소가 아니라 건너뛴다.
+    """
+    if not link.startswith("http") or "news.google.com" in link:
+        return ""
+    try:
+        request = urllib.request.Request(link, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(request, timeout=12) as response:
+            raw = response.read(800_000)
+            charset = response.headers.get_content_charset() or "utf-8"
+        page = raw.decode(charset, errors="ignore")
+    except Exception:  # 본문이 없어도 대본은 제목·요약만으로 쓴다
+        return ""
+    page = re.sub(r"(?is)<(script|style|noscript|header|footer|nav|aside|figure|figcaption|form|button)\b.*?</\1>", " ", page)
+    paragraphs, total = [], 0
+    for chunk in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", page):
+        text = _clean(chunk, 500)
+        if len(text) < 40 or not HANGUL.search(text) or _NOISE.search(text):
+            continue
+        paragraphs.append(text)
+        total += len(text)
+        if total >= limit:
+            break
+    if total < 200:  # 본문이 아니라 관련 기사 제목 따위만 잡힌 경우
+        return ""
+    return " ".join(paragraphs)[:limit]
+

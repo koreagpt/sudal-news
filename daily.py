@@ -64,7 +64,7 @@ def make_news(config: dict, day: str, use_ai: bool) -> dict:
         print(f"오늘의 메인 기사(고정): {pin['candidate']['title']} ({pin['candidate']['source']})")
     _save(PROJECT / "data" / "raw" / f"{day}.json", pool)
     result = curate(pool, settings["count"], settings["model"], use_ai=use_ai, effort=settings.get("reasoning_effort"),
-                    host=hosts.host_for(day, PROJECT), pin=pin)
+                    host=hosts.host_for(day, PROJECT), pin=pin, recent_toons=webtoon.recent_topics(PROJECT, day))
     news = {
         "date": day,
         "generated_at": datetime.now(timezone.utc).isoformat(),
