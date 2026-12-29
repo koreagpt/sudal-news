@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T20:01:31.528687+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "카톡 AI 비서 ‘하츠’, 비공개 시험 시작",
+      "summary": "카카오가 메시지 전송·일정 관리·송금 등을 맡는 AI 비서 ‘하츠’의 비공개 시험을 시작했습니다. 내년 상반기에는 웹브라우저 조작과 AI 전화 기술도 적용할 계획입니다.",
+      "comment": "카톡에서 일도 시킨다네. 아직은 시험 중이야.",
+      "category": "서비스·제품",
+      "link": "https://www.techm.kr/news/articleView.html?idxno=158752",
+      "source": "테크M",
+      "original_title": "카카오, AI 에이전트 '하츠' CBT 돌입...자체 AI 서비스 통합 본격화",
+      "lang": "ko",
+      "published": "2026-12-29T09:01:24+00:00"
+    },
+    {
+      "title": "코덱스, 아이폰만으로 앱 만들고 시험한다",
+      "summary": "오픈AI가 코덱스에 아이폰·아이패드 앱을 만들고 실시간으로 시험하는 기능을 추가했습니다. 별도의 맥이나 개발 도구 없이 스마트폰에서 만들고 수정하는 방식입니다.",
+      "comment": "맥은 없어도 돼. 제대로 돌아가는지는 봐.",
+      "category": "서비스·제품",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218955",
+      "source": "AI타임스",
+      "original_title": "오픈AI, 아이폰에서 아이폰 앱 제작·테스트...맥 없이 가능",
+      "lang": "ko",
+      "published": "2026-12-29T08:28:10+00:00"
+    },
+    {
+      "title": "샤오미, 영상 속 거리·방향 읽는 AI 공개",
+      "summary": "샤오미와 화중과학기술대 연구진이 AI 모델 ‘유스페이스’를 공개했습니다. 영상을 보며 주변을 3차원 공간으로 파악하고 물체의 거리와 방향을 실시간으로 추론합니다.",
+      "comment": "뭐가 있는지 넘어, 어디 있는지도 읽네.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218979",
+      "source": "AI타임스",
+      "original_title": "샤오미, 영상 속 3D 공간 실시간 이해하는 40억 매개변수 AI 공개",
+      "lang": "ko",
+      "published": "2026-12-29T08:06:37+00:00"
+    },
+    {
+      "title": "클로드, PC 보안정보 수집 시험 중단",
+      "summary": "앤트로픽이 부정 이용을 탐지하면서 이용자 PC의 백신 작동 여부와 디스크 암호화 상태를 수집했다고 인정했습니다. 관련 시험을 중단하고 PC용 앱에서 해당 코드를 제거했습니다.",
+      "comment": "부정 이용 막는다고 내 PC까지 들여다봤네.",
+      "category": "정책·사회",
+      "link": "https://byline.network/2026/12/29-599/",
+      "source": "바이라인네트워크",
+      "original_title": "앤트로픽 클로드, 이용자 PC 보안정보 수집 논란",
+      "lang": "ko",
+      "published": "2026-12-29T06:46:21+00:00"
+    },
+    {
+      "title": "AI 가짜 의사 등 SNS 부당광고 365건 적발",
+      "summary": "AI로 만든 가짜 의사를 내세우는 등 SNS 부당광고 365건이 적발됐습니다.",
+      "comment": "의사처럼 보여도, 광고부터 의심해.",
+      "category": "정책·사회",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Da0ZROXdYTlJTZENLR3d6QkFsR3lFdWg2bzBwaGROX29YeHVuSWxYUlpuNmxzdDd6VUNncU9iNzhtNzNCOU9OTUM1TS1jZ3I2RDlnWEU1dXdOWFhDdnhpN3ZwZFpLcTZKanYzX3pVREFzRDZDRFE?oc=5",
+      "source": "YTN",
+      "original_title": "\"꼭 먹어봐라\" AI 가짜 의사 기승...SNS 부당광고 365건 적발",
+      "lang": "ko",
+      "published": "2026-12-29T16:21:00+00:00"
+    },
+    {
+      "title": "학교 AI 활용 지침, 내 생각부터 쓰도록",
+      "summary": "과기정통부와 교육부가 학교용 생성형 AI 활용 가이드를 30일 배포합니다. 학생이 자기 생각을 먼저 기록하고, 수행평가에서는 AI가 대신하면 안 되는 과제를 구분하도록 했습니다.",
+      "comment": "숙제 맡기기 전에 어디까지 되는지부터 봐.",
+      "category": "교육",
+      "link": "https://zdnet.co.kr/view/?no=20261229182020",
+      "source": "지디넷코리아",
+      "original_title": "AI에 묻기 전 내 생각부터…수행평가 땐 활용범위 구분",
+      "lang": "ko",
+      "published": "2026-12-29T09:20:20+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "냐옹 대리가 집에서 동료에게 아이폰으로 앱을 만들어 보자고 제안하고, 코덱스로 앱을 만든 뒤, 실시간 미리보기로 작동을 확인하고, 고칠 부분을 함께 찾아 수정하는 4컷입니다.",
+    "new_thing": "코덱스 iOS 앱 실시간 미리보기",
+    "snippet": "오픈AI가 '코덱스'에 아이폰과 아이패드용 앱을 제작하고 실시간으로 테스트할 수 있는 기능을 추가했다. 별도의 맥이나 개발 도구 없이 스마트폰만으로 앱을 만들고 작동 여부를 확인하며 수정할 수 있게 됐다.오픈AI는 28일(현지시간) X를 통해 코덱스 클라우드에 iOS 앱 실시간 미리보기 기능을 도입했다고 밝혔다.앞서 오픈AI는 지난 5월 모바일 챗GPT에 코덱스를 통합했다. 당시에는 PC 등 원격 개발 환경에서 진행 중인 코딩 작업을 스마트폰으로 확인하고 제어하는 것이 중심이었다.이번에는 별도의 개발용 맥이나 애플의 개발 도구인 X",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218955",
+    "source": "AI타임스",
+    "original_title": "오픈AI, 아이폰에서 아이폰 앱 제작·테스트...맥 없이 가능",
+    "lang": "ko",
+    "published": "2026-12-29T08:28:10+00:00"
+  },
+  "chat_line": {
+    "line": "카톡 AI 비서 하츠, 어떤 일을 맡기고 싶으세요?",
+    "about": "카톡 AI 비서 ‘하츠’, 비공개 시험 시작",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158752"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 47,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 23,
+      "error": null
+    },
+    "gnews_new": {
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 14,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 10,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 0,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 12,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 100,
+      "kept": 17,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 9,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 2,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": false,
+    "attempts": 3,
+    "topic": "오픈AI, 아이폰에서 아이폰 앱 제작·테스트...맥 없이 가능",
+    "source": "AI타임스",
+    "problems": [
+      "3컷: 휴대전화 화면 중앙에 숫자 '1'이 그려져 있다.",
+      "3컷: 휴대전화 화면 상단 상태 표시줄에 매우 작은 숫자·글씨처럼 보이는 흔적이 있다."
+    ],
+    "made_at": "2026-12-30T05:10+09:00",
+    "title": "코덱스, 아이폰 앱도 만든다",
+    "script": {
+      "title": "코덱스, 아이폰 앱도 만든다",
+      "subtitle": "폰에서 만들고 바로 써 본다",
+      "panels": [
+        {
+          "beat": "코덱스로 아이폰 앱을 만들자는 제안에 냐옹은 컴퓨터 없이도 되는지 묻는다.",
+          "shot": "롱샷",
+          "location": "home",
+          "density": "establishing",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "너구리는 소파에 앉아 자신을 향한 휴대전화를 쥐고 냐옹을 바라본다. 흰색 편한 상의를 입은 냐옹은 팔짱을 끼고 턱을 살짝 든 채 너구리를 본다.",
+          "scene": "회색 소파에 초록·체크 쿠션이 있고 왼쪽 스탠드가 따뜻하게 빛난다. 낮은 테이블에는 머그컵과 과자 접시가 있으며 창밖으로 밤 도시가 보인다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "코덱스로 아이폰 앱 만들자."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "애플 컴퓨터도 없는데 되겠어?"
+            }
+          ]
+        },
+        {
+          "beat": "이제 휴대전화만으로 앱을 만들고 실행할 수 있어 냐옹도 직접 요청한다.",
+          "shot": "미디엄",
+          "location": "home",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "너구리는 휴대전화를 냐옹에게 건네며 말한다. 냐옹은 팔짱을 풀고 흰 앞발로 휴대전화를 받아 자신을 향하게 든 뒤 화면의 입력 칸을 누른다.",
+          "scene": "소파와 테이블 가장자리만 남겨 배경을 단순하게 한다. 휴대전화는 뒷면이 보이고 과자 접시를 두 인물 사이에 둔다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "이젠 폰만으로 만들고 써 봐."
+            },
+            {
+              "speaker": "냐옹",
+              "text": "먹은 과자 세는 앱 만들어 줘."
+            }
+          ]
+        },
+        {
+          "beat": "만든 앱을 실시간 미리보기로 실행하자 버튼을 누를 때마다 숫자가 올라간다.",
+          "shot": "미디엄",
+          "location": "home",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "두 인물의 어깨 너머에서 옆얼굴과 화면을 함께 잡는다. 냐옹이 휴대전화를 둘을 향해 들고 지켜보는 동안, 너구리는 한 앞발에 과자를 쥐고 다른 앞발로 화면의 더하기 버튼을 누른다.",
+          "scene": "일반화한 앱 미리보기 화면에 큼직한 숫자와 더하기 버튼만 그린다. 버튼 접촉에 맞춰 숫자 1이 2로 바뀌는 작은 변화 표시를 넣는다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "누르니까 먹은 개수가 늘어!"
+            }
+          ]
+        },
+        {
+          "beat": "시큰둥하던 냐옹이 직접 수정을 요청하며 앱 만들기에 빠져든다.",
+          "shot": "미디엄",
+          "location": "home",
+          "density": "contact",
+          "characters": [
+            "냐옹",
+            "너구리 대리"
+          ],
+          "acting": "냐옹은 휴대전화를 자신 쪽으로 향해 잡고 수정 요청을 입력하며 입꼬리를 아주 조금 올린다. 너구리는 냐옹의 화면을 들여다보면서 다른 앞발로 접시의 마지막 과자를 집는다.",
+          "scene": "휴대전화 뒷면과 거의 빈 과자 접시를 나란히 보이게 한다. 배경은 소파의 둥근 윤곽만 남긴다.",
+          "bubbles": [
+            {
+              "speaker": "냐옹",
+              "text": "숫자 칸은 넉넉하게 키워 줘."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "아이폰에서 앱을 만들었다.",
+      "closing_line2": "바로 눌러 보고 수정도 했다.",
+      "alt": "집에서 너구리가 코덱스로 아이폰 앱을 만들자고 하자 냐옹은 애플 컴퓨터 없이도 되느냐고 묻는다. 폰만으로 가능하다는 말에 먹은 과자를 세는 앱을 만든다. 미리보기에서 버튼을 누르자 숫자가 올라간다. 너구리가 마지막 과자를 집는 동안 냐옹은 숫자 칸을 넉넉하게 키워 달라고 요청한다."
+    },
+    "acting_notes": [
+      "3컷: 너구리가 과자를 들고 버튼을 누르지만 실제로 먹는 동작이나 베어 문 흔적은 없어, 먹은 개수를 세는 행동과 버튼 조작의 연결이 약하다."
+    ],
+    "bubble_issues": [
+      "4컷: 냐옹의 말풍선이 휴대전화를 잡은 오른쪽 앞발 가장자리와 겹쳐 손의 윤곽을 일부 가린다."
+    ],
+    "round": 3
+  },
+  "ad": {
+    "course_id": "manufacturing-workflow",
+    "title": "생산·제조 부문의 AI 활용 실무",
+    "url": "https://gptkoreaclass.com/courses/manufacturing-workflow",
+    "format": "온라인",
+    "style": "공감",
+    "new": true,
+    "hook": "생산일보 모으느라 바쁘다면",
+    "pitch": "새로 열린 과정이에요. 생산·공정관리 담당자라면 생산일보 취합과 주간보고를 코딩 없이 AI에 맡기는 법을 배워요.",
+    "comment": "자동으로 모아도, 숫자는 확인해."
+  }
+}
