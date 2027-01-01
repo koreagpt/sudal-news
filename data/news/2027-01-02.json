@@ -1,0 +1,262 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T20:01:16.714783+00:00",
+  "mode": "gpt",
+  "model": "gpt-6.1-sol",
+  "items": [
+    {
+      "title": "네이버, 개인용 AI 비서 ‘버드’ 출시",
+      "summary": "네이버가 개인용 AI 비서 ‘버드’를 출시했습니다.",
+      "comment": "네이버 쓰면 새 비서도 한번 확인해 봐.",
+      "category": "서비스·제품",
+      "link": "https://news.google.com/rss/articles/CBMisgZBVV95cUxQaDdoaTlYZW5BU3BmbVNOem9xbmE5ck5VTGdUd1ZRWkhUcWo5MXA5Ui16ak9peDloVnF4V3BNZThZQ1ZLdXJZXzJsSTN4c2FheUhCd3J2aThHVzJLNkFsNlhPa05yeWZVVTBIQUtfZk91WnZaNEpzYzcxUU9HZDN6OGVwQmdNUVJFSnJtdVdWMkd0VHUyaEhLNFlSSTlBeXZBOU50NXdpeEgzNFZVcHpzeVdRTEszbnQ0TEZGdmllYmFsLWxTajBzQ3NSSTlhQUlUdVJKYWc3dENNYm1vY3UzQi10V1lob0hJSFQ0c29STWJBdmdCSmVIb3pXdnFkUWZMSVZZN2hjazhQU05mdnVrVWNSOVhaZDZOV2pLVW55aXJEMGt6N1lVQUVLN1l2Sy02QXIxQkx3LWU3Tm9DenN3ZDhscDBSVXlGdFZIUkFkdkl5OHUzMkw5NVRmbGFURkJqb19vME5JTmVjMlluY21CWTBOTjhQeWNJb0xsczJMUWh1N1VJOE9VYjJzVlFCNGtQVlRoTEthR2ZlbkxuUVNhREp5MTFSZW9VY1NyOWlWQ09WbzlVMjVxMFhFYjFqeVZrZ244VktoYjNldDRsMllqWkhhSTh5Ql9TYXpNMzNKeHRlNWp0X3U1VG1lRHl4eGJJbDJlUDJJWDV6eFBtb0dFOHltX0N3WWxHUTdmR2FDbUg0MUZldTdnMTdzclRtTXptOGY4cXR1aGdaTFZ6ck03LTlQZlNyQzBHdGl6aGxLWHNDNlpSWFl5QXZRcm1KWldwdTNMcHRrbUJ3MTBhaGZuUm5qZHRrR1Buam9nSmtqcDA0MVBHQ3ZObnY2N0t2cUlObUlxeGtZS1U2VURwNzgxLWtSbFhucHM0azFiWHhGVW1TUmpBQklXdWlCajBod0pSZU0zU09tSExsWjE5QlhrNGpxb0tZcG1xaEJqUFJreWg3c196QWRTaTZDTW96d3JMRWFFOUE5Z0thd3ZWWVpYajlYRzQ1QUJMUTQxcGtPUW8wak56bDRJeGhZNm9VRk9WazhTcmpCNXRYRHc3MTdGYnoxUjlxQkljSDVIendSbFFkQQ?oc=5",
+      "source": "전자신문",
+      "original_title": "네이버가 개인용 AI 에이전트 '버드'를 출시했다. [사진 제공=네이버]",
+      "lang": "ko",
+      "published": "2027-01-01T07:21:30+00:00"
+    },
+    {
+      "title": "테슬라, 스스로 축구하는 옵티머스 3세대 공개",
+      "summary": "테슬라가 사람형 로봇 ‘옵티머스’ 3세대 시연 영상을 공개했습니다. 테슬라는 축구와 물체 운반 동작을 원격 조종 없이 카메라와 AI만으로 수행했다고 밝혔습니다.",
+      "comment": "로봇 둘이 공을 주고받는 영상이 나왔네.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+      "source": "AI타임스",
+      "original_title": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반",
+      "lang": "ko",
+      "published": "2027-01-01T02:55:06+00:00"
+    },
+    {
+      "title": "리버 AI, 새 AI 모델 ‘리버-1-베이스’ 공개",
+      "summary": "미국 스타트업 리버 AI가 ‘리버-1-베이스’를 공개했습니다. 연구진 4명이 60여 일 만에 개발했으며, 코딩·수학·과학에서 딥시크 모델보다 앞섰다는 설명입니다.",
+      "comment": "새 모델 소식이네. 성능은 회사 설명이야.",
+      "category": "연구·기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219102",
+      "source": "AI타임스",
+      "original_title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
+      "lang": "ko",
+      "published": "2027-01-01T09:05:28+00:00"
+    },
+    {
+      "title": "AI 영상 제작 플랫폼 ‘DE_STUDIO’ 공개",
+      "summary": "에피소드컴퍼니와 휴먼에이가 AI 영상 제작 플랫폼 ‘DE_STUDIO’를 공개했습니다. 설명회에서는 4분 분량의 애니메이션 생성 등 주요 기능을 시연했습니다.",
+      "comment": "애니메이션 만드는 도구도 하나 더 나왔네.",
+      "category": "서비스·제품",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=683022",
+      "source": "블로터",
+      "original_title": "에피소드컴퍼니·휴먼에이, AI 제작 플랫폼 공개…콘텐츠 AX 추진",
+      "lang": "ko",
+      "published": "2027-01-01T12:43:26+00:00"
+    },
+    {
+      "title": "자동차 가격 협상 맡긴 AI, 리스 비용 줄였다",
+      "summary": "미국에서 AI에 자동차 가격 협상을 맡겨 리스 비용을 1,000달러 줄인 사례가 나왔습니다. AI는 디트로이트 지역 기아 딜러 5곳과 며칠간 협상했습니다.",
+      "comment": "가격 비교를 넘어 협상까지 맡겼네.",
+      "category": "업무활용",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+      "source": "AI타임스",
+      "original_title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+      "lang": "ko",
+      "published": "2027-01-01T10:43:05+00:00"
+    },
+    {
+      "title": "클로드 기기 정보 수집 논란, 이용자 집단소송",
+      "summary": "클로드 데스크톱 앱이 동의 없이 기기 정보를 수집했다며 미국 이용자들이 집단소송을 제기했습니다. 앤트로픽은 해당 기능을 제거하고 수집 정보를 삭제하기로 했습니다.",
+      "comment": "PC에 설치한 AI는 권한도 확인하자.",
+      "category": "정책·사회",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219086",
+      "source": "AI타임스",
+      "original_title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
+      "lang": "ko",
+      "published": "2027-01-01T06:07:48+00:00"
+    }
+  ],
+  "webtoon_suggestion": {
+    "idea": "달몽이 동료와 애니메이션을 만들어 보자고 말하고 → DE_STUDIO에서 애니메이션을 생성하고 → 함께 결과를 재생하고 → 동료가 “설명회에선 4분짜리도 만들었대” 하자 달몽이 화면을 다시 보는 4컷.",
+    "new_thing": "AI 영상 제작 플랫폼 DE_STUDIO",
+    "snippet": "에피소드컴퍼니와 인공지능(AI) 콘텐츠 제작사 휴먼에이가 AI 기반 영상 제작 플랫폼 '디지털 에피소드 스튜디오(DE_STUDIO)'를 공동 개발하고 콘텐츠 제작 공정의 AI 전환(AX)에 나선다.양사는 지난달 29일 서울 금천구 G밸리 기업시민청에서 DE_STUDIO 시연 설명회를 열고 플랫폼의 주요 기능과 사업화 계획을 발표했다. 행사에서는 박창신 에피소드컴퍼니 이사회 의장이 플랫폼 개발 배경과 AI 기반 영상 제작 공정(워크플로)을 소개했다. 실무진은 4분 분량의 애니메이션 생성부터 사전 시각화(프리비즈), 디지털 색 보정(D",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=683022",
+    "source": "블로터",
+    "original_title": "에피소드컴퍼니·휴먼에이, AI 제작 플랫폼 공개…콘텐츠 AX 추진",
+    "lang": "ko",
+    "published": "2027-01-01T12:43:26+00:00"
+  },
+  "chat_line": {
+    "line": "네이버 AI 비서 버드, 써 보신 분 계세요?",
+    "about": "네이버, 개인용 AI 비서 ‘버드’ 출시",
+    "link": "https://news.google.com/rss/articles/CBMisgZBVV95cUxQaDdoaTlYZW5BU3BmbVNOem9xbmE5ck5VTGdUd1ZRWkhUcWo5MXA5Ui16ak9peDloVnF4V3BNZThZQ1ZLdXJZXzJsSTN4c2FheUhCd3J2aThHVzJLNkFsNlhPa05yeWZVVTBIQUtfZk91WnZaNEpzYzcxUU9HZDN6OGVwQmdNUVJFSnJtdVdWMkd0VHUyaEhLNFlSSTlBeXZBOU50NXdpeEgzNFZVcHpzeVdRTEszbnQ0TEZGdmllYmFsLWxTajBzQ3NSSTlhQUlUdVJKYWc3dENNYm1vY3UzQi10V1lob0hJSFQ0c29STWJBdmdCSmVIb3pXdnFkUWZMSVZZN2hjazhQU05mdnVrVWNSOVhaZDZOV2pLVW55aXJEMGt6N1lVQUVLN1l2Sy02QXIxQkx3LWU3Tm9DenN3ZDhscDBSVXlGdFZIUkFkdkl5OHUzMkw5NVRmbGFURkJqb19vME5JTmVjMlluY21CWTBOTjhQeWNJb0xsczJMUWh1N1VJOE9VYjJzVlFCNGtQVlRoTEthR2ZlbkxuUVNhREp5MTFSZW9VY1NyOWlWQ09WbzlVMjVxMFhFYjFqeVZrZ244VktoYjNldDRsMllqWkhhSTh5Ql9TYXpNMzNKeHRlNWp0X3U1VG1lRHl4eGJJbDJlUDJJWDV6eFBtb0dFOHltX0N3WWxHUTdmR2FDbUg0MUZldTdnMTdzclRtTXptOGY4cXR1aGdaTFZ6ck03LTlQZlNyQzBHdGl6aGxLWHNDNlpSWFl5QXZRcm1KWldwdTNMcHRrbUJ3MTBhaGZuUm5qZHRrR1Buam9nSmtqcDA0MVBHQ3ZObnY2N0t2cUlObUlxeGtZS1U2VURwNzgxLWtSbFhucHM0azFiWHhGVW1TUmpBQklXdWlCajBod0pSZU0zU09tSExsWjE5QlhrNGpxb0tZcG1xaEJqUFJreWg3c196QWRTaTZDTW96d3JMRWFFOUE5Z0thd3ZWWVpYajlYRzQ1QUJMUTQxcGtPUW8wak56bDRJeGhZNm9VRk9WazhTcmpCNXRYRHc3MTdGYnoxUjlxQkljSDVIendSbFFkQQ?oc=5"
+  },
+  "feeds": {
+    "aitimes": {
+      "fetched": 50,
+      "kept": 28,
+      "error": null
+    },
+    "gnews_kr": {
+      "fetched": 100,
+      "kept": 17,
+      "error": null
+    },
+    "gnews_new": {
+      "fetched": 59,
+      "kept": 9,
+      "error": null
+    },
+    "zdnet_kr": {
+      "fetched": 30,
+      "kept": 17,
+      "error": null
+    },
+    "bloter": {
+      "fetched": 50,
+      "kept": 5,
+      "error": null
+    },
+    "etnews": {
+      "fetched": 30,
+      "kept": 4,
+      "error": null
+    },
+    "techm": {
+      "fetched": 50,
+      "kept": 6,
+      "error": null
+    },
+    "inews24": {
+      "fetched": 50,
+      "kept": 8,
+      "error": null
+    },
+    "hankyung_it": {
+      "fetched": 50,
+      "kept": 5,
+      "error": null
+    },
+    "byline": {
+      "fetched": 20,
+      "kept": 0,
+      "error": null
+    }
+  },
+  "webtoon_status": {
+    "ok": true,
+    "attempts": 1,
+    "topic": "에피소드컴퍼니·휴먼에이, AI 제작 플랫폼 공개…콘텐츠 AX 추진",
+    "source": "블로터",
+    "problems": [
+      "1컷: 중앙 말풍선이 너구리 대리가 들고 있는 태블릿의 왼쪽 부분을 가린다.",
+      "4컷: 달몽의 말풍선이 너구리 대리가 달몽 쪽으로 뻗은 손과 팔 일부를 가려 제스처가 불명확하다. 탁자 위 태블릿 일부도 가린다."
+    ],
+    "made_at": "2027-01-02T05:01+09:00",
+    "title": "DE_STUDIO 공개",
+    "script": {
+      "title": "DE_STUDIO 공개",
+      "subtitle": "AI가 애니메이션을 만들어요",
+      "panels": [
+        {
+          "beat": "애니메이션을 만드는 AI 영상 제작 플랫폼이 공개됐다.",
+          "shot": "롱샷",
+          "location": "meeting",
+          "density": "establishing",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "너구리 대리는 태블릿을 자기 쪽으로 향하게 들고 달몽을 돌아본다. 달몽은 반쯤 감긴 눈으로 대리를 보며 남색 머그컵을 느슨하게 쥔다.",
+          "scene": "긴 나무 테이블과 화이트보드가 있는 회의실. 벽걸이 화면에는 글자 없는 도형만 있고, 밝고 고른 조명을 저채도로 표현한다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "AI 영상 제작 도구가 나왔대."
+            }
+          ]
+        },
+        {
+          "beat": "개인 창작자에게는 하반기 공개를 계획하고 있다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "달몽은 컵을 내려놓고 태블릿을 향해 몸을 조금 기울인다. 너구리 대리는 화면을 자기 쪽으로 둔 채 기사 아래쪽을 짚으며 답한다.",
+          "scene": "두 인물의 얼굴과 테이블 가장자리만 담는다. 독자에게는 태블릿 뒷면이 보인다.",
+          "bubbles": [
+            {
+              "speaker": "달몽",
+              "text": "우리도 쓸 수 있어요?"
+            },
+            {
+              "speaker": "너구리 대리",
+              "text": "개인용은 하반기에 나온대."
+            }
+          ]
+        },
+        {
+          "beat": "설명회에서는 4분 분량의 애니메이션 생성 과정을 시연했다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "너구리 대리는 달몽 쪽으로 태블릿을 돌려 함께 본다. 얼굴이 보이는 달몽은 컵에서 손을 떼고 화면 가까이 다가가며 잠깐 눈을 동그랗게 뜬다.",
+          "scene": "너구리 대리의 어깨 너머로 화면과 달몽의 얼굴을 함께 잡는다. 기사 속 시연 내용을 설명하는 도식으로 풍경 그림에서 애니메이션 필름으로 이어지는 화살표와 ‘4분’을 표시하며, 직접 조작하는 제작 화면은 그리지 않는다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "시연에선 4분짜리도 만들었대."
+            }
+          ]
+        },
+        {
+          "beat": "관심이 생긴 두 사람은 이용에 앞서 만들 이야기를 궁리한다.",
+          "shot": "미디엄",
+          "location": "meeting",
+          "density": "contact",
+          "characters": [
+            "달몽",
+            "너구리 대리"
+          ],
+          "acting": "너구리 대리는 태블릿을 내려놓고 두 팔을 넓게 벌려 이야기 규모를 설명한다. 달몽은 다시 나른한 눈으로 대리를 보면서 작은 메모지에 연필을 대고 입꼬리만 살짝 올린다.",
+          "scene": "테이블 위에 뒷면이 보이도록 엎어 놓은 태블릿과 작은 메모지를 둔다. 메모지에는 ‘예고편’이라고만 적혀 있다.",
+          "bubbles": [
+            {
+              "speaker": "너구리 대리",
+              "text": "우린 장편으로 만들어 볼까?"
+            },
+            {
+              "speaker": "달몽",
+              "text": "대리님, 예고편부터 하죠."
+            }
+          ]
+        }
+      ],
+      "closing_line1": "4분 애니메이션 제작을 시연했다.",
+      "closing_line2": "개인용은 하반기 공개 예정.",
+      "alt": "회의실에서 너구리 대리가 달몽에게 AI 영상 제작 플랫폼 공개 소식을 전한다. 개인용은 하반기 공개 예정이지만, 설명회에서는 4분 애니메이션 제작을 시연했다. 관심이 생긴 달몽에게 대리가 장편을 제안하자, 달몽은 작은 메모지에 예고편을 적으며 예고편부터 하자고 한다."
+    },
+    "acting_notes": [
+      "4컷: 달몽은 연필을 종이에 댄 채 시선은 너구리 대리에게 향한다. 대화 중 필기를 잠시 멈춘 동작으로 보이지만, 연필을 살짝 들면 동작이 더 명확해진다."
+    ],
+    "bubble_issues": [
+      "1컷: 중앙 말풍선이 너구리 대리가 들고 있는 태블릿의 왼쪽 부분을 가린다.",
+      "4컷: 달몽의 말풍선이 너구리 대리가 달몽 쪽으로 뻗은 손과 팔 일부를 가려 제스처가 불명확하다. 탁자 위 태블릿 일부도 가린다."
+    ],
+    "image": "2027-01-02-050310.jpg",
+    "round": 1
+  },
+  "ad": {
+    "course_id": "offline-office-automation",
+    "title": "AI, VBA, Python으로 끝내는 MS 오피스 자동화",
+    "url": "https://gptkoreaclass.com/courses/offline-office-automation",
+    "format": "오프라인",
+    "style": "질문",
+    "new": false,
+    "hook": "같은 양식 파일, 하나씩 합치세요?",
+    "pitch": "2027년 1월 21일, 서울 강남구 테헤란로에서 실습해요. 같은 양식의 파일 수십 개를 한 장으로 모으는 법을 배워요.",
+    "comment": "파일 또 왔네. 이번엔 덜 만져 보자."
+  }
+}
